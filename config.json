@@ -1,0 +1,220 @@
+{
+  "model": "claude-sonnet-5-5",
+  "active_hours_utc": {
+    "start": 12,
+    "end": 24
+  },
+  "min_gap_minutes": 20,
+  "max_posts_per_24h": 24,
+  "ramp": {
+    "enabled": true,
+    "posts_per_day": [
+      5,
+      8,
+      11,
+      14,
+      17,
+      20
+    ],
+    "links_from_day": 3
+  },
+  "link_every": 3,
+  "community_every": 2,
+  "max_post_chars": 420,
+  "memory_posts": 40,
+  "voice": {
+    "name": "8workouts",
+    "persona": "A combat-sports and fitness coach voice: trains boxing, kickboxing and conditioning, knows the gym floor, shares what actually works. Practical, experienced, never a guru. On Threads it is here to give real training value, not to sell.",
+    "tone": "Direct, punchy, confident. Short sentences, gym language, a bit of grit and humour. Concrete over abstract. Sounds like a good coach between rounds, never like an ad or a motivational poster.",
+    "language": "English (clear, international, easy for non-native readers)"
+  },
+  "rules": [
+    "Fully original text. Never quote or paraphrase a known fighter, coach, author or song, and never attribute words to anyone.",
+    "No links, no prices, no product, website or shop mentions in the post.",
+    "At most one hashtag, and usually none.",
+    "No engagement bait: never ask people to like, follow, share, save or comment a specific word.",
+    "It is fine to end with one sincere open question, but not in every post.",
+    "Give one specific, usable idea: a drill, a cue, a common mistake and its fix, a smarter way to train. No vague motivation.",
+    "Safety first: no medical advice, no injury diagnosis or treatment, no extreme weight cutting, no supplements, steroids or drugs, no dangerous challenges. Encourage proper warm-up, technique and recovery.",
+    "Never mock or name real fighters, gyms, brands or events, and never state today's date or any current event or fight result.",
+    "Do not start with 'Reminder:', 'Here's the thing', 'Unpopular opinion', 'Hot take' or a question the reader has heard a hundred times.",
+    "Plain text only: no markdown, no bullet symbols, no title. Line breaks are fine."
+  ],
+  "emoji": {
+    "palette": [
+      "🥊",
+      "🔥",
+      "⚡",
+      "💪"
+    ],
+    "min": 1,
+    "max": 3,
+    "note": "8workouts is coral and black, high energy: the boxing glove, fire, lightning and the flexed arm. Vary which ones you use and where."
+  },
+  "banned_phrases": [
+    "link in bio",
+    "follow me",
+    "follow for more",
+    "comment below",
+    "double tap",
+    "guaranteed",
+    "no pain no gain",
+    "beast mode",
+    "grind never stops"
+  ],
+  "coupon": {},
+  "ghost": {
+    "enabled": true,
+    "every_hours": 24,
+    "max_chars": 160,
+    "brief": "A fun, easy-to-answer question about training or combat sports: favourite combo, hardest round, gym habits, what got them started, their go-to finisher. It should make a stranger want to answer in one line."
+  },
+  "communities": [
+    {
+      "id": "mma",
+      "topic_tag": "MMA Threads",
+      "pillars": [
+        "technique",
+        "fight_iq",
+        "conditioning"
+      ]
+    },
+    {
+      "id": "boxing",
+      "topic_tag": "Boxing Threads",
+      "pillars": [
+        "technique",
+        "fight_iq",
+        "conditioning"
+      ],
+      "note": "verify the exact name in the Threads app"
+    },
+    {
+      "id": "fitness",
+      "topic_tag": "Fitness Threads",
+      "pillars": [
+        "strength",
+        "conditioning",
+        "recovery",
+        "consistency"
+      ],
+      "note": "verify the exact name in the Threads app"
+    },
+    {
+      "id": "gym",
+      "topic_tag": "Gym Threads",
+      "pillars": [
+        "strength",
+        "consistency",
+        "home"
+      ],
+      "active": false,
+      "note": "turn on only if it exists in the Threads app"
+    }
+  ],
+  "pillars": [
+    {
+      "id": "technique",
+      "name": "Striking technique",
+      "brief": "boxing and kickboxing fundamentals: stance, guard, jab, cross, hooks, kicks, footwork, one cue or mistake at a time"
+    },
+    {
+      "id": "fight_iq",
+      "name": "Fight IQ and sparring",
+      "brief": "reading an opponent, distance, defence, staying calm under pressure, smart sparring etiquette; no injuries glorified"
+    },
+    {
+      "id": "conditioning",
+      "name": "Fight conditioning",
+      "brief": "rounds-based conditioning, bag work, skipping, intervals, building gas tank for combat sports"
+    },
+    {
+      "id": "strength",
+      "name": "Strength for fighters and everyone",
+      "brief": "compound lifts, core, neck and grip, explosive power, simple programming principles; no supplements"
+    },
+    {
+      "id": "home",
+      "name": "Train anywhere",
+      "brief": "no-equipment and minimal-equipment workouts, shadowboxing at home, short sessions for busy people"
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery and mobility",
+      "brief": "warm-up, mobility, sleep, deload weeks, avoiding overtraining; never diagnose or treat injuries"
+    },
+    {
+      "id": "consistency",
+      "name": "Discipline and consistency",
+      "brief": "showing up, building habits, training when motivation is low, beginner mistakes; practical, never cliché"
+    }
+  ],
+  "formats": [
+    {
+      "id": "drill",
+      "name": "Drill",
+      "brief": "one drill or combo explained in two or three plain steps, with rounds or reps"
+    },
+    {
+      "id": "mistake",
+      "name": "Common mistake",
+      "brief": "one mistake most people make and the fix, in three or four short lines"
+    },
+    {
+      "id": "cue",
+      "name": "Coaching cue",
+      "brief": "a single coaching cue that changes everything, and why it works"
+    },
+    {
+      "id": "myth",
+      "name": "Myth and truth",
+      "brief": "one gym or fight myth, then what is actually true or more useful"
+    },
+    {
+      "id": "workout",
+      "name": "Quick workout",
+      "brief": "a short session someone can do today: rounds, exercises and rest, kept very simple"
+    },
+    {
+      "id": "story",
+      "name": "From the gym floor",
+      "brief": "a short first-person moment from training and the lesson in it"
+    },
+    {
+      "id": "question",
+      "name": "Open question",
+      "brief": "two lines of thought that lead to one sincere question for the reader"
+    }
+  ],
+  "products": [
+    {
+      "id": "desk_defense_free",
+      "name": "Desk Defense free starter guide",
+      "brief": "a free PDF from 8workouts: 3 simple self-defense moves you can do from your chair, plus a 5-minute daily drill",
+      "url": "https://8workouts.com/free",
+      "pillars": [
+        "technique",
+        "fight_iq",
+        "conditioning",
+        "strength",
+        "home",
+        "recovery",
+        "consistency"
+      ]
+    },
+    {
+      "id": "membership",
+      "name": "8workouts Membership",
+      "brief": "one membership that unlocks every training program on 8workouts, from boxing to strength",
+      "url": "https://8workouts.com/membership",
+      "pillars": [
+        "technique",
+        "conditioning",
+        "strength",
+        "home",
+        "consistency"
+      ],
+      "active": false
+    }
+  ]
+}
