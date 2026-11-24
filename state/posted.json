@@ -1,5 +1,5 @@
 {
-  "counter": 4,
+  "counter": 5,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -39,6 +39,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18108491570633564",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-24T22:01:13+00:00",
+      "text": "20-minute strength session. Bring a pair of dumbbells or a kettlebell. 💪\n\nWarm up 5 min first: easy skipping, hip circles, a few light squats.\n\n4 rounds, rest 90 seconds between:\n5 goblet squats, slow down, fast up\n5 push-ups per side of a staggered hand position\n30 sec farmer carry, heavy, tall posture\n20 sec hard plank\n\nLeave 1-2 reps in the tank. Strong, not wrecked. ⚡",
+      "pillar": "strength",
+      "format": "workout",
+      "product": null,
+      "community": null,
+      "thread_id": "18044337005837585",
       "reply_id": null
     }
   ],
