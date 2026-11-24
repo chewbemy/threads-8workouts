@@ -1,5 +1,5 @@
 {
-  "counter": 2,
+  "counter": 3,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -19,6 +19,16 @@
       "product": null,
       "community": "mma",
       "thread_id": "17953461159346955",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-24T17:01:16+00:00",
+      "text": "Conditioning cue for the bag: exhale on every punch. 🔥\n\nNot a big gasp. A short, sharp \"tss\" through your teeth with each shot.\n\nWhy it works: you stop holding your breath when you get tired. That's what makes your arms feel heavy by round two. Breathing out keeps your shoulders loose and your heart rate steadier.\n\nTry it on your next 3-minute round. 💪",
+      "pillar": "conditioning",
+      "format": "cue",
+      "product": null,
+      "community": null,
+      "thread_id": "18121117792799756",
       "reply_id": null
     }
   ],
