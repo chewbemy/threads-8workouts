@@ -1,5 +1,5 @@
 {
-  "counter": 1,
+  "counter": 2,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -9,6 +9,16 @@
       "product": null,
       "community": null,
       "thread_id": "18134084620825763",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-24T14:31:14+00:00",
+      "text": "Common sparring mistake: you throw your best shots in the first 30 seconds, then spend the round surviving. 🥊\n\nThe fix: use round one to read. Jab, move, watch. Does he drop his hand after the jab? Does he step straight back?\n\nFind one habit. Then build one plan around it.\n\nCalm eyes beat fast hands. ⚡",
+      "pillar": "fight_iq",
+      "format": "mistake",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17953461159346955",
       "reply_id": null
     }
   ],
