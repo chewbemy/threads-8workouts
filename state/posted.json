@@ -1,5 +1,5 @@
 {
-  "counter": 7,
+  "counter": 8,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -69,6 +69,16 @@
       "product": null,
       "community": null,
       "thread_id": "17996666684882116",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T15:01:29+00:00",
+      "text": "Distance drill for sparring: \"range ladder\" 🥊\n\n1. With a partner, light touch only. Round one: stay at long range. Jab and step out, no clinching, no trading.\n2. Round two: step to mid range, throw one shot, then leave at an angle. Never straight back.\n3. 3 rounds of 2 minutes, 1 minute rest. Swap roles each round.\n\nGoal: you choose the distance, not your partner. Keep it slow, keep it friendly. ⚡",
+      "pillar": "fight_iq",
+      "format": "drill",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18017572154979166",
       "reply_id": null
     }
   ],
