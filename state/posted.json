@@ -1,5 +1,5 @@
 {
-  "counter": 12,
+  "counter": 13,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -119,6 +119,16 @@
       "product": null,
       "community": "fitness",
       "thread_id": "18457847311121626",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T22:31:03+00:00",
+      "text": "Last month I felt flat for a full week. Jab slow, legs heavy, bag felt like wet sand. My first thought was to add more rounds and push through.\n\nInstead I cut volume in half, slept an extra hour, and spent ten minutes on hips and shoulders before each session. By week two the snap was back.\n\nA deload isn't quitting. It's how you come back sharper. 🔥💪",
+      "pillar": "recovery",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "18173876110466070",
       "reply_id": null
     }
   ],
