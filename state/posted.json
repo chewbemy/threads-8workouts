@@ -1,5 +1,5 @@
 {
-  "counter": 9,
+  "counter": 10,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -89,6 +89,16 @@
       "product": null,
       "community": null,
       "thread_id": "18080181425744276",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T18:01:21+00:00",
+      "text": "Skipping cue that fixes dead legs: jump an inch, not a foot. ⚡\n\nMost people hop high, land hard and cook their calves in 90 seconds. Stay low, land soft, and turn the rope with your wrists, not your arms.\n\nLess height means less wasted energy, so you can hold a steady rhythm for a full round. Same rhythm you need late in a fight. 🥊\n\nTry 3 rounds. Stay light.",
+      "pillar": "conditioning",
+      "format": "cue",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18218167030362999",
       "reply_id": null
     }
   ],
