@@ -1,5 +1,5 @@
 {
-  "counter": 8,
+  "counter": 9,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -79,6 +79,16 @@
       "product": null,
       "community": "mma",
       "thread_id": "18017572154979166",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T16:31:13+00:00",
+      "text": "Common beginner mistake: going all-in for two weeks, then vanishing. 🔥\n\nThe fix: train less than you think you can. Three sessions a week, 30 minutes each, same days, same time. Write them down like a work meeting.\n\nOn low-motivation days, just do the warm-up. Most days you'll keep going. Some days you won't, and that still counts. 💪",
+      "pillar": "consistency",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "18080181425744276",
       "reply_id": null
     }
   ],
