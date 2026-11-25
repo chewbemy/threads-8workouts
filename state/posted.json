@@ -1,5 +1,5 @@
 {
-  "counter": 5,
+  "counter": 6,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -50,6 +50,16 @@
       "community": null,
       "thread_id": "18044337005837585",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-25T12:01:32+00:00",
+      "text": "Last week I watched a guy skip his warm-up three sessions in a row. Jumped straight onto the bag, cold hips, tight shoulders. By round two his jab looked like a rusty gate.\n\nWe gave him 6 minutes: easy skipping, hip circles, arm swings, a few slow shadow rounds. Same guy, same bag, smoother everything.\n\nWarm-up isn't extra. It's round zero. 🔥",
+      "pillar": "recovery",
+      "format": "story",
+      "product": null,
+      "community": "fitness",
+      "thread_id": "18378774868214245",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -57,6 +67,11 @@
       "date": "2026-11-24T12:01:19+00:00",
       "text": "Your go-to combo when you're tired and the bell won't ring? Jab-cross, or something sneakier? 🥊 One line, no overthinking. ⚡",
       "thread_id": "18175731604459341"
+    },
+    {
+      "date": "2026-11-25T12:01:21+00:00",
+      "text": "Which round always breaks you? Round 1, when you're cold, or the last one, when the tank's empty? 🔥 One line, be honest. 💪",
+      "thread_id": "17996860053074353"
     }
   ],
   "started": "2026-11-24"
