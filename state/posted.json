@@ -1,5 +1,5 @@
 {
-  "counter": 6,
+  "counter": 7,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -59,6 +59,16 @@
       "product": null,
       "community": "fitness",
       "thread_id": "18378774868214245",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T13:31:11+00:00",
+      "text": "Most people think a good session needs a gym, a bag and an hour. Most of mine start with a patch of floor and 10 minutes. ⚡\n\nThree rounds of shadowboxing, two minutes each: round one jab and footwork only, round two add the cross and a slip, round three move and breathe. 🥊\n\nWhat's the one thing that kills your home sessions: space, time or motivation?",
+      "pillar": "home",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "17996666684882116",
       "reply_id": null
     }
   ],
