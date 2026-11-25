@@ -1,5 +1,5 @@
 {
-  "counter": 10,
+  "counter": 11,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -99,6 +99,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18218167030362999",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-25T19:31:14+00:00",
+      "text": "Myth: a hook is a big swing around the side. 🥊\n\nTruth: a hook is a short hinge. Elbow up, arm bent around 90 degrees, and it keeps that shape. Pivot on the lead foot, turn the hips, and the fist travels like a door on its hinge.\n\nMirror check: if your arm straightens as you throw, it's a swing. Keep the angle, shorten the path. ⚡",
+      "pillar": "technique",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "17967471609234013",
       "reply_id": null
     }
   ],
