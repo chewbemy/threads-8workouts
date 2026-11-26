@@ -1,5 +1,5 @@
 {
-  "counter": 22,
+  "counter": 23,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -219,6 +219,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18139863844571849",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-26T22:01:15+00:00",
+      "text": "Common home mistake: shadowboxing like you're swatting flies. 🥊\n\nArms fly out, elbows snap straight, feet stay glued to the floor.\n\nThe fix: picture a chin right in front of you. Punch to it, not through it. Stop at the target, bring the hand back, then move your feet before the next combo.\n\nTwo honest minutes like that beat five minutes of flailing. ⚡",
+      "pillar": "home",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "18105146696532243",
       "reply_id": null
     }
   ],
