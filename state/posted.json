@@ -1,5 +1,5 @@
 {
-  "counter": 19,
+  "counter": 20,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -189,6 +189,16 @@
       "product": null,
       "community": null,
       "thread_id": "17920421754498349",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-26T18:31:06+00:00",
+      "text": "Sparring round last week. My partner kept tapping my lead shoulder with his jab, and I kept chasing it with big counters. Missed every time. 🥊\n\nThen I stopped swinging and just watched his back foot. Every jab, it crept forward an inch. Next time, I slipped and let the shot go by, and his chin was right there.\n\nSmart sparring is patience, not speed. ⚡",
+      "pillar": "fight_iq",
+      "format": "story",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18095325494668038",
       "reply_id": null
     }
   ],
