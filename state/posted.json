@@ -1,5 +1,5 @@
 {
-  "counter": 20,
+  "counter": 21,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -200,6 +200,16 @@
       "community": "mma",
       "thread_id": "18095325494668038",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-26T20:01:20+00:00",
+      "text": "Ten minutes of stretching on Sunday won't undo eight hours in a chair. Little and often beats big and rare. 🔥\n\nMy version: two minutes before training. Ten slow hip circles per side, then a deep squat where I hold the bottom for three breaths. Easy, no forcing.\n\nWhat's your go-to move to wake your body up after a long day of sitting? 💪",
+      "pillar": "recovery",
+      "format": "question",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17900331024611331",
+      "reply_id": "18006430430846409"
     }
   ],
   "ghosts": [
