@@ -1,5 +1,5 @@
 {
-  "counter": 23,
+  "counter": 24,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -230,6 +230,16 @@
       "community": null,
       "thread_id": "18105146696532243",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-26T23:01:23+00:00",
+      "text": "Coaching cue for showing up: attach training to something that already happens every day. 🥊\n\nNot \"I'll train at 6.\" Try: \"When I close my laptop, I wrap my hands.\" Same trigger, same first move, every time.\n\nWhy it works: clocks are easy to ignore. A trigger isn't. Your day hands you the cue, so you skip the debate and start moving. 💪",
+      "pillar": "consistency",
+      "format": "cue",
+      "product": "desk_defense_free",
+      "community": "fitness",
+      "thread_id": "18074951060790255",
+      "reply_id": "18128318921294846"
     }
   ],
   "ghosts": [
