@@ -1,5 +1,5 @@
 {
-  "counter": 14,
+  "counter": 15,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -140,6 +140,16 @@
       "community": "mma",
       "thread_id": "18078398657761886",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-26T13:01:26+00:00",
+      "text": "Six-minute drill for tiny spaces: \"the line\" 💪\n\n1. Find a straight line on the floor: tile edge, floorboard, tape. Lead foot on it.\n2. Throw jab-cross, then pivot 45 degrees off the line and face it again. Hands up the whole time.\n3. 4 rounds of 1 minute, 30 seconds rest. Slow first round, sharp last one.\n\nHitting is half the job. Leaving the line is the other half. 🔥",
+      "pillar": "home",
+      "format": "drill",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18017239931969653",
+      "reply_id": "17890911684486021"
     }
   ],
   "ghosts": [
