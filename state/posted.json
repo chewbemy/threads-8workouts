@@ -1,5 +1,5 @@
 {
-  "counter": 21,
+  "counter": 22,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -210,6 +210,16 @@
       "community": null,
       "thread_id": "17900331024611331",
       "reply_id": "18006430430846409"
+    },
+    {
+      "date": "2026-11-26T21:01:20+00:00",
+      "text": "Gas tank drill: \"30 on, 30 easy\" ⚡\n\n1. Pick one bag combo, like jab, cross, hook. Throw it nonstop for 30 seconds at about 80 percent.\n2. Next 30 seconds: stay on your toes, hands up, light jabs only. Breathe through your nose if you can.\n3. Repeat for 6 cycles. That's 6 minutes. Do 2 sets, 1 minute rest.\n\nThe easy half is not a break. It's where you learn to recover while still fighting. 🥊",
+      "pillar": "conditioning",
+      "format": "drill",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18139863844571849",
+      "reply_id": null
     }
   ],
   "ghosts": [
