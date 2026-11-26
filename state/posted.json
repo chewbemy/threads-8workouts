@@ -1,5 +1,5 @@
 {
-  "counter": 13,
+  "counter": 14,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -130,6 +130,16 @@
       "community": null,
       "thread_id": "18173876110466070",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-26T12:01:33+00:00",
+      "text": "Watch what happens in sparring when someone eats a clean shot. Most go stiff: shoulders up, eyes wide, breath gone. ⚡\n\nThe calm ones do something small. They exhale, drop the shoulders, and step off the line before they answer.\n\nWhat's your first reset when a shot lands on you: breath, footwork or something else? 🥊",
+      "pillar": "fight_iq",
+      "format": "question",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18078398657761886",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -142,6 +152,11 @@
       "date": "2026-11-25T12:01:21+00:00",
       "text": "Which round always breaks you? Round 1, when you're cold, or the last one, when the tank's empty? 🔥 One line, be honest. 💪",
       "thread_id": "17996860053074353"
+    },
+    {
+      "date": "2026-11-26T12:01:17+00:00",
+      "text": "What's the one gym habit you'd never skip, even on a bad day? Wrapping hands, a warm-up song, something weird? One line. 💪",
+      "thread_id": "18233415640332325"
     }
   ],
   "started": "2026-11-24"
