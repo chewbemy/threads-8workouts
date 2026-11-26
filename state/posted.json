@@ -1,5 +1,5 @@
 {
-  "counter": 15,
+  "counter": 16,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -150,6 +150,16 @@
       "community": null,
       "thread_id": "18017239931969653",
       "reply_id": "17890911684486021"
+    },
+    {
+      "date": "2026-11-26T14:31:10+00:00",
+      "text": "Common conditioning mistake: going flat out on every bag round, then wondering why round four looks like a different person. 🥊\n\nThe fix: pace it. Rounds one and two at 70 percent, smooth and relaxed. Push hard only in the last 30 seconds of each round.\n\nYour gas tank is built by what you can repeat, not by what you can survive once. ⚡",
+      "pillar": "conditioning",
+      "format": "mistake",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18224602438342997",
+      "reply_id": null
     }
   ],
   "ghosts": [
