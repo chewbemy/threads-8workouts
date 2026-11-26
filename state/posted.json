@@ -1,5 +1,5 @@
 {
-  "counter": 16,
+  "counter": 17,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -159,6 +159,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18224602438342997",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-26T15:31:14+00:00",
+      "text": "Coaching cue for consistency: before you leave the gym, decide your first round for next time. ⚡\n\nWrite it in your phone or on a strip of tape. \"Round one: shadowboxing, jab and slip, 2 minutes.\" Done.\n\nWhy it works: tired days are decision days. If the first step is already chosen, you don't negotiate with yourself. You just start. And starting is the hard part. 🥊",
+      "pillar": "consistency",
+      "format": "cue",
+      "product": null,
+      "community": null,
+      "thread_id": "18035819555677619",
       "reply_id": null
     }
   ],
