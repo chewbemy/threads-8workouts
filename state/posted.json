@@ -1,5 +1,5 @@
 {
-  "counter": 18,
+  "counter": 19,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -180,6 +180,16 @@
       "community": "fitness",
       "thread_id": "18095543123204522",
       "reply_id": "18134127967866682"
+    },
+    {
+      "date": "2026-11-26T17:31:11+00:00",
+      "text": "Quick 15-minute kick session for your living room: no bag needed. 🥊\n\nWarm up 4 min: skipping, hip circles, leg swings.\n\n4 rounds, 2 min work, 45 sec rest:\nRound 1: lead leg teep (push kick), 10 per leg, then shadowbox\nRounds 2 to 4: same, add a rear low kick turn\n\nCue: pivot the standing foot, heel points to target. Land balanced, hands up. Slow beats sloppy. 🔥",
+      "pillar": "technique",
+      "format": "workout",
+      "product": null,
+      "community": null,
+      "thread_id": "17920421754498349",
+      "reply_id": null
     }
   ],
   "ghosts": [
