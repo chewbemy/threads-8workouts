@@ -1,5 +1,5 @@
 {
-  "counter": 25,
+  "counter": 26,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -249,6 +249,16 @@
       "product": null,
       "community": null,
       "thread_id": "18142304653651368",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T13:01:27+00:00",
+      "text": "12-minute guard session. No bag, just floor space. 🔥\n\nWarm up 3 min: skipping, arm swings, hip circles.\n\n4 rounds, 2 min work, 30 sec rest:\nRound 1: jab, glove back to your cheek every time\nRound 2: jab-cross, both gloves home\nRound 3: jab-cross-hook, hook returns the way it left\nRound 4: free flow, same rule\n\nElbows in, chin down. If the hand doesn't come home, the punch doesn't count. 🥊",
+      "pillar": "technique",
+      "format": "workout",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18108311573345825",
       "reply_id": null
     }
   ],
