@@ -1,5 +1,5 @@
 {
-  "counter": 24,
+  "counter": 25,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -240,6 +240,16 @@
       "community": "fitness",
       "thread_id": "18074951060790255",
       "reply_id": "18128318921294846"
+    },
+    {
+      "date": "2026-11-27T12:01:36+00:00",
+      "text": "Myth: a thick neck is just for show. 🥊\n\nTruth: a strong neck helps you hold your head steady when you take a shot or get pushed around in the clinch. Train it slowly and lightly.\n\nTry this: lie on your back, chin tucked, lift your head one inch and hold 10 seconds. Do 3 sets. Never jerk, never crank it. Add the sides only when this feels easy. 💪",
+      "pillar": "strength",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "18142304653651368",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -257,6 +267,11 @@
       "date": "2026-11-26T12:01:17+00:00",
       "text": "What's the one gym habit you'd never skip, even on a bad day? Wrapping hands, a warm-up song, something weird? One line. 💪",
       "thread_id": "18233415640332325"
+    },
+    {
+      "date": "2026-11-27T12:01:22+00:00",
+      "text": "What got you into training in the first place? A bad breakup, a movie, a dare? One line, no judgment. 🔥",
+      "thread_id": "17937797967145440"
     }
   ],
   "started": "2026-11-24"
