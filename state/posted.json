@@ -1,5 +1,5 @@
 {
-  "counter": 30,
+  "counter": 31,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -300,6 +300,16 @@
       "community": "mma",
       "thread_id": "18116579494868600",
       "reply_id": "18020060348970849"
+    },
+    {
+      "date": "2026-11-27T17:31:15+00:00",
+      "text": "Common home workout mistake: training only when you have a full hour. 🔥\n\nThe fix: build a 10-minute version you can do in socks. Two rounds of shadowboxing, 20 slow squats, 30 seconds of plank. Done.\n\nOn busy days, the short session keeps the habit alive. A habit alive beats a perfect plan you skip. 💪",
+      "pillar": "home",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "17945776767099099",
+      "reply_id": null
     }
   ],
   "ghosts": [
