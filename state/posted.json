@@ -1,5 +1,5 @@
 {
-  "counter": 37,
+  "counter": 38,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -369,6 +369,16 @@
       "product": null,
       "community": null,
       "thread_id": "17946315120097549",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T23:31:07+00:00",
+      "text": "Belt factory black belt or three years of live sparring in a sweaty garage? 🥊\n\nOne has a fancy certificate. The other has answers. ⚡",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18130821838968451",
       "reply_id": null
     }
   ],
