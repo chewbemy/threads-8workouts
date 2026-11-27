@@ -1,5 +1,5 @@
 {
-  "counter": 32,
+  "counter": 33,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -320,6 +320,16 @@
       "community": "fitness",
       "thread_id": "18134833255805446",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-27T19:01:26+00:00",
+      "text": "I thought boxing had the best defense. Then I remembered the no-touch knockout master. Undefeated, as long as the opponent is his own student. 🥊\n\nDefend your style below. ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17980955469070042",
+      "reply_id": "17972586875965540"
     }
   ],
   "ghosts": [
