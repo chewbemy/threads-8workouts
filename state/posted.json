@@ -1,5 +1,5 @@
 {
-  "counter": 34,
+  "counter": 35,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -339,6 +339,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18034778981684473",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T20:31:05+00:00",
+      "text": "I thought Muay Thai had the toughest shins. Then I remembered the style too deadly for competition. Somehow it's never been tested by anyone who isn't a friend of the instructor. 🔥\n\nDefend your style. 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": null,
+      "thread_id": "18112606109227752",
       "reply_id": null
     }
   ],
