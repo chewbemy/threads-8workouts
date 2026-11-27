@@ -1,5 +1,5 @@
 {
-  "counter": 35,
+  "counter": 36,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -350,6 +350,16 @@
       "community": null,
       "thread_id": "18112606109227752",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-27T21:31:13+00:00",
+      "text": "Myth: good footwork means bouncing nonstop on your toes.\n\nTruth: bouncing burns your legs and you get caught mid-hop. Good footwork is small, purposeful steps. Land balanced, hands up. 🔥\n\nCue: move the foot closest to your direction first, the other follows. Feet never cross. If you can't jab the moment you land, the step was too big. ⚡",
+      "pillar": "technique",
+      "format": "myth",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "18144529282714934",
+      "reply_id": "18022839614991801"
     }
   ],
   "ghosts": [
