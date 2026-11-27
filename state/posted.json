@@ -1,5 +1,5 @@
 {
-  "counter": 33,
+  "counter": 34,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -330,6 +330,16 @@
       "community": null,
       "thread_id": "17980955469070042",
       "reply_id": "17972586875965540"
+    },
+    {
+      "date": "2026-11-27T20:01:13+00:00",
+      "text": "Boxer with a perfect jab or wrestler who never gets put on his back? Pick the one you'd hate to fight. 🔥",
+      "pillar": "debate",
+      "format": "versus",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18034778981684473",
+      "reply_id": null
     }
   ],
   "ghosts": [
