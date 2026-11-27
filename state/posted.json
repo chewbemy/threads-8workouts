@@ -1,5 +1,5 @@
 {
-  "counter": 27,
+  "counter": 28,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -270,6 +270,16 @@
       "community": null,
       "thread_id": "18133414678883706",
       "reply_id": "18137260186763074"
+    },
+    {
+      "date": "2026-11-27T14:31:10+00:00",
+      "text": "Most of us train the gas tank on the bag. But the round usually breaks down somewhere else: in the clinch, on the back foot, or when you're covering up and forgetting to breathe. 🥊\n\nThe bag shows you how long you can punch. Sparring shows you how long you can think.\n\nWhen you gas out, what goes first: your legs, your breathing or your head? ⚡",
+      "pillar": "conditioning",
+      "format": "question",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18180336355458138",
+      "reply_id": null
     }
   ],
   "ghosts": [
