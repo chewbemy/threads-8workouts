@@ -1,5 +1,5 @@
 {
-  "counter": 29,
+  "counter": 30,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -290,6 +290,16 @@
       "community": null,
       "thread_id": "18130448105488011",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-27T16:31:09+00:00",
+      "text": "Best chin in combat sports: who takes the cleanest shot and just keeps walking forward? 🔥\n\nPick one name or a style: a boxer, a kickboxer, an MMA heavyweight. Defend it. 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "18116579494868600",
+      "reply_id": "18020060348970849"
     }
   ],
   "ghosts": [
