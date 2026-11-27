@@ -1,5 +1,5 @@
 {
-  "counter": 31,
+  "counter": 32,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -309,6 +309,16 @@
       "product": null,
       "community": null,
       "thread_id": "17945776767099099",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-27T18:01:22+00:00",
+      "text": "One cue for flat weeks: after every session, write one line about what felt sharp. ⚡\n\n\"Jab came back faster.\" \"Stayed calm in round three.\" Ten seconds in your phone notes.\n\nWhy it works: your mood lies. On a bad week you'll swear you're not improving. The log shows proof, and proof gets you to the gym when motivation won't. 🥊",
+      "pillar": "consistency",
+      "format": "cue",
+      "product": null,
+      "community": "fitness",
+      "thread_id": "18134833255805446",
       "reply_id": null
     }
   ],
