@@ -1,5 +1,5 @@
 {
-  "counter": 36,
+  "counter": 37,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -360,6 +360,16 @@
       "community": "mma",
       "thread_id": "18144529282714934",
       "reply_id": "18022839614991801"
+    },
+    {
+      "date": "2026-11-27T22:31:05+00:00",
+      "text": "Toughest era in boxing: the heavy-hitting 70s heavyweights, the stacked 80s middleweights, or today's four-belt chaos? 🥊\n\nPick one. Bring your reasons. 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "17946315120097549",
+      "reply_id": null
     }
   ],
   "ghosts": [
