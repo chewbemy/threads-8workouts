@@ -36,9 +36,10 @@
     "It is fine to end with one sincere open question, but not in every post.",
     "Give one specific, usable idea: a drill, a cue, a common mistake and its fix, a smarter way to train. No vague motivation.",
     "Safety first: no medical advice, no injury diagnosis or treatment, no extreme weight cutting, no supplements, steroids or drugs, no dangerous challenges. Encourage proper warm-up, technique and recovery.",
-    "Never mock or name real fighters, gyms, brands or events, and never state today's date or any current event or fight result.",
-    "Do not start with 'Reminder:', 'Here's the thing', 'Unpopular opinion', 'Hot take' or a question the reader has heard a hundred times.",
-    "Plain text only: no markdown, no bullet symbols, no title. Line breaks are fine."
+    "Do not start with 'Reminder:', 'Here's the thing', 'Unpopular opinion' or 'Hot take'.",
+    "Plain text only: no markdown, no bullet symbols, no title. Line breaks are fine.",
+    "Real fighters: you may name well-known fighters ONLY as options in a debate question asking for the reader's opinion. Never invent or state facts, records, rankings, quotes or results about them, never insult or mock a real person, never mention news, upcoming fights or anything as current. Teasing martial arts styles and their myths is fine; teasing people, gyms, brands or events is not.",
+    "Debate and style-war posts are short: 1 to 3 lines, under 200 characters; the 'one specific usable idea' rule applies only to training posts."
   ],
   "emoji": {
     "palette": [
@@ -76,7 +77,9 @@
       "pillars": [
         "technique",
         "fight_iq",
-        "conditioning"
+        "conditioning",
+        "debate",
+        "style_wars"
       ]
     },
     {
@@ -85,7 +88,9 @@
       "pillars": [
         "technique",
         "fight_iq",
-        "conditioning"
+        "conditioning",
+        "debate",
+        "style_wars"
       ],
       "note": "verify the exact name in the Threads app"
     },
@@ -147,6 +152,16 @@
       "id": "consistency",
       "name": "Discipline and consistency",
       "brief": "showing up, building habits, training when motivation is low, beginner mistakes; practical, never cliché"
+    },
+    {
+      "id": "debate",
+      "name": "Fight debates",
+      "brief": "one short, divisive question fight fans love to argue about: best UFC fighter ever, best boxer of all time, best knockout artist, best tattoo, best walkout, best trash talker, best chin, toughest era, which weight class is the most stacked, striker vs grappler. You may name famous fighters as options."
+    },
+    {
+      "id": "style_wars",
+      "name": "Martial arts style wars",
+      "brief": "playful, sarcastic comparisons between martial arts and training cultures, e.g. 'I thought boxing was the best martial art... then I remembered Aikido exists'. Tease styles, myths and clichés (no-touch knockouts, belt factories, 'too deadly for the ring'), never real people."
     }
   ],
   "formats": [
@@ -184,6 +199,31 @@
       "id": "question",
       "name": "Open question",
       "brief": "two lines of thought that lead to one sincere question for the reader"
+    },
+    {
+      "id": "hot_question",
+      "name": "Hot question",
+      "pillars": [
+        "debate"
+      ],
+      "brief": "ONE punchy, divisive question in 1 to 3 short lines, optionally with 2 to 4 named options; no explanation, no answer, no essay. Make people want to argue in the replies."
+    },
+    {
+      "id": "sarcastic",
+      "name": "Sarcastic comparison",
+      "pillars": [
+        "style_wars"
+      ],
+      "brief": "a one or two line deadpan joke built on a comparison or a twist ('I thought X... then I remembered Y exists'), then optionally one short line inviting people to defend their style. Funny, not mean."
+    },
+    {
+      "id": "versus",
+      "name": "Versus",
+      "pillars": [
+        "debate",
+        "style_wars"
+      ],
+      "brief": "'X or Y?' in a single line plus at most one short line of context: two fighters, two styles, two eras or two training methods. Nothing else."
     }
   ],
   "products": [
@@ -216,5 +256,13 @@
       ],
       "active": false
     }
-  ]
+  ],
+  "focus": {
+    "pillars": [
+      "debate",
+      "style_wars"
+    ],
+    "share": 0.7,
+    "note": "Debate questions and sarcastic style comparisons perform best: 70% of posts. Set share to 0 to switch off."
+  }
 }

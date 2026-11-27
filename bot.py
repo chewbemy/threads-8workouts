@@ -24,6 +24,7 @@ import datetime as dt
 import difflib
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -99,9 +100,17 @@ def plan_post(state, allow_links=True):
     communities = [c for c in CONFIG.get("communities", []) if c.get("active", True)]
     every = CONFIG.get("community_every", 0)
 
+    # "focus": the post types that perform best get a fixed share of the posts
+    focus = CONFIG.get("focus") or {}
+    focus_ids = set(focus.get("pillars", []))
+    use_focus = bool(focus_ids) and random.random() < focus.get("share", 0)
+
     community = None
     if communities and every and counter % every == 0:
-        community = pick_rotating(communities, [p for p in recent if p.get("community")], "community")
+        pool = communities
+        if use_focus:
+            pool = [c for c in communities if focus_ids & set(c["pillars"])] or communities
+        community = pick_rotating(pool, [p for p in recent if p.get("community")], "community")
 
     product = None
     link_every = CONFIG.get("link_every", 0)
@@ -114,11 +123,16 @@ def plan_post(state, allow_links=True):
     allowed = {p["id"] for p in CONFIG["pillars"]}
     if community:
         allowed &= set(community["pillars"])
-    if product and allowed & set(product["pillars"]):
+    if product and not use_focus and allowed & set(product["pillars"]):
         allowed &= set(product["pillars"])
     pillars = [p for p in CONFIG["pillars"] if p["id"] in allowed] or CONFIG["pillars"]
+    if focus_ids:
+        chosen = [p for p in pillars if (p["id"] in focus_ids) == use_focus]
+        pillars = chosen or pillars
     pillar = pick_rotating(pillars, recent, "pillar")
-    fmt = pick_rotating(CONFIG["formats"], recent, "format")
+    formats = [f for f in CONFIG["formats"]
+               if ((pillar["id"] in f["pillars"]) if f.get("pillars") else (pillar["id"] not in focus_ids))]
+    fmt = pick_rotating(formats or CONFIG["formats"], recent, "format")
     return counter, pillar, fmt, product, community
 
 
