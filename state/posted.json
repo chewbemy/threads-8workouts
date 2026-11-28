@@ -1,5 +1,5 @@
 {
-  "counter": 38,
+  "counter": 39,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -380,6 +380,16 @@
       "community": "boxing",
       "thread_id": "18130821838968451",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T12:01:39+00:00",
+      "text": "Strength session for fighters, 18 minutes. One barbell, or two dumbbells, and a wall. 💪\n\nWarm up 4 min: easy skipping, hip hinges, shoulder circles.\n\n4 rounds, rest 75 seconds:\n5 deadlifts, smooth up, controlled down\n6 jump squats, land soft and quiet\n8 push-ups, chest to the floor\n20 sec wall sit, breathe slowly\n\nStop with 2 reps left. Heavy, fast, fresh. ⚡",
+      "pillar": "strength",
+      "format": "workout",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18038897885666803",
+      "reply_id": "17991241479077093"
     }
   ],
   "ghosts": [
@@ -402,6 +412,11 @@
       "date": "2026-11-27T12:01:22+00:00",
       "text": "What got you into training in the first place? A bad breakup, a movie, a dare? One line, no judgment. 🔥",
       "thread_id": "17937797967145440"
+    },
+    {
+      "date": "2026-11-28T12:01:22+00:00",
+      "text": "What's your go-to finisher when the workout is almost done? Burpees, heavy bag, a sprint? ⚡ One line, no excuses. 🥊",
+      "thread_id": "17908570785354562"
     }
   ],
   "started": "2026-11-24"
