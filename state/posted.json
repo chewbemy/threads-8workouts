@@ -1,5 +1,5 @@
 {
-  "counter": 40,
+  "counter": 41,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -399,6 +399,16 @@
       "product": null,
       "community": "mma",
       "thread_id": "18103663922407863",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T13:31:08+00:00",
+      "text": "Sparring round last week. I got tagged by a right hand I saw coming, and I hated that. Why? I was watching his glove, not his shoulder. 🥊\n\nNext round I looked at his chest instead. The shoulder twitched before every right. I slipped left and the shot just went by.\n\nGloves lie. Shoulders tell the truth early. ⚡",
+      "pillar": "fight_iq",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "17992284858115664",
       "reply_id": null
     }
   ],
