@@ -1,5 +1,5 @@
 {
-  "counter": 41,
+  "counter": 42,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -410,6 +410,16 @@
       "community": null,
       "thread_id": "17992284858115664",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T14:31:11+00:00",
+      "text": "I thought sparring was the real test. Then I remembered board breaking. Undefeated, because the board never dodges, never counters and never moves its feet. 🥊\n\nWhich style's favorite myth do you secretly love? 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18133273360877459",
+      "reply_id": "18042635384846547"
     }
   ],
   "ghosts": [
