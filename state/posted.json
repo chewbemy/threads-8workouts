@@ -1,5 +1,5 @@
 {
-  "counter": 48,
+  "counter": 49,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -480,6 +480,16 @@
       "community": "boxing",
       "thread_id": "17938071255144358",
       "reply_id": "18123390454952115"
+    },
+    {
+      "date": "2026-11-28T19:01:21+00:00",
+      "text": "Best trash talker in combat sports: the quiet assassin, the loud entertainer, or the one who sells the fight with one perfect line? 🔥\n\nPick a style, not just a name. Defend it. 💪",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "18040341203911246",
+      "reply_id": null
     }
   ],
   "ghosts": [
