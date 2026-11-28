@@ -1,5 +1,5 @@
 {
-  "counter": 39,
+  "counter": 40,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -390,6 +390,16 @@
       "community": null,
       "thread_id": "18038897885666803",
       "reply_id": "17991241479077093"
+    },
+    {
+      "date": "2026-11-28T13:01:17+00:00",
+      "text": "Best walkout of all time: the silent stare, the full-arena singalong, or the entrance that takes five minutes and runs the card late? 🔥\n\nPick one. Defend it. 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18103663922407863",
+      "reply_id": null
     }
   ],
   "ghosts": [
