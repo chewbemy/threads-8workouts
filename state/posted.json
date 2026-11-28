@@ -1,5 +1,5 @@
 {
-  "counter": 42,
+  "counter": 43,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -420,6 +420,16 @@
       "community": "boxing",
       "thread_id": "18133273360877459",
       "reply_id": "18042635384846547"
+    },
+    {
+      "date": "2026-11-28T15:01:19+00:00",
+      "text": "Switch-hitting southpaw or orthodox pressure fighter? Pick the one you'd hate to face in the first round. 🥊\n\nOne changes angles every minute. The other just keeps walking you down. ⚡",
+      "pillar": "debate",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "18100257899408339",
+      "reply_id": null
     }
   ],
   "ghosts": [
