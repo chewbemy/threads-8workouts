@@ -1,5 +1,5 @@
 {
-  "counter": 53,
+  "counter": 54,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -530,6 +530,16 @@
       "community": null,
       "thread_id": "18431665234146074",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T22:31:12+00:00",
+      "text": "Common beginner mistake: going hard for two weeks, then vanishing for a month. 💪\n\nThe fix: start smaller than feels useful. Three sessions a week, 15 minutes each. Stop while you still have gas.\n\nYou're not training for the best week. You're training for the one where you're tired and busy, and you still show up. 🔥",
+      "pillar": "consistency",
+      "format": "mistake",
+      "product": "desk_defense_free",
+      "community": "fitness",
+      "thread_id": "18126748447924611",
+      "reply_id": "18195545005365184"
     }
   ],
   "ghosts": [
