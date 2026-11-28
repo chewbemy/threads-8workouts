@@ -1,5 +1,5 @@
 {
-  "counter": 43,
+  "counter": 44,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -429,6 +429,16 @@
       "product": null,
       "community": null,
       "thread_id": "18100257899408339",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T15:31:05+00:00",
+      "text": "Most of us judge our gas tank by how we feel at the end of a round. But the real test is the first 20 seconds of the next one.\n\nIf you're still gasping when the bell goes, your recovery is the weak spot, not your power. Breathing slow through the rest minute is a skill. 🔥\n\nHow do you spend your rest minute: walk, hands on hips, or something else? 🥊",
+      "pillar": "conditioning",
+      "format": "question",
+      "product": null,
+      "community": "fitness",
+      "thread_id": "18105777824054443",
       "reply_id": null
     }
   ],
