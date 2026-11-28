@@ -1,5 +1,5 @@
 {
-  "counter": 50,
+  "counter": 51,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -500,6 +500,16 @@
       "community": "mma",
       "thread_id": "18121784677995063",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T20:31:14+00:00",
+      "text": "⚡ Most stacked weight class: featherweight or heavyweight?\n\nOne is speed and cardio all night. The other is one clean shot and the lights go out. 🔥",
+      "pillar": "debate",
+      "format": "versus",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18173197180415706",
+      "reply_id": "18395122174229161"
     }
   ],
   "ghosts": [
