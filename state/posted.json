@@ -1,5 +1,5 @@
 {
-  "counter": 52,
+  "counter": 53,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -519,6 +519,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18136853143795546",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T22:01:19+00:00",
+      "text": "Greatest boxer of all time: Ali, Sugar Ray Robinson, Mayweather or Joe Louis? 🥊\n\nOne name. One reason. No essays. 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "18431665234146074",
       "reply_id": null
     }
   ],
