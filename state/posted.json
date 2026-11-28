@@ -1,5 +1,5 @@
 {
-  "counter": 47,
+  "counter": 48,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -470,6 +470,16 @@
       "community": null,
       "thread_id": "18026317442939147",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T18:31:19+00:00",
+      "text": "Old-school roadwork at sunrise or modern sprint intervals for fight cardio? 🔥\n\nOne has fresh air and a long playlist. The other has a timer and regret. ⚡",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17938071255144358",
+      "reply_id": "18123390454952115"
     }
   ],
   "ghosts": [
