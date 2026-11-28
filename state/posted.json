@@ -1,5 +1,5 @@
 {
-  "counter": 54,
+  "counter": 55,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -540,6 +540,16 @@
       "community": "fitness",
       "thread_id": "18126748447924611",
       "reply_id": "18195545005365184"
+    },
+    {
+      "date": "2026-11-28T23:31:08+00:00",
+      "text": "Pad work with a coach or heavy bag with a loud playlist? 🥊\n\nOne tells you the truth. The other lets you believe your hooks are perfect. ⚡",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "18661247959022970",
+      "reply_id": null
     }
   ],
   "ghosts": [
