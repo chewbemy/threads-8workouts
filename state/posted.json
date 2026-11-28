@@ -1,5 +1,5 @@
 {
-  "counter": 49,
+  "counter": 50,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -489,6 +489,16 @@
       "product": null,
       "community": null,
       "thread_id": "18040341203911246",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T20:01:21+00:00",
+      "text": "I thought MMA was the most complete style. Then I remembered the Saturday seminar that teaches \"every street situation\" in three hours, with a certificate and a group photo. 🔥\n\nWhich style's biggest myth do you secretly defend? 💪",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18121784677995063",
       "reply_id": null
     }
   ],
