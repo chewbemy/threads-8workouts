@@ -1,5 +1,5 @@
 {
-  "counter": 57,
+  "counter": 58,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -570,6 +570,16 @@
       "community": null,
       "thread_id": "18123962852066657",
       "reply_id": "17961317976268598"
+    },
+    {
+      "date": "2026-11-29T13:31:10+00:00",
+      "text": "I thought Brazilian jiu-jitsu was the most humble art. Then I remembered the \"secret pressure point\" style. One touch on the wrist and your whole body shuts down, but only if you believe hard enough. 🥊\n\nWhich style's favorite myth do you defend? ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18141038032640783",
+      "reply_id": null
     }
   ],
   "ghosts": [
