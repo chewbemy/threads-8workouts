@@ -1,5 +1,5 @@
 {
-  "counter": 63,
+  "counter": 64,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -630,6 +630,16 @@
       "community": null,
       "thread_id": "18112365572461676",
       "reply_id": "17901424449405128"
+    },
+    {
+      "date": "2026-11-29T17:01:23+00:00",
+      "text": "Myth: grip strength only matters if you grapple. 🔥\n\nTruth: a weak grip shows up everywhere. Heavy deadlifts get sloppy, pull-ups end early, and a tired fist can't stay tight when you throw.\n\nTry this: hold a heavy dumbbell or loaded bar at your side for 30 seconds, 3 rounds per hand. Shoulders down, no shrugging. Add weight only when the last round feels steady. 💪",
+      "pillar": "strength",
+      "format": "myth",
+      "product": null,
+      "community": "fitness",
+      "thread_id": "18103325987445627",
+      "reply_id": null
     }
   ],
   "ghosts": [
