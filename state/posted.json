@@ -1,5 +1,5 @@
 {
-  "counter": 55,
+  "counter": 56,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -550,6 +550,16 @@
       "community": null,
       "thread_id": "18661247959022970",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T12:01:38+00:00",
+      "text": "⚡ Scariest look across the ring: full-sleeve tattoos, face ink, or zero ink and a dead-calm stare?\n\nOne answer. No hiding behind \"it depends.\" 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18098589872696200",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -577,6 +587,11 @@
       "date": "2026-11-28T12:01:22+00:00",
       "text": "What's your go-to finisher when the workout is almost done? Burpees, heavy bag, a sprint? ⚡ One line, no excuses. 🥊",
       "thread_id": "17908570785354562"
+    },
+    {
+      "date": "2026-11-29T12:01:23+00:00",
+      "text": "⚡ Hard session done. What's the first thing you eat afterwards? One line, no judgment, no fake clean-eating answers. 💪",
+      "thread_id": "18210874588375040"
     }
   ],
   "started": "2026-11-24"
