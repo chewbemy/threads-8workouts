@@ -1,5 +1,5 @@
 {
-  "counter": 56,
+  "counter": 57,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -560,6 +560,16 @@
       "community": "mma",
       "thread_id": "18098589872696200",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T13:01:16+00:00",
+      "text": "Coaching cue for shadowboxing at home: shadowbox in the smallest space you have. 🥊\n\nA hallway, a gap between the sofa and the wall. Small space forces short steps, tight punches and a pivot instead of a lunge.\n\nWhy it works: big rooms hide sloppy footwork. Tight rooms expose it. Fix it there and it carries over to a real ring. ⚡",
+      "pillar": "home",
+      "format": "cue",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18123962852066657",
+      "reply_id": "17961317976268598"
     }
   ],
   "ghosts": [
