@@ -1,5 +1,5 @@
 {
-  "counter": 59,
+  "counter": 60,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -590,6 +590,16 @@
       "community": null,
       "thread_id": "18099894074140862",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T14:31:12+00:00",
+      "text": "I thought wrestling had the best takedowns. Then I remembered the style with six months of wrist-grab escapes. Perfect, if your attacker grabs a wrist and waits politely. 🥊\n\nDefend yours. ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "17958570516275773",
+      "reply_id": "18115792943233870"
     }
   ],
   "ghosts": [
