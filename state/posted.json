@@ -1,5 +1,5 @@
 {
-  "counter": 74,
+  "counter": 75,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -740,6 +740,16 @@
       "community": "boxing",
       "thread_id": "17983010198915301",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T23:31:13+00:00",
+      "text": "Left hook or overhand right? 🔥\n\nPick the one you'd trust when your legs are gone in round three. ⚡",
+      "pillar": "debate",
+      "format": "versus",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18099899576688940",
+      "reply_id": "18118338017031238"
     }
   ],
   "ghosts": [
