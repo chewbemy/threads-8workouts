@@ -1,5 +1,5 @@
 {
-  "counter": 73,
+  "counter": 74,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -729,6 +729,16 @@
       "product": null,
       "community": null,
       "thread_id": "18065033777633210",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T23:01:25+00:00",
+      "text": "I thought boxing had the best defense. Then I remembered Aikido, where the attacker sprints in, launches himself into the air and lands a perfect roll without being touched. Elite teamwork. 💪\n\nWhat myth does your own style need to retire? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "17983010198915301",
       "reply_id": null
     }
   ],
