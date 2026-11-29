@@ -1,5 +1,5 @@
 {
-  "counter": 62,
+  "counter": 63,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -620,6 +620,16 @@
       "community": "boxing",
       "thread_id": "18193834588414991",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T16:31:08+00:00",
+      "text": "Nastiest way to lose a fight: the liver shot, the head kick or the choke that puts you to sleep? 🔥\n\nPick one. Say why it's the worst. 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18112365572461676",
+      "reply_id": "17901424449405128"
     }
   ],
   "ghosts": [
