@@ -1,5 +1,5 @@
 {
-  "counter": 69,
+  "counter": 70,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -690,6 +690,16 @@
       "community": null,
       "thread_id": "18172780282465464",
       "reply_id": "18139967323639955"
+    },
+    {
+      "date": "2026-11-29T20:31:07+00:00",
+      "text": "Southpaw who fights off the back foot or orthodox who owns the center of the ring? 🥊\n\nOne makes you miss all night. The other makes you feel the ropes. ⚡",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18102770666544646",
+      "reply_id": null
     }
   ],
   "ghosts": [
