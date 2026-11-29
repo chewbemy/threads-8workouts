@@ -1,5 +1,5 @@
 {
-  "counter": 70,
+  "counter": 71,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -699,6 +699,16 @@
       "product": null,
       "community": "mma",
       "thread_id": "18102770666544646",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T21:01:18+00:00",
+      "text": "Better fight to watch: twelve rounds of tactical chess or a two-round phone booth brawl? 🥊\n\nPick one. Only one of them keeps you off your phone. 💪",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "18118921787608014",
       "reply_id": null
     }
   ],
