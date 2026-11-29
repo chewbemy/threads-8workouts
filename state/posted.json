@@ -1,5 +1,5 @@
 {
-  "counter": 67,
+  "counter": 68,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -669,6 +669,16 @@
       "product": null,
       "community": null,
       "thread_id": "18109993880345987",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T19:31:07+00:00",
+      "text": "I thought Karate had the best discipline. Then I remembered the dojo where you earn a new belt every time you learn a new stretch. Black belt by spring, flexibility by never. 🥊\n\nWhat's your style's most embarrassing cliché? 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "17940703710404236",
       "reply_id": null
     }
   ],
