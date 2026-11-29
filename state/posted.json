@@ -1,5 +1,5 @@
 {
-  "counter": 68,
+  "counter": 69,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -680,6 +680,16 @@
       "community": "boxing",
       "thread_id": "17940703710404236",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-29T20:01:18+00:00",
+      "text": "Most underrated weapon in a fight: the jab, the body shot or the low kick?\n\nPick the one you'd hate to eat for three rounds. Defend it. ⚡",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18172780282465464",
+      "reply_id": "18139967323639955"
     }
   ],
   "ghosts": [
