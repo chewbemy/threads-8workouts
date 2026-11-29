@@ -1,5 +1,5 @@
 {
-  "counter": 72,
+  "counter": 73,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -720,6 +720,16 @@
       "community": "fitness",
       "thread_id": "18190590349370528",
       "reply_id": "18122634025996280"
+    },
+    {
+      "date": "2026-11-29T22:31:08+00:00",
+      "text": "Sparring someone better than you? Stop hunting for points. Pick one thing to watch, like their feet when they step in. One clear pattern teaches more than ten wild swings. 🥊\n\nSparring someone newer? Your job is to give them problems they can solve, not to show who's boss.\n\nWhat's your personal rule when you spar someone less experienced? ⚡",
+      "pillar": "fight_iq",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "18065033777633210",
+      "reply_id": null
     }
   ],
   "ghosts": [
