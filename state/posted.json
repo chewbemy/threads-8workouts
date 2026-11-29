@@ -1,5 +1,5 @@
 {
-  "counter": 64,
+  "counter": 65,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -639,6 +639,16 @@
       "product": null,
       "community": "fitness",
       "thread_id": "18103325987445627",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T17:31:01+00:00",
+      "text": "I thought Taekwondo had the best kicks. Then I remembered the style where the master snaps a flaming brick with his forehead. Great demo. Bricks have terrible footwork and zero jab. 🔥\n\nWhich style's party trick do you still love? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": null,
+      "thread_id": "18146170870613215",
       "reply_id": null
     }
   ],
