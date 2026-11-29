@@ -1,5 +1,5 @@
 {
-  "counter": 61,
+  "counter": 62,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -609,6 +609,16 @@
       "product": null,
       "community": null,
       "thread_id": "18118999282827790",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T16:01:20+00:00",
+      "text": "⚡ Dutch kickboxing low-kick barrage or Muay Thai clinch and knees?\n\nOne chops your leg down like a tree. The other hugs you until you rethink your life choices. 🥊",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18193834588414991",
       "reply_id": null
     }
   ],
