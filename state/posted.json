@@ -1,5 +1,5 @@
 {
-  "counter": 80,
+  "counter": 81,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -800,6 +800,16 @@
       "community": "mma",
       "thread_id": "18002902371030128",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T14:31:17+00:00",
+      "text": "I thought Muay Thai was the toughest. Then I remembered the style that's \"too deadly for competition.\" Funny how the deadliest art always has the shortest highlight reel. ⚡\n\nWhat's your style's best excuse for never sparring? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18019721801969958",
+      "reply_id": "18190936045412901"
     }
   ],
   "ghosts": [
