@@ -1,5 +1,5 @@
 {
-  "counter": 78,
+  "counter": 79,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -780,6 +780,16 @@
       "community": "boxing",
       "thread_id": "17919575295493947",
       "reply_id": "18173594542474033"
+    },
+    {
+      "date": "2026-11-30T13:31:21+00:00",
+      "text": "Wing Chun chain punches or Capoeira flips? ⚡\n\nOne needs a phone booth and a wooden dummy. The other needs a circle, a drummer and a lot of style. 🔥",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "18130602955847975",
+      "reply_id": null
     }
   ],
   "ghosts": [
