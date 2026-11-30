@@ -1,5 +1,5 @@
 {
-  "counter": 82,
+  "counter": 83,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -819,6 +819,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18112097819346048",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T15:31:15+00:00",
+      "text": "Common mistake: waiting to feel ready before you train. 🔥\n\nMotivation shows up late, if at all. So lower the bar to the floor: gloves on, one 3-minute round of shadowboxing. That's the whole deal.\n\nMost days you'll keep going once you're moving. If not, you still showed up, and that counts. 💪",
+      "pillar": "consistency",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "18601402660067838",
       "reply_id": null
     }
   ],
