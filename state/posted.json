@@ -1,5 +1,5 @@
 {
-  "counter": 88,
+  "counter": 89,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -879,6 +879,16 @@
       "product": null,
       "community": "mma",
       "thread_id": "18107694512033937",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T18:31:20+00:00",
+      "text": "I thought judo had the cleanest throws. Then I remembered the movie-style fighting where twelve attackers surround one guy and wait politely for their turn. Perfect record. Zero resistance. ⚡\n\nWhich style's favorite fantasy do you still enjoy? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": null,
+      "thread_id": "18109813814127897",
       "reply_id": null
     }
   ],
