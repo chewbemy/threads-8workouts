@@ -1,5 +1,5 @@
 {
-  "counter": 90,
+  "counter": 91,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -900,6 +900,16 @@
       "community": "boxing",
       "thread_id": "18001971783039478",
       "reply_id": "18583691347078994"
+    },
+    {
+      "date": "2026-11-30T19:31:16+00:00",
+      "text": "I thought Krav Maga had the most realistic training. Then I remembered the style where every drill ends with the attacker freezing in a dramatic pose so the hero can finish the move. Real streets don't give you a cue. 🥊\n\nWhich style's choreography do you secretly enjoy? ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": null,
+      "thread_id": "18225763663350410",
+      "reply_id": null
     }
   ],
   "ghosts": [
