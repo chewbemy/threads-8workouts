@@ -1,5 +1,5 @@
 {
-  "counter": 83,
+  "counter": 84,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -830,6 +830,16 @@
       "community": null,
       "thread_id": "18601402660067838",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T16:01:32+00:00",
+      "text": "I thought wrestling had the toughest sparring. Then I remembered the style that's undefeated because it only fights its own reflection. 🥊\n\nDefend yours. 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "18237417166324934",
+      "reply_id": "18116627942612024"
     }
   ],
   "ghosts": [
