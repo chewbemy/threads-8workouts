@@ -1,5 +1,5 @@
 {
-  "counter": 93,
+  "counter": 94,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -930,6 +930,16 @@
       "community": null,
       "thread_id": "17967755640214943",
       "reply_id": "18130609598483968"
+    },
+    {
+      "date": "2026-11-30T21:01:31+00:00",
+      "text": "Better finish: the last-round KO from a fighter who was losing every round, or the 20-second blast that ends it before you sit down? ⚡\n\nOne pick. Drama or efficiency? 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18401410774163483",
+      "reply_id": null
     }
   ],
   "ghosts": [
