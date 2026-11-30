@@ -1,5 +1,5 @@
 {
-  "counter": 77,
+  "counter": 78,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -770,6 +770,16 @@
       "community": null,
       "thread_id": "18097625750448094",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T13:01:25+00:00",
+      "text": "🔥 Toughest era ever: old-school boxing with 15-rounders, early MMA with almost no rules, or today's all-round athletes?\n\nPick one era and send its best fighter back in time. 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17919575295493947",
+      "reply_id": "18173594542474033"
     }
   ],
   "ghosts": [
