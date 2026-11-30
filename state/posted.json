@@ -1,5 +1,5 @@
 {
-  "counter": 91,
+  "counter": 92,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -909,6 +909,16 @@
       "product": null,
       "community": null,
       "thread_id": "18225763663350410",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T20:01:22+00:00",
+      "text": "Most stacked weight class ever: heavyweight, welterweight or lightweight? 🥊\n\nPick one. Bonus points if you can name three killers from it without Googling. 💪",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18005774288808076",
       "reply_id": null
     }
   ],
