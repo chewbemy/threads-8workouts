@@ -1,5 +1,5 @@
 {
-  "counter": 98,
+  "counter": 99,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -980,6 +980,16 @@
       "community": "boxing",
       "thread_id": "17920072758490706",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T23:31:09+00:00",
+      "text": "Greatest boxer of all time: Ali, Sugar Ray Robinson, Mayweather or Tyson?\n\nOne name, one sentence to defend it. 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18157628500494114",
+      "reply_id": "18135068794878533"
     }
   ],
   "ghosts": [
