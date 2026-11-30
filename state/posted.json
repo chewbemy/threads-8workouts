@@ -1,5 +1,5 @@
 {
-  "counter": 86,
+  "counter": 87,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -860,6 +860,16 @@
       "community": "boxing",
       "thread_id": "18136005380475970",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T17:31:15+00:00",
+      "text": "Coaching cue for short sessions: breathe out sharp on every punch. 🥊\n\nA quick \"tss\" through your teeth, like air leaving a tyre. Never hold your breath.\n\nWhy it works: the exhale tightens your core right as you throw, so the punch has a base. It also stops the breath-hold that gasses you in 90 seconds.\n\nFive minutes, any room, one sharp breath per punch. ⚡",
+      "pillar": "home",
+      "format": "cue",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17969167649983247",
+      "reply_id": "17921776335544559"
     }
   ],
   "ghosts": [
