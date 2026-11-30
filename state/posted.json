@@ -1,5 +1,5 @@
 {
-  "counter": 95,
+  "counter": 96,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -950,6 +950,16 @@
       "community": null,
       "thread_id": "18135869222495583",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T22:01:28+00:00",
+      "text": "Boxing jab or teep (push kick) as your range-keeper? 🥊\n\nOne is fast and always there. The other says \"stay over there\" with a foot. ⚡",
+      "pillar": "debate",
+      "format": "versus",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "17959884051325023",
+      "reply_id": "18137877241748944"
     }
   ],
   "ghosts": [
