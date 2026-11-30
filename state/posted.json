@@ -1,5 +1,5 @@
 {
-  "counter": 87,
+  "counter": 88,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -870,6 +870,16 @@
       "community": null,
       "thread_id": "17969167649983247",
       "reply_id": "17921776335544559"
+    },
+    {
+      "date": "2026-11-30T18:01:20+00:00",
+      "text": "Best knockout artist ever: the one-punch sniper, the volume guy who breaks you down, or the head-kick specialist? 🥊\n\nOne pick. Highlight reels don't count as an argument. 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18107694512033937",
+      "reply_id": null
     }
   ],
   "ghosts": [
