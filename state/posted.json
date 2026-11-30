@@ -1,5 +1,5 @@
 {
-  "counter": 76,
+  "counter": 77,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -759,6 +759,16 @@
       "product": null,
       "community": "mma",
       "thread_id": "18197394985395463",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T12:31:20+00:00",
+      "text": "Hip opener for stiff fighters, 6 minutes before pad work or sparring. 🔥\n\n1. Deep squat hold, heels down, elbows pushing knees out. Breathe slow for 30 seconds.\n2. Standing leg swing, front to back, holding a wall. 10 swings per leg, easy range, no forcing.\n3. Rock side to side in a wide stance, 8 reps each way.\n\nDo 2 rounds. Looser hips mean better pivots and kicks. 💪",
+      "pillar": "recovery",
+      "format": "drill",
+      "product": null,
+      "community": null,
+      "thread_id": "18097625750448094",
       "reply_id": null
     }
   ],
