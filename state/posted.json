@@ -1,5 +1,5 @@
 {
-  "counter": 117,
+  "counter": 118,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1170,6 +1170,16 @@
       "community": null,
       "thread_id": "18110946716293265",
       "reply_id": "18652719955001918"
+    },
+    {
+      "date": "2026-12-01T21:01:25+00:00",
+      "text": "Heavy bag or focus mitts? 💪\n\nOne never talks back. The other corrects your elbows every single round. ⚡",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18157382116483808",
+      "reply_id": null
     }
   ],
   "ghosts": [
