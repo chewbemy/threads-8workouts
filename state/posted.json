@@ -1,5 +1,5 @@
 {
-  "counter": 106,
+  "counter": 107,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1059,6 +1059,16 @@
       "product": null,
       "community": "fitness",
       "thread_id": "18131778794488722",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T15:31:25+00:00",
+      "text": "🥊 Best UFC fighter ever: Jon Jones, Georges St-Pierre, Anderson Silva or Khabib?\n\nOne name. Peak or longevity, you pick the rule and defend it.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "17914623597570313",
       "reply_id": null
     }
   ],
