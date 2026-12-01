@@ -1,5 +1,5 @@
 {
-  "counter": 102,
+  "counter": 103,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1020,6 +1020,16 @@
       "community": "boxing",
       "thread_id": "18161680813516436",
       "reply_id": "17895990771621804"
+    },
+    {
+      "date": "2026-12-01T13:31:19+00:00",
+      "text": "I thought kickboxing had the most complete toolbox. Then I remembered the style that teaches twelve weapons, including a chain, a fan and a staff. Great for a street fight on a movie set. Still has no answer to a jab. 🥊\n\nWhich style brings the most gear to a fistfight? ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": null,
+      "thread_id": "18196846687398840",
+      "reply_id": null
     }
   ],
   "ghosts": [
