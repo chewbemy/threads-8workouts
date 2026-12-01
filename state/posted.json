@@ -1,5 +1,5 @@
 {
-  "counter": 105,
+  "counter": 106,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1050,6 +1050,16 @@
       "community": null,
       "thread_id": "18163898260512427",
       "reply_id": "18123752689757872"
+    },
+    {
+      "date": "2026-12-01T15:01:25+00:00",
+      "text": "Last week on the skipping rope I tripped three times in the first round. Same cause every time: I was jumping too high and landing loud. 🔥\n\nCoach just said, \"Smaller jumps. Stay on the balls of your feet. Let the rope barely clear.\"\n\nNext round I stayed light and relaxed, and my heart rate settled. I finished five rounds without a single trip.\n\nLow and quiet is the efficient way to skip. 💪",
+      "pillar": "conditioning",
+      "format": "story",
+      "product": null,
+      "community": "fitness",
+      "thread_id": "18131778794488722",
+      "reply_id": null
     }
   ],
   "ghosts": [
