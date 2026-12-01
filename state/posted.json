@@ -1,5 +1,5 @@
 {
-  "counter": 109,
+  "counter": 110,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1089,6 +1089,16 @@
       "product": null,
       "community": null,
       "thread_id": "18360420016171865",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T17:01:22+00:00",
+      "text": "Drill for a lazy lead hand: 3 rounds of 2 minutes, 30 seconds rest. 🥊\n\n1. Jab, then snap it back so your glove touches your cheek. Every single time.\n2. Add a step: jab as your front foot slides forward, back foot follows. No big lunge.\n3. Last 30 seconds of each round: double jab, second one lighter and faster.\n\nCue: the jab is a whip, not a push. If it comes back slow, it was too big. ⚡",
+      "pillar": "technique",
+      "format": "drill",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17900601060417055",
       "reply_id": null
     }
   ],
