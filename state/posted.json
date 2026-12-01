@@ -1,5 +1,5 @@
 {
-  "counter": 113,
+  "counter": 114,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1130,6 +1130,16 @@
       "community": null,
       "thread_id": "18182726095381947",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T19:01:22+00:00",
+      "text": "Common mistake: skipping the warm-up because you're short on time. 🔥\n\nCold joints, rushed first round, sloppy form. Then you spend the session catching up.\n\nFix: 4 minutes. Easy shadowboxing, leg swings, arm circles, a few slow bodyweight squats. Heart rate up, range of motion open, then train.\n\nShort on time? Cut the workout, not the warm-up. 💪",
+      "pillar": "recovery",
+      "format": "mistake",
+      "product": "desk_defense_free",
+      "community": "fitness",
+      "thread_id": "18110083766365305",
+      "reply_id": "18358361860281428"
     }
   ],
   "ghosts": [
