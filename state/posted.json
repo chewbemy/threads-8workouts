@@ -1,5 +1,5 @@
 {
-  "counter": 104,
+  "counter": 105,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1040,6 +1040,16 @@
       "community": "mma",
       "thread_id": "18113887292184961",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T14:31:16+00:00",
+      "text": "I thought BJJ had the slowest fights. Then I remembered Tai Chi push hands: two people lean on each other for ten minutes and both walk away convinced they won. 🥊\n\nDefend your pace. ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18163898260512427",
+      "reply_id": "18123752689757872"
     }
   ],
   "ghosts": [
