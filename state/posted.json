@@ -1,5 +1,5 @@
 {
-  "counter": 99,
+  "counter": 100,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -990,6 +990,16 @@
       "community": null,
       "thread_id": "18157628500494114",
       "reply_id": "18135068794878533"
+    },
+    {
+      "date": "2026-12-01T12:01:39+00:00",
+      "text": "BJJ guard pull or judo throw? 🔥\n\nOne lies down to start the fight. The other makes you lie down. ⚡",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18118619669464083",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -1027,6 +1037,11 @@
       "date": "2026-11-30T12:01:27+00:00",
       "text": "Which exercise do you hate but still do every week? 🔥 Name it. One line, no shame. Coaches won't tell, promise.",
       "thread_id": "17883240663632520"
+    },
+    {
+      "date": "2026-12-01T12:01:22+00:00",
+      "text": "What's the most overrated gym piece of gear you own? The one you swore you'd use daily. One line, no names, no shame. 🥊",
+      "thread_id": "18020213225977551"
     }
   ],
   "started": "2026-11-24"
