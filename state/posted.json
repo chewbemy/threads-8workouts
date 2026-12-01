@@ -1,5 +1,5 @@
 {
-  "counter": 118,
+  "counter": 119,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1179,6 +1179,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18157382116483808",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T21:31:07+00:00",
+      "text": "Toughest era in boxing: the old-school days of fifteen rounds and no rest, or the modern era with better science and deeper talent? 🥊\n\nOne pick. Would you rather fight fifteen rounds or face today's athletes? 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "18118737005584708",
       "reply_id": null
     }
   ],
