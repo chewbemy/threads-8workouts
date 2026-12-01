@@ -1,5 +1,5 @@
 {
-  "counter": 119,
+  "counter": 120,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1190,6 +1190,16 @@
       "community": null,
       "thread_id": "18118737005584708",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T22:01:32+00:00",
+      "text": "I thought boxing had the best defense. Then I remembered the no-touch knockout master. 💪\n\nHis students fall over from ten feet away. Strangers just stand there, confused. Funny how the physics only works on people who bowed first.\n\nWhich style needs the most belief to work? 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "17991676919880209",
+      "reply_id": "18399708757207476"
     }
   ],
   "ghosts": [
