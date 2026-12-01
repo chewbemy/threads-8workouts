@@ -1,5 +1,5 @@
 {
-  "counter": 115,
+  "counter": 116,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1149,6 +1149,16 @@
       "product": null,
       "community": null,
       "thread_id": "17950465161362772",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T20:01:20+00:00",
+      "text": "I thought Taekwondo had the fanciest kicks. Then I remembered the style where the master spins three times, jumps through a flaming hoop and lands on a pose. Zero contact. Ten out of ten for the entrance. 🔥\n\nWhich style wins on pure drama? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17956140240343644",
       "reply_id": null
     }
   ],
