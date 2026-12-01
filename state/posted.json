@@ -1,5 +1,5 @@
 {
-  "counter": 112,
+  "counter": 113,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1119,6 +1119,16 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18120628108818396",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T18:31:12+00:00",
+      "text": "Best defensive fighter: slick head movement, or a tight high guard that just soaks it up? 🥊\n\nOne pick. Dodging punches or blocking them, which one do you trust? ⚡",
+      "pillar": "debate",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "18182726095381947",
       "reply_id": null
     }
   ],
