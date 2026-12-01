@@ -1,5 +1,5 @@
 {
-  "counter": 100,
+  "counter": 101,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -999,6 +999,16 @@
       "product": null,
       "community": "mma",
       "thread_id": "18118619669464083",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T12:31:08+00:00",
+      "text": "Quick cross session, 12 minutes, no bag needed. 💪\n\nRound 1 (3 min): jab, cross, reset. Turn the back foot and hip with every cross.\nRound 2 (3 min): same, but snap the hand back to your chin before you reset.\nRound 3 (3 min): jab, cross, step out at an angle.\n\nRest 1 minute between rounds.\n\nCue: the cross starts from the back foot, not the shoulder. Arm-only punches come back late. ⚡",
+      "pillar": "technique",
+      "format": "workout",
+      "product": null,
+      "community": null,
+      "thread_id": "18128803126917879",
       "reply_id": null
     }
   ],
