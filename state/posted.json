@@ -1,5 +1,5 @@
 {
-  "counter": 122,
+  "counter": 123,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1220,6 +1220,16 @@
       "community": "fitness",
       "thread_id": "18128850925681216",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T23:31:12+00:00",
+      "text": "I thought MMA was the ultimate test. Then I remembered the style that's \"too deadly for the ring.\" Undefeated, unfilmed, never spars. 🥊\n\nDefend your mystery style. 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18121859441077931",
+      "reply_id": "18023799389949663"
     }
   ],
   "ghosts": [
