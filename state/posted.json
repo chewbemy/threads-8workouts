@@ -1,5 +1,5 @@
 {
-  "counter": 107,
+  "counter": 108,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1070,6 +1070,16 @@
       "community": null,
       "thread_id": "17914623597570313",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T16:01:28+00:00",
+      "text": "You get tagged clean in sparring. Most people speed up and swing back harder. 🔥\n\nThe calm ones do the boring thing: half step off the line, slow exhale, hands back up. Then they decide what comes next.\n\nWhat's your reset move when a round starts getting messy? 🥊",
+      "pillar": "fight_iq",
+      "format": "question",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18112652627638418",
+      "reply_id": "18175544479462999"
     }
   ],
   "ghosts": [
