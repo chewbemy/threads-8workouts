@@ -1,5 +1,5 @@
 {
-  "counter": 110,
+  "counter": 111,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1100,6 +1100,16 @@
       "community": "mma",
       "thread_id": "17900601060417055",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T17:31:13+00:00",
+      "text": "⚡ Best chin in combat sports: the one who walks through bombs without blinking, or the one who gets dropped and always beats the count?\n\nOne pick. Who do you want in your corner? 💪",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17959239654278409",
+      "reply_id": "18039095357666024"
     }
   ],
   "ghosts": [
