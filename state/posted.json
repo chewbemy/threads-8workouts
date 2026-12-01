@@ -1,5 +1,5 @@
 {
-  "counter": 111,
+  "counter": 112,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1110,6 +1110,16 @@
       "community": null,
       "thread_id": "17959239654278409",
       "reply_id": "18039095357666024"
+    },
+    {
+      "date": "2026-12-01T18:01:28+00:00",
+      "text": "I thought boxing had the toughest ranking system. Then I remembered the belt factory style: new belt every eight weeks, black belt before your first real sparring round. 🥊\n\nMost improved skill: tying the knot.\n\nDefend your stripes. 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18120628108818396",
+      "reply_id": null
     }
   ],
   "ghosts": [
