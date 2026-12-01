@@ -1,5 +1,5 @@
 {
-  "counter": 120,
+  "counter": 121,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1200,6 +1200,16 @@
       "community": "mma",
       "thread_id": "17991676919880209",
       "reply_id": "18399708757207476"
+    },
+    {
+      "date": "2026-12-01T22:31:06+00:00",
+      "text": "Best pound-for-pound mindset: the patient counterpuncher who waits for your mistake, or the pressure fighter who walks you down and never lets you breathe? 🥊\n\nOne pick. Which one do you hate sparring more? 🔥",
+      "pillar": "debate",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "18123008954061812",
+      "reply_id": null
     }
   ],
   "ghosts": [
