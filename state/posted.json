@@ -1,5 +1,5 @@
 {
-  "counter": 114,
+  "counter": 115,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1140,6 +1140,16 @@
       "community": "fitness",
       "thread_id": "18110083766365305",
       "reply_id": "18358361860281428"
+    },
+    {
+      "date": "2026-12-01T19:31:09+00:00",
+      "text": "Coaching cue for the days you don't want to train: decide your first round before you leave the house. 🥊\n\nWrite it down. \"3 rounds shadowboxing, jab and cross, then move.\" No thinking at the gym door.\n\nWhy it works: low motivation hates choices. A plan removes the argument with yourself, so you just start. ⚡\n\nDo you plan the first round or wing it?",
+      "pillar": "consistency",
+      "format": "cue",
+      "product": null,
+      "community": null,
+      "thread_id": "17950465161362772",
+      "reply_id": null
     }
   ],
   "ghosts": [
