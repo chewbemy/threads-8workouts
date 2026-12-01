@@ -1,5 +1,5 @@
 {
-  "counter": 101,
+  "counter": 102,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1010,6 +1010,16 @@
       "community": null,
       "thread_id": "18128803126917879",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T13:01:26+00:00",
+      "text": "Striker vs grappler. Five rounds, cage, same skill level. Who wins? ⚡\n\nTiebreaker: the cage is a little smaller than you'd like. 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18161680813516436",
+      "reply_id": "17895990771621804"
     }
   ],
   "ghosts": [
