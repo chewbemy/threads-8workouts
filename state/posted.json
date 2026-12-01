@@ -1,5 +1,5 @@
 {
-  "counter": 108,
+  "counter": 109,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1080,6 +1080,16 @@
       "community": "boxing",
       "thread_id": "18112652627638418",
       "reply_id": "18175544479462999"
+    },
+    {
+      "date": "2026-12-01T16:31:15+00:00",
+      "text": "Muay Thai elbow or karate board break? 🥊\n\nOne opens cuts on a moving target. The other beats a board that never swings back. 🔥",
+      "pillar": "style_wars",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "18360420016171865",
+      "reply_id": null
     }
   ],
   "ghosts": [
