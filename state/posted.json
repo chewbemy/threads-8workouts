@@ -1,5 +1,5 @@
 {
-  "counter": 142,
+  "counter": 143,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1473,6 +1473,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17909047035350251",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T21:31:28+00:00",
+      "text": "Best heavyweight of the 1990s: Lennox Lewis, Evander Holyfield or Mike Tyson? 🥊\n\nOne name. Crown your decade's king and tell us the fight that proves it. ⚡",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "DECADE KING?",
+      "product": null,
+      "community": null,
+      "thread_id": "18106118225391559",
       "reply_id": null
     }
   ],
