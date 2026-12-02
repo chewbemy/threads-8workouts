@@ -1,5 +1,5 @@
 {
-  "counter": 136,
+  "counter": 137,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1395,6 +1395,19 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18119231783135258",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T18:31:37+00:00",
+      "text": "Most unrealistic movie technique: the slow-mo one-inch punch, the cape-flip dodge, or the hero who never blocks? 🥊\n\nOne pick. Defend it.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "FAKE MOVES?",
+      "product": null,
+      "community": null,
+      "thread_id": "18110388785574940",
       "reply_id": null
     }
   ],
