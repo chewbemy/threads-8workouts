@@ -1,5 +1,5 @@
 {
-  "counter": 125,
+  "counter": 126,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1253,6 +1253,19 @@
       "community": null,
       "thread_id": "18123152693077703",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T13:02:18+00:00",
+      "text": "I thought sparring was the ultimate test. Then I remembered the forms-only style: 40 moves, one imaginary opponent who never blocks. 🥊\n\nWho's the most patient training partner in your style? ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "flying-kick",
+      "card": "IMAGINARY FOE?",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "18512741074098069",
+      "reply_id": "18117371123031862"
     }
   ],
   "ghosts": [
