@@ -1,5 +1,5 @@
 {
-  "counter": 130,
+  "counter": 131,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1317,6 +1317,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18112666235187055",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T15:31:23+00:00",
+      "text": "🔥 Pernell Whitaker or Roy Jones Jr.: best defense of all time?\n\nOne built it on footwork, the other on reflexes. Which one would you copy? 🥊",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "BEST DEFENSE?",
+      "product": null,
+      "community": null,
+      "thread_id": "17890409013624165",
       "reply_id": null
     }
   ],
