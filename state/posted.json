@@ -1,5 +1,5 @@
 {
-  "counter": 128,
+  "counter": 129,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1292,6 +1292,19 @@
       "community": "boxing",
       "thread_id": "18099112385158167",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T14:32:15+00:00",
+      "text": "🔥 Best fight movie of all time: The Raid, Enter the Dragon or Rocky?\n\nWhich one still makes you throw a jab at the TV?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "FIGHT FILM?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18113994104354694",
+      "reply_id": "17963787237257992"
     }
   ],
   "ghosts": [
