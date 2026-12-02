@@ -1,5 +1,5 @@
 {
-  "counter": 144,
+  "counter": 145,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1500,6 +1500,19 @@
       "community": "boxing",
       "thread_id": "18382531885240311",
       "reply_id": "18122245214325841"
+    },
+    {
+      "date": "2026-12-02T22:31:35+00:00",
+      "text": "🔥 Best one-take fight scene: the Oldboy hallway, the Kill Bill club or Ong-Bak's stairwell?\n\nOne pick. Which one would you rehearse for a month?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "BEST SCENE?",
+      "product": null,
+      "community": null,
+      "thread_id": "17958188412299253",
+      "reply_id": null
     }
   ],
   "ghosts": [
