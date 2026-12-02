@@ -1,5 +1,5 @@
 {
-  "counter": 133,
+  "counter": 134,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1356,6 +1356,19 @@
       "product": null,
       "community": null,
       "thread_id": "18121295146801514",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T17:01:41+00:00",
+      "text": "Some styles sell you one secret move that ends every fight, as long as you train it on a mountain for twenty years. Boxing's secret move is the jab, thrown ten thousand times until it's boring and the mirror gets bored too. 🥊\n\nWhich style sells the secret move best?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "SECRET MOVE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18180928000453755",
       "reply_id": null
     }
   ],
