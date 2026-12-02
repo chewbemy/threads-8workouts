@@ -1,5 +1,5 @@
 {
-  "counter": 146,
+  "counter": 147,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1526,6 +1526,19 @@
       "community": "mma",
       "thread_id": "18346105537276966",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T23:32:00+00:00",
+      "text": "Old-school roadwork or modern sled pushes: which built the better engine? 🥊\n\nBoth camps made monsters. Pick one and tell us which era it defines.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "ROAD OR SLED?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18208456558376833",
+      "reply_id": "18649933099058083"
     }
   ],
   "ghosts": [
