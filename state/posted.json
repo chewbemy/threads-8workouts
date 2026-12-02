@@ -1,5 +1,5 @@
 {
-  "counter": 145,
+  "counter": 146,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1512,6 +1512,19 @@
       "product": null,
       "community": null,
       "thread_id": "17958188412299253",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T23:01:35+00:00",
+      "text": "I thought Wing Chun had the best sticky hands. Then I remembered the wooden dummy: it never hits back, never gets tired, never shows up late to class. Ten years of perfect arms, zero sweat on the forehead.\n\nWho here has actually trained with a partner who fights back? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "STICKY HANDS?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18346105537276966",
       "reply_id": null
     }
   ],
