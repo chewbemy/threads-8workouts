@@ -318,11 +318,17 @@ def generate(pillar, fmt, product, state):
         post = (out.get("post") or "").strip()
         reply = (out.get("reply") or "").strip() if product else ""
         problem = check_text(post, recent_texts, CONFIG["max_post_chars"], min_emoji=CONFIG["emoji"]["min"])
+        max_words = CONFIG.get("max_words")
+        if not problem and max_words and len(re.findall(r"[A-Za-z0-9']+", post)) > max_words:
+            problem = f"more than {max_words} words"
         if not problem and product:
             problem = check_text(reply, [], 200, max_emoji=1)
             if problem:
                 problem = f"reply {problem}"
         if not problem:
+            if (CONFIG.get("visual") or {}).get("card_from_post"):
+                card = " ".join("".join(ch for ch in post if ord(ch) < 0x2190).split())
+                return post, reply, card
             card = (out.get("card") or "").strip().upper()
             if not CARD_RE.match(card):
                 card = random.choice(CARD_FALLBACK)
@@ -468,7 +474,7 @@ def push_media(path, keep_days):
 
 
 def media_url(rel_path, sha):
-    repo = os.environ.get("GITHUB_REPOSITORY", "chewbemy/threads-8workouts")
+    repo = os.environ.get("GITHUB_REPOSITORY", CONFIG.get("repo", "chewbemy/threads-8workouts"))
     if (CONFIG.get("visual") or {}).get("host", "raw") == "raw":
         return f"https://raw.githubusercontent.com/{repo}/{sha}/{rel_path}"
     return f"https://cdn.jsdelivr.net/gh/{repo}@{sha}/{rel_path}"
