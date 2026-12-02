@@ -1,5 +1,5 @@
 {
-  "counter": 137,
+  "counter": 138,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1409,6 +1409,19 @@
       "community": null,
       "thread_id": "18110388785574940",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T19:02:32+00:00",
+      "text": "I thought Muay Thai had the toughest shins. Then I remembered the style that conditions on a tree for ten years, then asks the tree for feedback. Strong bark, zero clinch work. 💪\n\nWhich style's training partner would quit first?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "flying-kick",
+      "card": "TREE TRAINING?",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "17979324042154843",
+      "reply_id": "17917537344575480"
     }
   ],
   "ghosts": [
