@@ -1,5 +1,5 @@
 {
-  "counter": 140,
+  "counter": 141,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1448,6 +1448,19 @@
       "community": "boxing",
       "thread_id": "18100577378690310",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T20:32:07+00:00",
+      "text": "Long take or fast cuts: which movie fight feels more real? ⚡\n\nOne shows the footwork and the spacing. The other hides every missed step.",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "LONG TAKE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18119406529833112",
+      "reply_id": "18123831410055957"
     }
   ],
   "ghosts": [
