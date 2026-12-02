@@ -1,0 +1,24 @@
+name: Scarica asset Yumi
+on:
+  push:
+    branches: [yumi-assets]
+    paths: ["assets/sources.json"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, pathlib, urllib.request
+          d = pathlib.Path("assets")
+          for name, url in json.loads((d / "sources.json").read_text()).items():
+              out = d / name
+              if not out.exists():
+                  urllib.request.urlretrieve(url, out); print(out, out.stat().st_size)
+          PY
+          git config user.name threads-bot; git config user.email threads-bot@users.noreply.github.com
+          git add assets; git diff --cached --quiet || (git commit -m "asset Yumi" && git push)
