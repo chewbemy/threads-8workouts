@@ -1,5 +1,5 @@
 {
-  "counter": 123,
+  "counter": 124,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1230,6 +1230,16 @@
       "community": null,
       "thread_id": "18121859441077931",
       "reply_id": "18023799389949663"
+    },
+    {
+      "date": "2026-12-02T12:01:40+00:00",
+      "text": "Best walkout in combat sports: the slow, silent march with no music, or the full-production entrance with fire and a crowd singing along? 🔥\n\nOne pick. Does the walk set the tone, or is it just noise before the bell? 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18140806816572032",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -1272,6 +1282,11 @@
       "date": "2026-12-01T12:01:22+00:00",
       "text": "What's the most overrated gym piece of gear you own? The one you swore you'd use daily. One line, no names, no shame. 🥊",
       "thread_id": "18020213225977551"
+    },
+    {
+      "date": "2026-12-02T12:01:27+00:00",
+      "text": "Most embarrassing thing that ever happened to you in the gym? Ripped shorts, a bad slip, a wrong-bag moment? 🔥 One line. We've all been there. 💪",
+      "thread_id": "18130517923851615"
     }
   ],
   "started": "2026-11-24"
