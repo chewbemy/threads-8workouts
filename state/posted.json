@@ -1,5 +1,5 @@
 {
-  "counter": 132,
+  "counter": 133,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1344,6 +1344,19 @@
       "community": "boxing",
       "thread_id": "18098677274175943",
       "reply_id": "17901585582405331"
+    },
+    {
+      "date": "2026-12-02T16:31:24+00:00",
+      "text": "Best training montage: fence-painting with The Karate Kid or Rocky running the steps at dawn? 🥊\n\nOne looks like chores. The other looks like a proper camp.",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "BEST MONTAGE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18121295146801514",
+      "reply_id": null
     }
   ],
   "ghosts": [
