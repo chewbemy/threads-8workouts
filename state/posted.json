@@ -1,5 +1,5 @@
 {
-  "counter": 134,
+  "counter": 135,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1370,6 +1370,19 @@
       "community": "mma",
       "thread_id": "18180928000453755",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T17:32:18+00:00",
+      "text": "🥊 Best rivalry in combat sports: Ali vs Frazier, Hagler vs Hearns, or Barrera vs Morales?\n\nOne pick. Which fight would you rewatch first, and which round sold it to you? 🔥",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "BEST RIVALRY?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18163082035515584",
+      "reply_id": "18439390648151726"
     }
   ],
   "ghosts": [
