@@ -1,5 +1,5 @@
 {
-  "counter": 126,
+  "counter": 127,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1266,6 +1266,19 @@
       "community": "mma",
       "thread_id": "18512741074098069",
       "reply_id": "18117371123031862"
+    },
+    {
+      "date": "2026-12-02T13:31:26+00:00",
+      "text": "Bring one legend back for one last fight: Joe Louis, Roberto Duran or Sugar Ray Leonard? 🥊\n\nAge is not allowed as an excuse. Who would you still pay to watch? 🔥",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "LAST FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18083841578559501",
+      "reply_id": null
     }
   ],
   "ghosts": [
