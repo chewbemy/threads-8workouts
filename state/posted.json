@@ -1,5 +1,5 @@
 {
-  "counter": 131,
+  "counter": 132,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1331,6 +1331,19 @@
       "community": null,
       "thread_id": "17890409013624165",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T16:02:24+00:00",
+      "text": "Best knockout artist ever: Rocky Marciano, Sonny Liston, Earnie Shavers or Riddick Bowe?\n\nOne name. Raw power or perfect timing, which one makes the real finisher? ⚡",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "emblem-gloves",
+      "card": "KO KING?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18098677274175943",
+      "reply_id": "17901585582405331"
     }
   ],
   "ghosts": [
