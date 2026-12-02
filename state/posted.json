@@ -1,5 +1,5 @@
 {
-  "counter": 138,
+  "counter": 139,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1422,6 +1422,19 @@
       "community": "mma",
       "thread_id": "17979324042154843",
       "reply_id": "17917537344575480"
+    },
+    {
+      "date": "2026-12-02T19:31:29+00:00",
+      "text": "Bernard Hopkins or Mikey Garcia: who was the smarter boxer? 🥊\n\nOne line to defend it. Bonus points if your pick made the other guy's round feel like a long walk.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "SMARTER?",
+      "product": null,
+      "community": null,
+      "thread_id": "18142512397728345",
+      "reply_id": null
     }
   ],
   "ghosts": [
