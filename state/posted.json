@@ -1,5 +1,5 @@
 {
-  "counter": 129,
+  "counter": 130,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1305,6 +1305,19 @@
       "community": null,
       "thread_id": "18113994104354694",
       "reply_id": "17963787237257992"
+    },
+    {
+      "date": "2026-12-02T15:01:54+00:00",
+      "text": "I thought boxing had the best footwork. Then I remembered capoeira: handstands, spin kicks and live music. Now try it with a jab coming back. 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "FOOTWORK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18112666235187055",
+      "reply_id": null
     }
   ],
   "ghosts": [
