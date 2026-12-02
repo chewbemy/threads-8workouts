@@ -1,5 +1,5 @@
 {
-  "counter": 127,
+  "counter": 128,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1278,6 +1278,19 @@
       "product": null,
       "community": null,
       "thread_id": "18083841578559501",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T14:01:47+00:00",
+      "text": "Southpaw or orthodox: which stance is harder to fight? 🥊\n\nOne reason only. The guy who trains against both all week already knows the answer.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "STANCE WAR?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18099112385158167",
       "reply_id": null
     }
   ],
