@@ -1,5 +1,5 @@
 {
-  "counter": 139,
+  "counter": 140,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1434,6 +1434,19 @@
       "product": null,
       "community": null,
       "thread_id": "18142512397728345",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T20:01:35+00:00",
+      "text": "Best boxer of all time: Sugar Ray Robinson, Muhammad Ali or Floyd Mayweather? 🥊\n\nOne pick. Defend it with one fight, not a highlight reel. 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "BEST BOXER?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18100577378690310",
       "reply_id": null
     }
   ],
