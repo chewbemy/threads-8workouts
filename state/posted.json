@@ -1,5 +1,5 @@
 {
-  "counter": 124,
+  "counter": 125,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1239,6 +1239,19 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18140806816572032",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T12:31:26+00:00",
+      "text": "Best training montage: the rain-soaked rope climb, or the sandbag drag up a hill with the shirt off? 🔥\n\nMovie gyms make it look easy. Your lungs would disagree. 💪",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "BEST MONTAGE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18123152693077703",
       "reply_id": null
     }
   ],
