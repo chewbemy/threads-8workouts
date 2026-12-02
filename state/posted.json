@@ -1,5 +1,5 @@
 {
-  "counter": 143,
+  "counter": 144,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1487,6 +1487,19 @@
       "community": null,
       "thread_id": "18106118225391559",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T22:02:21+00:00",
+      "text": "Best trash talker: Muhammad Ali or Conor McGregor? 🥊\n\nOne pick. Does the mouth win rounds, or just the headlines? 🔥",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "emblem-gloves",
+      "card": "TRASH TALK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18382531885240311",
+      "reply_id": "18122245214325841"
     }
   ],
   "ghosts": [
