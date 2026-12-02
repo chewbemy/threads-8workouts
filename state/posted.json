@@ -1,5 +1,5 @@
 {
-  "counter": 135,
+  "counter": 136,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1383,6 +1383,19 @@
       "community": null,
       "thread_id": "18163082035515584",
       "reply_id": "18439390648151726"
+    },
+    {
+      "date": "2026-12-02T18:01:38+00:00",
+      "text": "Most stacked weight class of all time: featherweight or heavyweight? 🥊\n\nDepth of talent, or one big puncher who ends everything? Pick a division and defend it.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "DEEPEST CLASS?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18119231783135258",
+      "reply_id": null
     }
   ],
   "ghosts": [
