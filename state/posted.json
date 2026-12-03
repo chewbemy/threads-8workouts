@@ -1,5 +1,5 @@
 {
-  "counter": 153,
+  "counter": 154,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1617,6 +1617,19 @@
       "community": null,
       "thread_id": "18122363690076321",
       "reply_id": "18137255761741038"
+    },
+    {
+      "date": "2026-12-03T15:01:36+00:00",
+      "text": "Every style swears it wins a street fight. Boxing: 'I'm the pure one.' Grapplers: 'I'm the practical one.' The guy with the van sticker: 'I'm the spiritual one.' 🔥\n\nWhich style has the biggest gap between the claim and the mat? Defend yours.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "WHICH STYLE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18108169097202277",
+      "reply_id": null
     }
   ],
   "ghosts": [
