@@ -1,5 +1,5 @@
 {
-  "counter": 157,
+  "counter": 158,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1668,6 +1668,19 @@
       "product": null,
       "community": null,
       "thread_id": "18078844454735870",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T17:01:39+00:00",
+      "text": "I thought the pressure-point master had the most dangerous hands. Then I remembered the secret tap that drops a man every time, as long as he stands still and waits politely for it. Funny how the attacker in the demo never moves.\n\nDefend your secret touch. ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "SECRET TOUCH?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18019990982973937",
       "reply_id": null
     }
   ],
