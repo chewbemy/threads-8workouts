@@ -1,5 +1,5 @@
 {
-  "counter": 160,
+  "counter": 161,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1707,6 +1707,19 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18107784845344454",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T18:31:36+00:00",
+      "text": "Which movie got you into a gym first: The Karate Kid, Rocky or Bloodsport? 🥊\n\nHonest answer: the mirror or the bag?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "GYM FIRST?",
+      "product": null,
+      "community": null,
+      "thread_id": "18442461604180071",
       "reply_id": null
     }
   ],
