@@ -1,5 +1,5 @@
 {
-  "counter": 168,
+  "counter": 169,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1812,6 +1812,19 @@
       "community": "boxing",
       "thread_id": "18126942238940904",
       "reply_id": "18121472480097474"
+    },
+    {
+      "date": "2026-12-03T22:31:25+00:00",
+      "text": "Best movie villain fighter: Chong Li, Oddjob or Bane? 🥊\n\nOne pick. Who would you least want across the sparring mat?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "BEST VILLAIN?",
+      "product": null,
+      "community": null,
+      "thread_id": "18193209100412228",
+      "reply_id": null
     }
   ],
   "ghosts": [
