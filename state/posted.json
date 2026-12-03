@@ -1,5 +1,5 @@
 {
-  "counter": 163,
+  "counter": 164,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1746,6 +1746,19 @@
       "product": null,
       "community": null,
       "thread_id": "18150315658586432",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T20:01:36+00:00",
+      "text": "Toughest era in boxing: the 1920s or the 1980s? 🥊\n\nPick a decade and defend it. Which one would have chewed you up first?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "TOUGHEST ERA?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18114042494189973",
       "reply_id": null
     }
   ],
