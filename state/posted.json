@@ -1,5 +1,5 @@
 {
-  "counter": 166,
+  "counter": 167,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1785,6 +1785,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18155808253556301",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T21:31:24+00:00",
+      "text": "Which legend would make the best sparring partner: Sugar Ray Robinson, Mike Tyson or Bruce Lee? 🥊",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "BEST SPARRING?",
+      "product": null,
+      "community": null,
+      "thread_id": "17998952232078840",
       "reply_id": null
     }
   ],
