@@ -1,5 +1,5 @@
 {
-  "counter": 167,
+  "counter": 168,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1799,6 +1799,19 @@
       "community": null,
       "thread_id": "17998952232078840",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T22:02:21+00:00",
+      "text": "Mitts or sparring: which one teaches you more in a month? 🥊\n\nOne gives you rounds you control. The other gives you rounds you don't.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "PADS OR BAGS?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18126942238940904",
+      "reply_id": "18121472480097474"
     }
   ],
   "ghosts": [
