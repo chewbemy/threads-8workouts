@@ -1,5 +1,5 @@
 {
-  "counter": 149,
+  "counter": 150,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1565,6 +1565,19 @@
       "community": null,
       "thread_id": "18113859110255187",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T13:02:25+00:00",
+      "text": "I thought boxing was the most street-proven style. Then I remembered the one whose street test is a guy in a suit falling over politely.\n\nWhich style's 'tested on the street' badge is just a claim? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "STREET PROOF?",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "18126029035985907",
+      "reply_id": "18120367505094220"
     }
   ],
   "ghosts": [
