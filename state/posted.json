@@ -1,5 +1,5 @@
 {
-  "counter": 165,
+  "counter": 166,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1773,6 +1773,19 @@
       "community": null,
       "thread_id": "18180266239453286",
       "reply_id": "17995048223862201"
+    },
+    {
+      "date": "2026-12-03T21:01:37+00:00",
+      "text": "I thought kicks were the hardest part of Muay Thai. Then I remembered the style where week one is bowing, week two is bowing properly, and sparring is 'advanced' somewhere around the next decade. ⚡\n\nNobody gets hit in the first lesson, but everybody gets plenty of practice saying hello.\n\nWhich style makes you bow more than you punch? Defend it. 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "BOW COUNT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18155808253556301",
+      "reply_id": null
     }
   ],
   "ghosts": [
