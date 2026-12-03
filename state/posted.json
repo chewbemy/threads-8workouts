@@ -1,5 +1,5 @@
 {
-  "counter": 162,
+  "counter": 163,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1734,6 +1734,19 @@
       "community": "mma",
       "thread_id": "18029673401876363",
       "reply_id": "18082522244597076"
+    },
+    {
+      "date": "2026-12-03T19:31:26+00:00",
+      "text": "Best middleweight of all time: Sugar Ray Robinson or Carlos Monzon? 💪\n\nFlash and footwork, or pressure and patience. Pick one.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "MIDDLE KING?",
+      "product": null,
+      "community": null,
+      "thread_id": "18150315658586432",
+      "reply_id": null
     }
   ],
   "ghosts": [
