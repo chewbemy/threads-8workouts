@@ -1,5 +1,5 @@
 {
-  "counter": 151,
+  "counter": 152,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1590,6 +1590,19 @@
       "product": null,
       "community": null,
       "thread_id": "17975746908076784",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T14:01:36+00:00",
+      "text": "⚡ Striker or grappler: who wins a fight with no rules and no referee?\n\nOne gets hit a lot. The other gets stuck a lot. Which one are you training to survive?",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18116512208272955",
       "reply_id": null
     }
   ],
