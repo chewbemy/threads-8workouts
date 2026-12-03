@@ -1,5 +1,5 @@
 {
-  "counter": 161,
+  "counter": 162,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1721,6 +1721,19 @@
       "community": null,
       "thread_id": "18442461604180071",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T19:02:25+00:00",
+      "text": "Some schools hand out belts like loyalty cards: twelve colours, glitter on the certificate, sparring that's 'light touch only'. ⚡\n\nBoxing's belt is a wet towel, a bell, and a coach yelling 'again' until your jab is honest.\n\nWhich style has the prettiest belt collection? Defend it. 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "BELT CHECK?",
+      "product": "desk_defense_free",
+      "community": "mma",
+      "thread_id": "18029673401876363",
+      "reply_id": "18082522244597076"
     }
   ],
   "ghosts": [
