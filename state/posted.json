@@ -1,5 +1,5 @@
 {
-  "counter": 170,
+  "counter": 171,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1838,6 +1838,19 @@
       "community": "mma",
       "thread_id": "18608149657069764",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T23:32:14+00:00",
+      "text": "Joe Louis or Jack Dempsey: whose gym would have been harder to survive?\n\nDifferent eras, different gloves, same question. Who would have made it through the first month of sparring? 🥊",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "judo-throw",
+      "card": "GYM OR GLORY?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17986173789139480",
+      "reply_id": "17890897077690482"
     }
   ],
   "ghosts": [
