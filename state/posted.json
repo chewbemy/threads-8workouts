@@ -1,5 +1,5 @@
 {
-  "counter": 152,
+  "counter": 153,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1604,6 +1604,19 @@
       "community": "boxing",
       "thread_id": "18116512208272955",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T14:32:07+00:00",
+      "text": "Best movie fight: Ip Man's kitchen brawl, Warrior's cage final, or Kickboxer's last bout? 🥊\n\nWhich one makes you check your footwork?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "BEST SCENE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18122363690076321",
+      "reply_id": "18137255761741038"
     }
   ],
   "ghosts": [
