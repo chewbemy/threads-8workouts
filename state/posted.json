@@ -1,5 +1,5 @@
 {
-  "counter": 150,
+  "counter": 151,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1578,6 +1578,19 @@
       "community": "mma",
       "thread_id": "18126029035985907",
       "reply_id": "18120367505094220"
+    },
+    {
+      "date": "2026-12-03T13:31:23+00:00",
+      "text": "Best female boxer of all time: Claressa Shields or Katie Taylor? 🥊\n\nName the fight that settles it.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "GOAT DEBATE",
+      "product": null,
+      "community": null,
+      "thread_id": "17975746908076784",
+      "reply_id": null
     }
   ],
   "ghosts": [
