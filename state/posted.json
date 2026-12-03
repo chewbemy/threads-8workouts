@@ -1,5 +1,5 @@
 {
-  "counter": 148,
+  "counter": 149,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1551,6 +1551,19 @@
       "product": null,
       "community": "boxing",
       "thread_id": "18136428091664741",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T12:31:24+00:00",
+      "text": "Best movie cornerman: Mickey or Mr. Miyagi? 🥊\n\nOne shouts until you move. The other makes you paint a fence first. Which corner do you pick?",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "BEST CORNER?",
+      "product": null,
+      "community": null,
+      "thread_id": "18113859110255187",
       "reply_id": null
     }
   ],
