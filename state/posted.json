@@ -1,5 +1,5 @@
 {
-  "counter": 164,
+  "counter": 165,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1760,6 +1760,19 @@
       "community": "boxing",
       "thread_id": "18114042494189973",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T20:32:12+00:00",
+      "text": "Best fight choreography in film: The Matrix or Crouching Tiger? 🥊\n\nOne flies on wires. The other keeps its feet on the ground. Which one would you rather train from?",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "WIRES OR REAL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18180266239453286",
+      "reply_id": "17995048223862201"
     }
   ],
   "ghosts": [
