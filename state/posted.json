@@ -1,5 +1,5 @@
 {
-  "counter": 147,
+  "counter": 148,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1539,6 +1539,19 @@
       "community": null,
       "thread_id": "18208456558376833",
       "reply_id": "18649933099058083"
+    },
+    {
+      "date": "2026-12-03T12:02:00+00:00",
+      "text": "Best UFC fighter ever: Georges St-Pierre, Anderson Silva or Jon Jones? 🥊\n\nName the fight that settles it, and tell us which version of them you'd want in your corner. ⚡",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MMA GOAT?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18136428091664741",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -1586,6 +1599,11 @@
       "date": "2026-12-02T12:01:27+00:00",
       "text": "Most embarrassing thing that ever happened to you in the gym? Ripped shorts, a bad slip, a wrong-bag moment? 🔥 One line. We've all been there. 💪",
       "thread_id": "18130517923851615"
+    },
+    {
+      "date": "2026-12-03T12:01:30+00:00",
+      "text": "Heavy bag or pads: which one do you secretly enjoy more? One word is enough. 🥊",
+      "thread_id": "18188154853426037"
     }
   ],
   "started": "2026-11-24"
