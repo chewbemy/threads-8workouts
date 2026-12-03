@@ -1,5 +1,5 @@
 {
-  "counter": 154,
+  "counter": 155,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1629,6 +1629,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18108169097202277",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T15:31:29+00:00",
+      "text": "Joe Frazier or George Foreman: who had the scarier left hook? 🥊\n\nPick one and name the round that sold you on it.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "LEFT HOOK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18040319387893904",
       "reply_id": null
     }
   ],
