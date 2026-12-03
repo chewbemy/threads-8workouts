@@ -1,5 +1,5 @@
 {
-  "counter": 169,
+  "counter": 170,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1824,6 +1824,19 @@
       "product": null,
       "community": null,
       "thread_id": "18193209100412228",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T23:01:37+00:00",
+      "text": "Some schools say perfect forms make you untouchable. Lovely theory. Then the partner steps left, and your form is still standing in the middle of the room, waiting for a bow. ⚡\n\nWhich style looks best from the front row and worst from the ring?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "FORM OR FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18608149657069764",
       "reply_id": null
     }
   ],
