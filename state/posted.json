@@ -1,5 +1,5 @@
 {
-  "counter": 155,
+  "counter": 156,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1643,6 +1643,19 @@
       "community": null,
       "thread_id": "18040319387893904",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-03T16:02:24+00:00",
+      "text": "Best chin in combat sports: Joe Louis, Gene Tunney or Chuck Wepner? 🥊\n\nOne pick. Which one would you bet your last tooth on?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "BEST CHIN?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18138342166670124",
+      "reply_id": "18157288501550359"
     }
   ],
   "ghosts": [
