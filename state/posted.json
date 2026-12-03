@@ -1,5 +1,5 @@
 {
-  "counter": 159,
+  "counter": 160,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1695,6 +1695,19 @@
       "community": null,
       "thread_id": "18375728743246814",
       "reply_id": "18123730037065412"
+    },
+    {
+      "date": "2026-12-03T18:01:37+00:00",
+      "text": "⚡ Best counterpuncher ever: Willie Pep or Floyd Mayweather?\n\nSame idea, different tools. Which one would you rewind on tape first?",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "COUNTER KING?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18107784845344454",
+      "reply_id": null
     }
   ],
   "ghosts": [
