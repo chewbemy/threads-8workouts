@@ -1,5 +1,5 @@
 {
-  "counter": 174,
+  "counter": 175,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1890,6 +1890,19 @@
       "community": "mma",
       "thread_id": "18130987286483738",
       "reply_id": "18123602185994097"
+    },
+    {
+      "date": "2026-12-04T13:31:21+00:00",
+      "text": "One more fight. One legend. Prime version, no farewell tour.\n\nSugar Ray Robinson, Muhammad Ali, Marvin Hagler or Manny Pacquiao?\n\nName the opponent you'd book for them. 💪",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "RUN IT BACK",
+      "product": null,
+      "community": null,
+      "thread_id": "18117444071169457",
+      "reply_id": null
     }
   ],
   "ghosts": [
