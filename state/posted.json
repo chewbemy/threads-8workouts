@@ -1,5 +1,5 @@
 {
-  "counter": 188,
+  "counter": 189,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2072,6 +2072,19 @@
       "community": "movies",
       "thread_id": "18501831916097562",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T20:32:09+00:00",
+      "text": "Which fight film got boxing most right: The Fighter, Million Dollar Baby or Raging Bull? 🥊\n\nOne sells the grind. One sells the corner. Which one would you actually trust in a real gym?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "kickboxers-ring",
+      "card": "REAL OR REEL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17901148281412726",
+      "reply_id": "17881685241567206"
     }
   ],
   "ghosts": [
