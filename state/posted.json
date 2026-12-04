@@ -1,5 +1,5 @@
 {
-  "counter": 191,
+  "counter": 192,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2111,6 +2111,19 @@
       "community": null,
       "thread_id": "18456252076126813",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T22:02:20+00:00",
+      "text": "I thought the best self-defence was the one with the most techniques. Then I remembered the seminar where the attacker always grabs the same wrist, from the same side, after a polite little nod.\n\nReal trouble doesn't wait for your turn or ask for permission.\n\nWhich style still rehearses the grab like it's a dinner invitation? Defend it. 💪",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "karate-vs-boxer",
+      "card": "POLITE GRAB?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17917225113561364",
+      "reply_id": "18652872091032185"
     }
   ],
   "ghosts": [
