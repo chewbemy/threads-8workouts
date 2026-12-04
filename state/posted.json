@@ -1,5 +1,5 @@
 {
-  "counter": 193,
+  "counter": 194,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2136,6 +2136,19 @@
       "product": null,
       "community": null,
       "thread_id": "18108166466664830",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T23:01:38+00:00",
+      "text": "Best final fight in a film: Gladiator's arena or Kill Bill's House of Blue Leaves? 🥊\n\nOne is a crowd, a sword and a long walk to the end. The other is a grudge with a lot of blood on the floor. Which one would you rewind first?",
+      "pillar": "movie_scenes",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "FINAL FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18137955523737833",
       "reply_id": null
     }
   ],
