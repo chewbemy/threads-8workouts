@@ -1,5 +1,5 @@
 {
-  "counter": 189,
+  "counter": 190,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2085,6 +2085,19 @@
       "community": null,
       "thread_id": "17901148281412726",
       "reply_id": "17881685241567206"
+    },
+    {
+      "date": "2026-12-04T21:02:25+00:00",
+      "text": "Jason Bourne or John Wick: who wins a close fight in a hotel corridor? 🥊\n\nOne plans the exit. The other reloads it.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "BOURNE VS WICK",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18119952122025992",
+      "reply_id": null
     }
   ],
   "ghosts": [
