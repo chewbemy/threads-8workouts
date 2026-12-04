@@ -1,5 +1,5 @@
 {
-  "counter": 172,
+  "counter": 173,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1863,6 +1863,19 @@
       "product": null,
       "community": "boxing",
       "thread_id": "17990813228917285",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T12:31:23+00:00",
+      "text": "Best movie sparring session: Rocky's meat locker or Fight Club's basement? 🥊\n\nOne has a coach yelling at the right moments. The other has a lot of bad decisions.",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "GYM OR CELLAR?",
+      "product": null,
+      "community": null,
+      "thread_id": "18123914822045459",
       "reply_id": null
     }
   ],
