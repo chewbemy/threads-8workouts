@@ -1,5 +1,5 @@
 {
-  "counter": 183,
+  "counter": 184,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2007,6 +2007,19 @@
       "community": null,
       "thread_id": "18136537642683088",
       "reply_id": "18043705106890469"
+    },
+    {
+      "date": "2026-12-04T18:01:30+00:00",
+      "text": "Most unrealistic move in a fight film: the spinning jump kick, the no-guard brawler, or the one-finger takedown?\n\nWhich one would have you tapping out before the opening credits finish? 🥊",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "FAKE MOVE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17970452964249555",
+      "reply_id": null
     }
   ],
   "ghosts": [
