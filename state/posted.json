@@ -1,5 +1,5 @@
 {
-  "counter": 192,
+  "counter": 193,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2124,6 +2124,19 @@
       "community": "boxing",
       "thread_id": "17917225113561364",
       "reply_id": "18652872091032185"
+    },
+    {
+      "date": "2026-12-04T22:31:18+00:00",
+      "text": "Old-school road work or modern strength lab: which one built the better fighter? 💪\n\nHills, a heavy bag and a skipping rope, or barbells and a clipboard. Pick one.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "ROAD OR LAB?",
+      "product": null,
+      "community": null,
+      "thread_id": "18108166466664830",
+      "reply_id": null
     }
   ],
   "ghosts": [
