@@ -46,6 +46,7 @@ MAX_LEN = 450  # Threads allows 500; we keep a margin
 CARD_RE = re.compile(r"^[A-Z0-9][A-Z0-9 ?!'&.-]{1,15}$")
 CARD_FALLBACK = ["WHO WINS?", "PICK ONE", "GOAT?", "YOUR CALL", "ROUND ONE"]
 CARD_SUB = {"debate": "FIGHT DEBATE", "style_wars": "STYLE WARS", "movies": "FIGHT FILMS",
+            "movie_scenes": "FIGHT FILMS", "movie_realism": "MOVIE VS REALITY", "movie_matchups": "WHO WINS?",
             "legends": "LEGENDS ONLY"}
 
 
