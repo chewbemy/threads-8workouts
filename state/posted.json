@@ -1,5 +1,5 @@
 {
-  "counter": 175,
+  "counter": 176,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1902,6 +1902,19 @@
       "product": null,
       "community": null,
       "thread_id": "18117444071169457",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T14:01:33+00:00",
+      "text": "Best jab of all time: Larry Holmes or Wladimir Klitschko? ⚡\n\nOne feels like a steady rope you can't cut. The other feels like a ladder you climb one rung at a time.\n\nWhich one would you rather train to beat?",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "BEST JAB?",
+      "product": null,
+      "community": "boxing",
+      "thread_id": "18117409481272218",
       "reply_id": null
     }
   ],
