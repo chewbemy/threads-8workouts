@@ -1,5 +1,5 @@
 {
-  "counter": 176,
+  "counter": 177,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1916,6 +1916,19 @@
       "community": "boxing",
       "thread_id": "18117409481272218",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T14:32:08+00:00",
+      "text": "Best training montage: Rocky IV's snow sprints or Cobra Kai's dojo drills? 🥊\n\nWhich one would actually make you faster by Friday?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "kickboxers-ring",
+      "card": "BEST MONTAGE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18116195114133602",
+      "reply_id": "18190935016419169"
     }
   ],
   "ghosts": [
