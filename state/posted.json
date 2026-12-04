@@ -1,5 +1,5 @@
 {
-  "counter": 180,
+  "counter": 181,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1968,6 +1968,19 @@
       "community": "boxing",
       "thread_id": "18166536901453617",
       "reply_id": "18016829909767168"
+    },
+    {
+      "date": "2026-12-04T16:31:22+00:00",
+      "text": "Best anime fight: Dragon Ball's Cell Games or Attack on Titan's rooftop? 💪\n\nOne is long-range kicks and big energy. The other is tight, fast and hard to follow. Which one would you pause on first?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "ANIME FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18060069704807936",
+      "reply_id": null
     }
   ],
   "ghosts": [
