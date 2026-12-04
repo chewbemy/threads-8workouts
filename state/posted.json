@@ -1,5 +1,5 @@
 {
-  "counter": 194,
+  "counter": 195,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2150,6 +2150,19 @@
       "community": "movies",
       "thread_id": "18137955523737833",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T23:32:03+00:00",
+      "text": "💪 Best combination puncher ever: Aaron Pryor or Emile Griffith?\n\nOne lives on fast bursts. The other builds rounds like a slow ratchet. Which one would you rather trade with in round one?",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "ring-sparring",
+      "card": "BEST COMBOS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18145028902711962",
+      "reply_id": "17972469768237812"
     }
   ],
   "ghosts": [
