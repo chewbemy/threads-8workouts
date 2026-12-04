@@ -1,5 +1,5 @@
 {
-  "counter": 190,
+  "counter": 191,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2097,6 +2097,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18119952122025992",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T21:31:21+00:00",
+      "text": "Enter the Dragon or Ong-Bak: which fight film would you rather train from? 🔥\n\nOne has the mirror hall and the showmanship. The other has the elbows and the raw grit.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "FIGHT FILM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18456252076126813",
       "reply_id": null
     }
   ],
