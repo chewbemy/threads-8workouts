@@ -1,5 +1,5 @@
 {
-  "counter": 182,
+  "counter": 183,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1994,6 +1994,19 @@
       "community": "movies",
       "thread_id": "17879530293586761",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T17:32:13+00:00",
+      "text": "Ivan Drago or Yuri Boyka: who wins a fight that goes past round three? ⚡\n\nOne hits like a machine. The other trains like he has nothing left to lose.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "ring-sparring",
+      "card": "WHO WINS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18136537642683088",
+      "reply_id": "18043705106890469"
     }
   ],
   "ghosts": [
