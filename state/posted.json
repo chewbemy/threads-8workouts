@@ -1,5 +1,5 @@
 {
-  "counter": 185,
+  "counter": 186,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2033,6 +2033,19 @@
       "community": null,
       "thread_id": "18123193939999061",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T19:02:32+00:00",
+      "text": "Best rivalry in boxing: Arturo Gatti vs Micky Ward, or Marvin Hagler vs Thomas Hearns? 🥊\n\nTwo rivalries, two kinds of pressure. Which one would you study before a week of sparring?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "touch-gloves",
+      "card": "RIVALRY PICK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17976058125188409",
+      "reply_id": "18013196814006923"
     }
   ],
   "ghosts": [
