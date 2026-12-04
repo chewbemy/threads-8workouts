@@ -1,5 +1,5 @@
 {
-  "counter": 184,
+  "counter": 185,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2019,6 +2019,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17970452964249555",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T18:31:25+00:00",
+      "text": "Crane, tiger, dragon: the moves get fancy names, then sparring turns them into a polite step back. Which style's animal moves get the most work? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "ANIMAL MOVES?",
+      "product": null,
+      "community": null,
+      "thread_id": "18123193939999061",
       "reply_id": null
     }
   ],
