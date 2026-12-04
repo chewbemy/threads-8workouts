@@ -1,5 +1,5 @@
 {
-  "counter": 186,
+  "counter": 187,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2046,6 +2046,19 @@
       "community": "boxing",
       "thread_id": "17976058125188409",
       "reply_id": "18013196814006923"
+    },
+    {
+      "date": "2026-12-04T19:31:20+00:00",
+      "text": "Best head movement ever: Floyd Mayweather or Naseem Hamed? 🥊\n\nSlip, roll or sit-back: whose version survives a live round?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "HEAD MOVEMENT?",
+      "product": null,
+      "community": null,
+      "thread_id": "17981298087136665",
+      "reply_id": null
     }
   ],
   "ghosts": [
