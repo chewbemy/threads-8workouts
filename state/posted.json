@@ -1,5 +1,5 @@
 {
-  "counter": 179,
+  "counter": 180,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -1955,6 +1955,19 @@
       "community": null,
       "thread_id": "18119817217839974",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T16:02:24+00:00",
+      "text": "⚡ Best defensive fighter ever: Pernell Whitaker or Roy Jones Jr.?\n\nOne pick. Which one would you least want to find with a clean punch?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "karate-vs-boxer",
+      "card": "BEST DEFENCE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18166536901453617",
+      "reply_id": "18016829909767168"
     }
   ],
   "ghosts": [
