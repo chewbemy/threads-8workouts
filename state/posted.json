@@ -1,5 +1,5 @@
 {
-  "counter": 200,
+  "counter": 201,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2228,6 +2228,19 @@
       "community": "movies",
       "thread_id": "17970010253999321",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T14:32:05+00:00",
+      "text": "Best chin of all time: Joe Frazier, Ken Norton or Bernard Hopkins? 💪\n\nWho would you bet on to stay standing the longest?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "flying-kick",
+      "card": "BEST CHIN?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18225599638345342",
+      "reply_id": "18107232002018401"
     }
   ],
   "ghosts": [
