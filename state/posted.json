@@ -1,5 +1,5 @@
 {
-  "counter": 214,
+  "counter": 215,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2409,6 +2409,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17965861302247951",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T21:31:18+00:00",
+      "text": "Best left hook ever: Juan Manuel Marquez or Sugar Ray Leonard? 🔥\n\nWhich one would you rather see coming in round one?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "BEST LEFT?",
+      "product": null,
+      "community": null,
+      "thread_id": "17924319327455765",
       "reply_id": null
     }
   ],
