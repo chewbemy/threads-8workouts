@@ -1,5 +1,5 @@
 {
-  "counter": 212,
+  "counter": 213,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2384,6 +2384,19 @@
       "community": "movies",
       "thread_id": "18038075951888498",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T20:32:20+00:00",
+      "text": "Best fight in a Western: the saloon showdown in Unforgiven or the village standoff in The Magnificent Seven? 🔥\n\nOne is quick, ugly and over before anyone is ready. The other is slow until it isn't. Which one would you rather learn timing from?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "flying-kick",
+      "card": "BEST FIGHT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18444683377196599",
+      "reply_id": "18086565128397507"
     }
   ],
   "ghosts": [
