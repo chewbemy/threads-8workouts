@@ -1,5 +1,5 @@
 {
-  "counter": 201,
+  "counter": 202,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2241,6 +2241,19 @@
       "community": null,
       "thread_id": "18225599638345342",
       "reply_id": "18107232002018401"
+    },
+    {
+      "date": "2026-12-05T15:01:31+00:00",
+      "text": "Best counter puncher: Willie Pep or Ezzard Charles? ⚡\n\nOne slips, then sticks. Which one would you rather trade with on a tired Friday?",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "WHO COUNTERS?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18111821564249123",
+      "reply_id": null
     }
   ],
   "ghosts": [
