@@ -1,5 +1,5 @@
 {
-  "counter": 208,
+  "counter": 209,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2331,6 +2331,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18090742916319076",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T18:31:25+00:00",
+      "text": "Best body puncher ever: Julio Cesar Chavez or Gennady Golovkin? 🥊\n\nOne wore opponents down from the belt up, round after round. The other made the ribs feel like they'd been called in for a meeting.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "BODY SHOTS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18138566980822757",
       "reply_id": null
     }
   ],
