@@ -1,5 +1,5 @@
 {
-  "counter": 204,
+  "counter": 205,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2280,6 +2280,19 @@
       "community": "boxing",
       "thread_id": "17896665708618869",
       "reply_id": "18403287037160827"
+    },
+    {
+      "date": "2026-12-05T16:31:22+00:00",
+      "text": "Favourite martial arts film: Drunken Master or The Karate Kid? 🥊\n\nPick the one that has you limping to the gym on Monday.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "PICK A FILM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18152071009492211",
+      "reply_id": null
     }
   ],
   "ghosts": [
