@@ -1,5 +1,5 @@
 {
-  "counter": 211,
+  "counter": 212,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2370,6 +2370,19 @@
       "product": null,
       "community": null,
       "thread_id": "18124635056592357",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T20:01:33+00:00",
+      "text": "Best training montage: Crouching Tiger's bamboo forest or Kickboxer's jungle camp? 🥊\n\nOne is all balance and floaty footwork. The other is grit, sweat and a lot of heavy bags.\n\nWhich one would you rather do in a proper gym?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "BAMBOO OR CAMP?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18038075951888498",
       "reply_id": null
     }
   ],
