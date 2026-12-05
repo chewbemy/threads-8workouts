@@ -1,5 +1,5 @@
 {
-  "counter": 209,
+  "counter": 210,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2345,6 +2345,19 @@
       "community": null,
       "thread_id": "18138566980822757",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T19:02:18+00:00",
+      "text": "Movie fighters somehow leave the ring with a clean shirt and perfect hair. Which one would look like a wet towel after one real amateur round?\n\nThe tux-wearing spy, the saloon cowboy or the hero who only gets one scratch on the cheek? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "CLEAN SHIRT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18136424785744512",
+      "reply_id": "18169619056487613"
     }
   ],
   "ghosts": [
