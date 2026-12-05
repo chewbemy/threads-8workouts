@@ -1,5 +1,5 @@
 {
-  "counter": 202,
+  "counter": 203,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2253,6 +2253,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18111821564249123",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T15:31:23+00:00",
+      "text": "Which movie got clinch work most right: Warrior, Southpaw or Bloodsport? 🥊\n\nBe honest. Which one would have you wrestling for a neck by round two?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "CLINCH FILM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18222677569314985",
       "reply_id": null
     }
   ],
