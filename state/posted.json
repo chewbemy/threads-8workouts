@@ -1,5 +1,5 @@
 {
-  "counter": 195,
+  "counter": 196,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2163,6 +2163,19 @@
       "community": null,
       "thread_id": "18145028902711962",
       "reply_id": "17972469768237812"
+    },
+    {
+      "date": "2026-12-05T12:01:58+00:00",
+      "text": "Which movie villain is still explaining the plan when the first jab lands: the cat-stroking boss, the laser-lair genius or the metal-hand henchman? ⚡",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TALKS TOO MUCH",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18004528134010601",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -2220,6 +2233,11 @@
       "date": "2026-12-04T12:01:27+00:00",
       "text": "If you had to walk out to one song for a fight tomorrow, what would it be? One song, no skipping. 🥊",
       "thread_id": "18103149755560019"
+    },
+    {
+      "date": "2026-12-05T12:01:30+00:00",
+      "text": "What's the one thing your coach yells that you still hear mid-round? One line, no edits. 🥊",
+      "thread_id": "17983639892914417"
     }
   ],
   "started": "2026-11-24"
