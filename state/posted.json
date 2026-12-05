@@ -1,5 +1,5 @@
 {
-  "counter": 213,
+  "counter": 214,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2397,6 +2397,19 @@
       "community": null,
       "thread_id": "18444683377196599",
       "reply_id": "18086565128397507"
+    },
+    {
+      "date": "2026-12-05T21:01:44+00:00",
+      "text": "I thought full contact was the only honest sparring. Then I remembered the point class where the scoreboard beeps before the kick lands. Nobody got hit. Everybody got a trophy. ⚡\n\nWhich style's scoring has never once made anyone taste blood? Defend it.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "TOUCH OR NOT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17965861302247951",
+      "reply_id": null
     }
   ],
   "ghosts": [
