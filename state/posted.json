@@ -1,5 +1,5 @@
 {
-  "counter": 210,
+  "counter": 211,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2358,6 +2358,19 @@
       "community": "boxing",
       "thread_id": "18136424785744512",
       "reply_id": "18169619056487613"
+    },
+    {
+      "date": "2026-12-05T19:31:24+00:00",
+      "text": "Rocky Balboa or Bane: who wins a clinch that lasts all three rounds?\n\nOne runs on heart and a left hook. The other just squeezes until the bell. ⚡",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "CLINCH WAR",
+      "product": null,
+      "community": null,
+      "thread_id": "18124635056592357",
+      "reply_id": null
     }
   ],
   "ghosts": [
