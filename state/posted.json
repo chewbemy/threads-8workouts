@@ -1,5 +1,5 @@
 {
-  "counter": 196,
+  "counter": 197,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2175,6 +2175,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18004528134010601",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T12:31:29+00:00",
+      "text": "Po from Kung Fu Panda or Hit-Girl from Kick-Ass: who wins a sparring round? 🥊\n\nOne trains on noodles and bounce. The other trains on pure nerve and no sleep.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "WHO WINS?",
+      "product": null,
+      "community": null,
+      "thread_id": "17895746139618817",
       "reply_id": null
     }
   ],
