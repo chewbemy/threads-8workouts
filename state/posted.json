@@ -1,5 +1,5 @@
 {
-  "counter": 206,
+  "counter": 207,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2306,6 +2306,19 @@
       "community": "movies",
       "thread_id": "17873593485662349",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T17:32:11+00:00",
+      "text": "Boxers say kickers forgot their hands. Kickers say boxers forgot their legs. Grapplers say you're both just standing up for the good part. 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "emblem-gloves",
+      "card": "STYLE WARS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17972178675209872",
+      "reply_id": "18070115747633129"
     }
   ],
   "ghosts": [
