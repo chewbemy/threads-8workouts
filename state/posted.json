@@ -1,5 +1,5 @@
 {
-  "counter": 207,
+  "counter": 208,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2319,6 +2319,19 @@
       "community": null,
       "thread_id": "17972178675209872",
       "reply_id": "18070115747633129"
+    },
+    {
+      "date": "2026-12-05T18:01:44+00:00",
+      "text": "Best decade for heavyweights: the 1930s, the 1970s or the 1990s? 💪\n\nName the champion who owned it. Then defend him like your dinner depends on it.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "BEST DECADE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18090742916319076",
+      "reply_id": null
     }
   ],
   "ghosts": [
