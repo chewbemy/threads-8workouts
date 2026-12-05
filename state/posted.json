@@ -1,5 +1,5 @@
 {
-  "counter": 215,
+  "counter": 216,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2423,6 +2423,19 @@
       "community": null,
       "thread_id": "17924319327455765",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T22:02:14+00:00",
+      "text": "Best knockout artist: Sonny Liston or Earnie Shavers? 🥊\n\nOne is a slow, heavy walk-down. The other is a short, wild swing. Which one would you rather keep your chin away from in sparring?",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "KO ARTIST?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18115395164230947",
+      "reply_id": "18197910193403798"
     }
   ],
   "ghosts": [
