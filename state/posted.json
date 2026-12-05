@@ -1,5 +1,5 @@
 {
-  "counter": 216,
+  "counter": 217,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2436,6 +2436,19 @@
       "community": "boxing",
       "thread_id": "18115395164230947",
       "reply_id": "18197910193403798"
+    },
+    {
+      "date": "2026-12-05T22:31:26+00:00",
+      "text": "Which movie hero gets disqualified first in a real bout? The door-headbutter, the post-bell brawler, or the no-guard hero? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "DQ FIRST?",
+      "product": null,
+      "community": null,
+      "thread_id": "18138679157501647",
+      "reply_id": null
     }
   ],
   "ghosts": [
