@@ -1,5 +1,5 @@
 {
-  "counter": 205,
+  "counter": 206,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2292,6 +2292,19 @@
       "product": null,
       "community": null,
       "thread_id": "18152071009492211",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T17:01:32+00:00",
+      "text": "Best comedy fight: Hot Fuzz's supermarket or Kung Fu Hustle's apartment block? 🔥\n\nOne is a shop turned into a warzone. The other is a whole building turned into a weapon.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "FUNNIEST FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17873593485662349",
       "reply_id": null
     }
   ],
