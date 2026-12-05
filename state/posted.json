@@ -1,5 +1,5 @@
 {
-  "counter": 197,
+  "counter": 198,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2189,6 +2189,19 @@
       "community": null,
       "thread_id": "17895746139618817",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-05T13:02:12+00:00",
+      "text": "Best movie corner man: Mickey Goldmill or Mr Miyagi? 🥊\n\nOne shouts. One makes you sand the floor. Which one gets you through round ten?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "CORNER MAN?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18134469658694004",
+      "reply_id": "18064118663646683"
     }
   ],
   "ghosts": [
