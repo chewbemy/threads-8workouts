@@ -1,5 +1,5 @@
 {
-  "counter": 228,
+  "counter": 229,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2592,6 +2592,19 @@
       "community": "boxing",
       "thread_id": "17918639409555888",
       "reply_id": "17922040251542552"
+    },
+    {
+      "date": "2026-12-06T16:31:16+00:00",
+      "text": "Best rivalry in boxing: Hagler vs Hearns or Ali vs Frazier? 🔥\n\nOne was a three-round car crash. The other took three fights to settle the argument. Which one would you rewind first?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "BEST RIVALRY?",
+      "product": null,
+      "community": null,
+      "thread_id": "18001015872029079",
+      "reply_id": null
     }
   ],
   "ghosts": [
