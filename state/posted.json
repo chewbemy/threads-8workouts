@@ -1,5 +1,5 @@
 {
-  "counter": 230,
+  "counter": 231,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2618,6 +2618,19 @@
       "community": "movies",
       "thread_id": "18135100184495182",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T17:32:08+00:00",
+      "text": "Best boxer of all time: Sugar Ray Robinson or Muhammad Ali? 🥊\n\nOne moved with a rhythm you could set a clock by. The other made his feet look lazy and still got you looking at the wrong corner. Which one would you rather chase around the ring?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "BEST BOXER?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18115319621231895",
+      "reply_id": "17994369942096949"
     }
   ],
   "ghosts": [
