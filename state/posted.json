@@ -1,5 +1,5 @@
 {
-  "counter": 240,
+  "counter": 241,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2748,6 +2748,19 @@
       "community": "boxing",
       "thread_id": "18028777454942371",
       "reply_id": "17924880504526077"
+    },
+    {
+      "date": "2026-12-06T22:31:24+00:00",
+      "text": "Best one-take fight: Oldboy's hallway or Daredevil's hallway? 🔥\n\nOne is a corridor of heavy hammer blows. The other keeps the camera moving until you're out of breath too.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "ONE TAKE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18112607225358857",
+      "reply_id": null
     }
   ],
   "ghosts": [
