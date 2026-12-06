@@ -1,5 +1,5 @@
 {
-  "counter": 229,
+  "counter": 230,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2604,6 +2604,19 @@
       "product": null,
       "community": null,
       "thread_id": "18001015872029079",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T17:01:33+00:00",
+      "text": "Rooftop spin kick or table-top flip: which movie move would leave you dizzy before you reach the bag? 🥊\n\nNo stunt double. Just your balance and a hard floor.",
+      "pillar": "movie_realism",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "REAL OR REEL?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18135100184495182",
       "reply_id": null
     }
   ],
