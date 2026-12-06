@@ -1,5 +1,5 @@
 {
-  "counter": 239,
+  "counter": 240,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2735,6 +2735,19 @@
       "community": null,
       "thread_id": "18100057139144896",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T22:02:19+00:00",
+      "text": "Best fight on a slippery floor: Kill Bill's snow or Drunken Master's wine shop? ⚡\n\nWhich one would have you checking your footwork before your hands?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "SLIP OR STAY?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18028777454942371",
+      "reply_id": "17924880504526077"
     }
   ],
   "ghosts": [
