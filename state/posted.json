@@ -1,5 +1,5 @@
 {
-  "counter": 219,
+  "counter": 220,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2475,6 +2475,19 @@
       "community": null,
       "thread_id": "17895005223685931",
       "reply_id": "18138575560664598"
+    },
+    {
+      "date": "2026-12-06T12:01:52+00:00",
+      "text": "Best fight in a non-action film: Fight Club's basement or The Wrestler's last ring? 🔥\n\nOne is a cramped room full of bad ideas. The other is a body that's had enough and keeps going anyway.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "DRAMA FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18036359294884695",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -2537,6 +2550,11 @@
       "date": "2026-12-05T12:01:30+00:00",
       "text": "What's the one thing your coach yells that you still hear mid-round? One line, no edits. 🥊",
       "thread_id": "17983639892914417"
+    },
+    {
+      "date": "2026-12-06T12:01:25+00:00",
+      "text": "🥊 Who's the sparring partner who taught you the most? Do they even know it? One nickname is enough.",
+      "thread_id": "17956158261300805"
     }
   ],
   "started": "2026-11-24"
