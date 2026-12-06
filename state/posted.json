@@ -1,5 +1,5 @@
 {
-  "counter": 242,
+  "counter": 243,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2774,6 +2774,19 @@
       "community": "movies",
       "thread_id": "17892986754475620",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T23:32:10+00:00",
+      "text": "I thought the most dangerous style was the one with the scariest name. Then I remembered the one whose big secret is learning to fall over nicely. ⚡\n\nEvery style claims it's the real deal. Defend yours in one line: what does it teach that still works when your partner moves?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "STYLE WAR?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18001897377051868",
+      "reply_id": "18118221440522507"
     }
   ],
   "ghosts": [
