@@ -1,5 +1,5 @@
 {
-  "counter": 236,
+  "counter": 237,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2696,6 +2696,19 @@
       "community": "movies",
       "thread_id": "18122801210089750",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T20:32:14+00:00",
+      "text": "🔥 Best defence ever: Pernell Whitaker or Floyd Mayweather?\n\nOne made missing look like an art form. The other made the gloves look a foot too short. Which one would you study first to learn how to stay out of reach?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "BEST DEFENCE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17974215038960165",
+      "reply_id": "18117898351853857"
     }
   ],
   "ghosts": [
