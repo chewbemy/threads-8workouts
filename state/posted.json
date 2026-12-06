@@ -1,5 +1,5 @@
 {
-  "counter": 235,
+  "counter": 236,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2682,6 +2682,19 @@
       "product": null,
       "community": null,
       "thread_id": "17917827852556434",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T20:01:27+00:00",
+      "text": "Boxing film with the most honest footwork: Million Dollar Baby, Creed or Raging Bull? 🥊\n\nPick one and tell me which scene made you look down at your own feet.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "FOOTWORK?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18122801210089750",
       "reply_id": null
     }
   ],
