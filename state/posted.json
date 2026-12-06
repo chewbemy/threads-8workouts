@@ -1,5 +1,5 @@
 {
-  "counter": 234,
+  "counter": 235,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2670,6 +2670,19 @@
       "community": "boxing",
       "thread_id": "17909209206606497",
       "reply_id": "17909023698672051"
+    },
+    {
+      "date": "2026-12-06T19:31:27+00:00",
+      "text": "I thought every style agreed on keeping your hands up. Then I remembered the one where you hang them by your hips, look relaxed and wait for your opponent to get bored.\n\nWhich style has the most confident stance and the least sparring? Defend it. 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "STYLE WAR?",
+      "product": null,
+      "community": null,
+      "thread_id": "17917827852556434",
+      "reply_id": null
     }
   ],
   "ghosts": [
