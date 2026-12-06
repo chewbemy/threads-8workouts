@@ -1,5 +1,5 @@
 {
-  "counter": 220,
+  "counter": 221,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2487,6 +2487,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18036359294884695",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T12:31:21+00:00",
+      "text": "I thought the best martial art was the one with the longest kata list. Then I remembered the opponent never agreed to the choreography.\n\nWhich style still expects the partner to freeze for step three of the set? Tell me why it works. ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "KATA OR CLASH?",
+      "product": null,
+      "community": null,
+      "thread_id": "18102707603455240",
       "reply_id": null
     }
   ],
