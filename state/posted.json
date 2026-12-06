@@ -1,5 +1,5 @@
 {
-  "counter": 241,
+  "counter": 242,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2760,6 +2760,19 @@
       "product": null,
       "community": null,
       "thread_id": "18112607225358857",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T23:01:38+00:00",
+      "text": "Which movie hero runs out of gas first in a real three-round spar: Ip Man, Snake Eyes or the Kill Bill bride? 💪\n\nChoreography runs on rehearsal. Real rounds run on lungs. Who needs the water bottle by round two?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "GAS TANK?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17892986754475620",
       "reply_id": null
     }
   ],
