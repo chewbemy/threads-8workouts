@@ -1,5 +1,5 @@
 {
-  "counter": 225,
+  "counter": 226,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2553,6 +2553,19 @@
       "community": null,
       "thread_id": "18129247496515226",
       "reply_id": "18131442109852829"
+    },
+    {
+      "date": "2026-12-06T15:01:31+00:00",
+      "text": "Most unrealistic movie technique: the one-inch punch, the wall-run kick or the slow-mo flying spin? 🥊\n\nPick the one that would have you tapping out in the gym by Tuesday.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "FAKE OR REAL?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18116756387154449",
+      "reply_id": null
     }
   ],
   "ghosts": [
