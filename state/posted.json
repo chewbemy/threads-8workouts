@@ -1,5 +1,5 @@
 {
-  "counter": 226,
+  "counter": 227,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2565,6 +2565,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18116756387154449",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T15:31:27+00:00",
+      "text": "Best animated fight: Spider-Man's subway brawl or Ninja Scroll's blade duels? ⚡\n\nOne is noise, swing and a train full of chaos. The other is steel, timing and very few wasted frames.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "CARTOON FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18461857933126923",
       "reply_id": null
     }
   ],
