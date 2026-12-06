@@ -1,5 +1,5 @@
 {
-  "counter": 232,
+  "counter": 233,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2643,6 +2643,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17996372249859016",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T18:31:37+00:00",
+      "text": "Best fight in a tight space: The Raid or Enter the Dragon's hall of mirrors? 🥊\n\nOne is a building full of bad news, one floor at a time. The other is a room where you can't tell which opponent is real. Which one would have you checking your guard on the way to the bathroom?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "MIRROR ROOM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18078817352759199",
       "reply_id": null
     }
   ],
