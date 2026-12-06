@@ -1,5 +1,5 @@
 {
-  "counter": 222,
+  "counter": 223,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2514,6 +2514,19 @@
       "community": "boxing",
       "thread_id": "18649315315015345",
       "reply_id": "18131783255303986"
+    },
+    {
+      "date": "2026-12-06T13:31:23+00:00",
+      "text": "Best jab ever: Larry Holmes or Wladimir Klitschko? 🥊\n\nPick one, then spend a month copying it on the bag.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "BEST JAB?",
+      "product": null,
+      "community": null,
+      "thread_id": "18033520079878343",
+      "reply_id": null
     }
   ],
   "ghosts": [
