@@ -1,5 +1,5 @@
 {
-  "counter": 231,
+  "counter": 232,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2631,6 +2631,19 @@
       "community": null,
       "thread_id": "18115319621231895",
       "reply_id": "17994369942096949"
+    },
+    {
+      "date": "2026-12-06T18:01:36+00:00",
+      "text": "Jason Bourne or John Wick: who wins a hotel stairwell fight? 🥊\n\nOne improvises with whatever is nearby. The other has already counted the exits.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17996372249859016",
+      "reply_id": null
     }
   ],
   "ghosts": [
