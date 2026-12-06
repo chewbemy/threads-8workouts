@@ -1,5 +1,5 @@
 {
-  "counter": 221,
+  "counter": 222,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2501,6 +2501,19 @@
       "community": null,
       "thread_id": "18102707603455240",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T13:02:15+00:00",
+      "text": "Who would you bring back for one more fight: Roy Jones Jr or Sugar Ray Robinson? 🥊\n\nOne name, one reason. Go.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "judo-throw",
+      "card": "RUN IT BACK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18649315315015345",
+      "reply_id": "18131783255303986"
     }
   ],
   "ghosts": [
