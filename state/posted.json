@@ -1,5 +1,5 @@
 {
-  "counter": 238,
+  "counter": 239,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2721,6 +2721,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18617725006067249",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T21:31:25+00:00",
+      "text": "Furiosa from Mad Max or Ting from Ong-Bak: who wins a scrap on a narrow bridge? 🔥\n\nOne fights with a truck's worth of momentum. The other has been using his elbows like hammers since the first reel.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "WHO WINS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18100057139144896",
       "reply_id": null
     }
   ],
