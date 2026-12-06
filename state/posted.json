@@ -1,5 +1,5 @@
 {
-  "counter": 233,
+  "counter": 234,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2657,6 +2657,19 @@
       "community": null,
       "thread_id": "18078817352759199",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-06T19:02:30+00:00",
+      "text": "Best fight in a crime comedy: Snatch's bare-knuckle ring or Lock Stock's pub brawl? 🥊\n\nOne is bare knuckles and bad tempers. The other is a pub full of mates and worse decisions.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "judo-throw",
+      "card": "PICK A FIGHT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17909209206606497",
+      "reply_id": "17909023698672051"
     }
   ],
   "ghosts": [
