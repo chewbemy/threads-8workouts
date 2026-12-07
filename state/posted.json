@@ -1,5 +1,5 @@
 {
-  "counter": 250,
+  "counter": 251,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2877,6 +2877,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18394019791239642",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T15:31:28+00:00",
+      "text": "Best champion of a decade: Julio César Chávez or Oscar De La Hoya? 💪\n\nOne pressed forward like the ring owed him money. The other kept the jab honest and the feet busy.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "BEST DECADE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18153933298560985",
       "reply_id": null
     }
   ],
