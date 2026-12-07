@@ -1,5 +1,5 @@
 {
-  "counter": 243,
+  "counter": 244,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2787,6 +2787,19 @@
       "community": null,
       "thread_id": "18001897377051868",
       "reply_id": "18118221440522507"
+    },
+    {
+      "date": "2026-12-07T12:01:50+00:00",
+      "text": "Mike Tyson or George Foreman: whose first round would you rather survive? 💪\n\nOne came forward like a storm front. The other stood tall, waited, and let you make the mistake for him.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FIRST ROUND?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17896268586686771",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -2854,6 +2867,11 @@
       "date": "2026-12-06T12:01:25+00:00",
       "text": "🥊 Who's the sparring partner who taught you the most? Do they even know it? One nickname is enough.",
       "thread_id": "17956158261300805"
+    },
+    {
+      "date": "2026-12-07T12:01:24+00:00",
+      "text": "Rest day, for real: do you actually sit still, or do you sneak in a few push-ups anyway? Be honest. 💪",
+      "thread_id": "18127993267965689"
     }
   ],
   "started": "2026-11-24"
