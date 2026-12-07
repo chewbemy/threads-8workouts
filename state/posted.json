@@ -1,5 +1,5 @@
 {
-  "counter": 266,
+  "counter": 267,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3086,6 +3086,19 @@
       "community": "movies",
       "thread_id": "18017908974313787",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T23:32:14+00:00",
+      "text": "Best UFC fighter ever: Georges St-Pierre or Anderson Silva? 💪\n\nOne built a complete game brick by brick. The other made the strange look routine.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "karate-vs-boxer",
+      "card": "BEST UFC?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17879929767588266",
+      "reply_id": "18111049142630708"
     }
   ],
   "ghosts": [
