@@ -1,5 +1,5 @@
 {
-  "counter": 260,
+  "counter": 261,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3008,6 +3008,19 @@
       "community": "movies",
       "thread_id": "18383088811240873",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T20:32:07+00:00",
+      "text": "Best kitchen fight: Kung Fu Hustle or The Protector? 🥊\n\nPick one and name the single move you'd steal for the bag.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "touch-gloves",
+      "card": "KITCHEN FIGHT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18106324586052799",
+      "reply_id": "18111737989958630"
     }
   ],
   "ghosts": [
