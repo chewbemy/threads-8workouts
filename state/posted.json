@@ -1,5 +1,5 @@
 {
-  "counter": 261,
+  "counter": 262,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3021,6 +3021,19 @@
       "community": null,
       "thread_id": "18106324586052799",
       "reply_id": "18111737989958630"
+    },
+    {
+      "date": "2026-12-07T21:01:31+00:00",
+      "text": "Best fight in a non-action film: Fight Club's first brawl or Scott Pilgrim's bass duel? 🔥\n\nOne is sweaty, raw and a bit too real. The other is cartoon timing with a bass guitar.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "WHICH FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18083440205737463",
+      "reply_id": null
     }
   ],
   "ghosts": [
