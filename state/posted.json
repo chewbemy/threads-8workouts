@@ -1,5 +1,5 @@
 {
-  "counter": 256,
+  "counter": 257,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2955,6 +2955,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18110881049365552",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T18:31:23+00:00",
+      "text": "No-touch knockouts are the cheapest magic trick in the dojo. 🥊\n\nTell the pad holder you can drop someone from three metres away, then ask them to stand still for the demo.\n\nYour style, your rules. Defend it in one line.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "NO-TOUCH?",
+      "product": null,
+      "community": null,
+      "thread_id": "17912972673667453",
       "reply_id": null
     }
   ],
