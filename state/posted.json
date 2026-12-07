@@ -1,5 +1,5 @@
 {
-  "counter": 262,
+  "counter": 263,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3033,6 +3033,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18083440205737463",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T21:31:19+00:00",
+      "text": "Which movie hero's guard collapses first in a real clinch: Neo, Ethan Hunt or John McClane? 💪\n\nDefend your pick in one line.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "CLINCH TEST?",
+      "product": null,
+      "community": null,
+      "thread_id": "17895264600453582",
       "reply_id": null
     }
   ],
