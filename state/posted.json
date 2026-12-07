@@ -1,5 +1,5 @@
 {
-  "counter": 246,
+  "counter": 247,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2826,6 +2826,19 @@
       "community": "boxing",
       "thread_id": "18185806237442663",
       "reply_id": "18232840237328272"
+    },
+    {
+      "date": "2026-12-07T13:31:22+00:00",
+      "text": "Best tournament movie: Bloodsport or Undisputed 2? 🥊\n\nOne is a bare-bones bracket full of big men and bad lighting. The other has a prison, a grudge and a lot of heavy bags. Who would you draft first?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "TOURNAMENT?",
+      "product": null,
+      "community": null,
+      "thread_id": "17954657322057368",
+      "reply_id": null
     }
   ],
   "ghosts": [
