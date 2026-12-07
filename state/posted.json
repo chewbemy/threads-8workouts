@@ -1,5 +1,5 @@
 {
-  "counter": 247,
+  "counter": 248,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2838,6 +2838,19 @@
       "product": null,
       "community": null,
       "thread_id": "17954657322057368",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T14:01:34+00:00",
+      "text": "Best final fight: Warrior or Rocky IV? 🥊\n\nOne is two brothers and a cage full of old grudges. The other is one man against a very cold crowd.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "FINAL ROUND?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17913232551669593",
       "reply_id": null
     }
   ],
