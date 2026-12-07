@@ -1,5 +1,5 @@
 {
-  "counter": 259,
+  "counter": 260,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2994,6 +2994,19 @@
       "product": null,
       "community": null,
       "thread_id": "18032822789930780",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T20:01:36+00:00",
+      "text": "Shang-Chi or Neo: who wins a fight on a bamboo pole? ⚡\n\nOne trained for it since childhood. The other learned the whole thing in a few uploads and still wants to argue about balance.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "BAMBOO FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18383088811240873",
       "reply_id": null
     }
   ],
