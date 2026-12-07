@@ -1,5 +1,5 @@
 {
-  "counter": 248,
+  "counter": 249,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2852,6 +2852,19 @@
       "community": "movies",
       "thread_id": "17913232551669593",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T14:32:16+00:00",
+      "text": "Which movie fighter gets caught most by a real jab: the crane-kick kid, the leather-jacket bar brawler or the ninja who never blinks? 💪",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "touch-gloves",
+      "card": "REAL JAB?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17971031856236270",
+      "reply_id": "17918493198492639"
     }
   ],
   "ghosts": [
