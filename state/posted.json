@@ -1,5 +1,5 @@
 {
-  "counter": 245,
+  "counter": 246,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2813,6 +2813,19 @@
       "community": null,
       "thread_id": "18189333706443496",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T13:02:38+00:00",
+      "text": "Hit-Girl or Lisbeth Salander: who wins a stairwell scrap? 🔥\n\nOne was drilled by a hard dad. The other fights like she already read your file.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "ring-sparring",
+      "card": "WHO WINS?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18185806237442663",
+      "reply_id": "18232840237328272"
     }
   ],
   "ghosts": [
