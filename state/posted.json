@@ -1,5 +1,5 @@
 {
-  "counter": 253,
+  "counter": 254,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2916,6 +2916,19 @@
       "product": null,
       "community": null,
       "thread_id": "17900394675683330",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T17:01:33+00:00",
+      "text": "Best training montage: Rocky's meat locker or The Karate Kid's fence? 🥊\n\nOne builds the punch. The other builds the patience. Which would you rather copy on a Monday?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "BEST MONTAGE?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18434523889148303",
       "reply_id": null
     }
   ],
