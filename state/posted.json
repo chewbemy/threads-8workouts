@@ -1,5 +1,5 @@
 {
-  "counter": 255,
+  "counter": 256,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2943,6 +2943,19 @@
       "community": null,
       "thread_id": "18185405134442668",
       "reply_id": "17920457724513966"
+    },
+    {
+      "date": "2026-12-07T18:01:32+00:00",
+      "text": "Which movie fighter's stance would get fixed first in a real pad session: Keanu Reeves, Chuck Norris or Tony Jaa? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "STANCE CHECK",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18110881049365552",
+      "reply_id": null
     }
   ],
   "ghosts": [
