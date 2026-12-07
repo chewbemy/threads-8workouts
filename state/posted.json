@@ -1,5 +1,5 @@
 {
-  "counter": 258,
+  "counter": 259,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2982,6 +2982,19 @@
       "community": "boxing",
       "thread_id": "18000705621050318",
       "reply_id": "18010187804794283"
+    },
+    {
+      "date": "2026-12-07T19:34:24+00:00",
+      "text": "⚡ Best knockout artist: Earnie Shavers or Gennady Golovkin?\n\nName your puncher, then tell us which shot you'd least want to see coming at you.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "KO ARTIST?",
+      "product": null,
+      "community": null,
+      "thread_id": "18032822789930780",
+      "reply_id": null
     }
   ],
   "ghosts": [
