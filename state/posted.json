@@ -1,5 +1,5 @@
 {
-  "counter": 249,
+  "counter": 250,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2865,6 +2865,19 @@
       "community": null,
       "thread_id": "17971031856236270",
       "reply_id": "17918493198492639"
+    },
+    {
+      "date": "2026-12-07T15:01:42+00:00",
+      "text": "Some styles are too deadly for the ring. Funny, I've never met one that's too deadly for the pad holder. The lethal ones always seem to need a dim back room and a very long explanation. 🔥\n\nWhich style has the scariest name and the least live sparring? Argue your corner.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "TOO DEADLY?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18394019791239642",
+      "reply_id": null
     }
   ],
   "ghosts": [
