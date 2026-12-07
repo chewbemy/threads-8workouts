@@ -1,5 +1,5 @@
 {
-  "counter": 264,
+  "counter": 265,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3060,6 +3060,19 @@
       "community": "boxing",
       "thread_id": "18001905128835308",
       "reply_id": "18212326564323768"
+    },
+    {
+      "date": "2026-12-07T22:31:27+00:00",
+      "text": "Best jab of all time: Lennox Lewis or Wladimir Klitschko? 💪\n\nOne used it to measure the distance like a tape measure. The other kept the door shut until the rounds ran out.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "BEST JAB?",
+      "product": null,
+      "community": null,
+      "thread_id": "18106399457058559",
+      "reply_id": null
     }
   ],
   "ghosts": [
