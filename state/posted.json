@@ -1,5 +1,5 @@
 {
-  "counter": 265,
+  "counter": 266,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3072,6 +3072,19 @@
       "product": null,
       "community": null,
       "thread_id": "18106399457058559",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T23:01:39+00:00",
+      "text": "Maximus from Gladiator or Rocky Balboa: who wins a no-ropes, no-rules fight? 🔥\n\nOne has a sword, a shield and a crowd that wants blood. The other has a jab and a stubborn streak.",
+      "pillar": "movie_matchups",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "NO ROPES?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18017908974313787",
       "reply_id": null
     }
   ],
