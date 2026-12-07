@@ -1,5 +1,5 @@
 {
-  "counter": 251,
+  "counter": 252,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2891,6 +2891,19 @@
       "community": null,
       "thread_id": "18153933298560985",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-07T16:02:24+00:00",
+      "text": "Most stacked weight class of all time: lightweight or heavyweight? 🔥\n\nPick one and name the fighter you'd least want to draw first.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "kickboxers-ring",
+      "card": "MOST STACKED?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18123268081785983",
+      "reply_id": "18135198044495182"
     }
   ],
   "ghosts": [
