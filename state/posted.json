@@ -1,5 +1,5 @@
 {
-  "counter": 244,
+  "counter": 245,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2799,6 +2799,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17896268586686771",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T12:31:22+00:00",
+      "text": "Best chin of all time: Roberto Duran or Ricky Hatton? 🔥\n\nPick one, then tell me which part of your own game you'd bet on to hold up when the shots land.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "BEST CHIN?",
+      "product": null,
+      "community": null,
+      "thread_id": "18189333706443496",
       "reply_id": null
     }
   ],
