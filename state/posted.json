@@ -1,5 +1,5 @@
 {
-  "counter": 252,
+  "counter": 253,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -2904,6 +2904,19 @@
       "community": "boxing",
       "thread_id": "18123268081785983",
       "reply_id": "18135198044495182"
+    },
+    {
+      "date": "2026-12-07T16:31:25+00:00",
+      "text": "Frank Martin from The Transporter or Jack Reacher: who wins a parking lot fight? 💪\n\nOne sticks to strict rules. The other reads the whole car park before he moves.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "PARKING LOT?",
+      "product": null,
+      "community": null,
+      "thread_id": "17900394675683330",
+      "reply_id": null
     }
   ],
   "ghosts": [
