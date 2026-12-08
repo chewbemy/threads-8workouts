@@ -1,5 +1,5 @@
 {
-  "counter": 268,
+  "counter": 269,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3111,6 +3111,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18124504702981880",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T12:31:23+00:00",
+      "text": "Crouching Tiger's bamboo forest or Hero's lake duel? 🔥\n\nOne is treetop leaps. The other is stillness that breaks in one heartbeat.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "FOREST OR LAKE",
+      "product": null,
+      "community": null,
+      "thread_id": "18118385174127210",
       "reply_id": null
     }
   ],
