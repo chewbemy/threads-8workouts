@@ -1,5 +1,5 @@
 {
-  "counter": 270,
+  "counter": 271,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3138,6 +3138,19 @@
       "community": "boxing",
       "thread_id": "17920168515513040",
       "reply_id": "17888574684691491"
+    },
+    {
+      "date": "2026-12-08T13:31:27+00:00",
+      "text": "Some styles yell on every strike, then go very quiet when the pad holder asks for pressure.\n\nLoud and hard are not the same thing. Which style has the loudest warm-up and the quietest sparring? ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "LOUD OR REAL?",
+      "product": null,
+      "community": null,
+      "thread_id": "18171846010475773",
+      "reply_id": null
     }
   ],
   "ghosts": [
