@@ -1,5 +1,5 @@
 {
-  "counter": 290,
+  "counter": 291,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3398,6 +3398,19 @@
       "community": "movies",
       "thread_id": "18028686389866742",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T23:32:11+00:00",
+      "text": "Which movie clinch would last one round in real amateur sparring: Rocky IV or Million Dollar Baby? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "CLINCH TEST?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18116505412890274",
+      "reply_id": "18112582397307642"
     }
   ],
   "ghosts": [
