@@ -1,5 +1,5 @@
 {
-  "counter": 272,
+  "counter": 273,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3164,6 +3164,19 @@
       "community": "movies",
       "thread_id": "17970920508197471",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T14:32:13+00:00",
+      "text": "⚡ Best rivalry of all time: Hagler vs Hearns or Gatti vs Ward? Pick one. Which round would you rewatch first?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "RIVALRY PICK?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17923613751466516",
+      "reply_id": "17962211145328189"
     }
   ],
   "ghosts": [
