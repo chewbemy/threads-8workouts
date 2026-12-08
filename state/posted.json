@@ -1,5 +1,5 @@
 {
-  "counter": 285,
+  "counter": 286,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3333,6 +3333,19 @@
       "community": null,
       "thread_id": "18472075981185364",
       "reply_id": "18139285198660007"
+    },
+    {
+      "date": "2026-12-08T21:01:38+00:00",
+      "text": "Some styles train for ten attackers in a dark alley. Funny, the attackers never turn up to the seminar. 🔥\n\nWhich style has the most obedient imaginary opponent?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "IMAGINARY FOE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17919953079489452",
+      "reply_id": null
     }
   ],
   "ghosts": [
