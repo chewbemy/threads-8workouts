@@ -1,5 +1,5 @@
 {
-  "counter": 267,
+  "counter": 268,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3099,6 +3099,19 @@
       "community": null,
       "thread_id": "17879929767588266",
       "reply_id": "18111049142630708"
+    },
+    {
+      "date": "2026-12-08T12:02:01+00:00",
+      "text": "Film night, one question: Kickboxer or Ong-Bak for the kick you'd most want to try on a bag? 🥊",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BAG TEST?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18124504702981880",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -3171,6 +3184,11 @@
       "date": "2026-12-07T12:01:24+00:00",
       "text": "Rest day, for real: do you actually sit still, or do you sneak in a few push-ups anyway? Be honest. 💪",
       "thread_id": "18127993267965689"
+    },
+    {
+      "date": "2026-12-08T12:01:29+00:00",
+      "text": "Which fighter's style do you secretly steal from when nobody's watching? The slip, the shuffle, or that weird head movement? ⚡",
+      "thread_id": "18133084478483144"
     }
   ],
   "started": "2026-11-24"
