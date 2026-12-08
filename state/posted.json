@@ -1,5 +1,5 @@
 {
-  "counter": 274,
+  "counter": 275,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3189,6 +3189,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18000901104098566",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T15:31:31+00:00",
+      "text": "Best fight film to show a new gym member: The Raid or Enter the Dragon? 🔥",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "FIGHT FILM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18406251178203063",
       "reply_id": null
     }
   ],
