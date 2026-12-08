@@ -1,5 +1,5 @@
 {
-  "counter": 288,
+  "counter": 289,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3372,6 +3372,19 @@
       "community": "boxing",
       "thread_id": "18100148111696141",
       "reply_id": "18125510479986396"
+    },
+    {
+      "date": "2026-12-08T22:31:29+00:00",
+      "text": "Best tournament final on screen: Bloodsport or Ip Man? 🥊\n\nOne runs on pure grit. The other keeps the hands tight and the feet honest. Pick one and defend it in a line.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "FIGHT NIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18127972630901494",
+      "reply_id": null
     }
   ],
   "ghosts": [
