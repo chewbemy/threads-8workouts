@@ -1,5 +1,5 @@
 {
-  "counter": 271,
+  "counter": 272,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3150,6 +3150,19 @@
       "product": null,
       "community": null,
       "thread_id": "18171846010475773",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T14:01:39+00:00",
+      "text": "Rambo or Dutch from Predator: who wins a jungle scrap? 💪\n\nOne brings a knife and a bow. The other just hid in the mud and waited.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "JUNGLE SCRAP?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17970920508197471",
       "reply_id": null
     }
   ],
