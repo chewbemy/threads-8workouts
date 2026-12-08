@@ -1,5 +1,5 @@
 {
-  "counter": 276,
+  "counter": 277,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3216,6 +3216,19 @@
       "community": "boxing",
       "thread_id": "17908379709603775",
       "reply_id": "17877938169692139"
+    },
+    {
+      "date": "2026-12-08T16:31:24+00:00",
+      "text": "Which movie fighter survives a real amateur fight: John Wick, Jason Bourne or Robert McCall? 🥊\n\nTwo of them never seem to miss. One never seems to get tired. Who gets tagged first in round one?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "REAL SPAR?",
+      "product": null,
+      "community": null,
+      "thread_id": "18118898171593150",
+      "reply_id": null
     }
   ],
   "ghosts": [
