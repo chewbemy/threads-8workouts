@@ -1,5 +1,5 @@
 {
-  "counter": 284,
+  "counter": 285,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3320,6 +3320,19 @@
       "community": "movies",
       "thread_id": "18183489520447117",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T20:32:16+00:00",
+      "text": "Mad Max or Furiosa: who wins a fuel-tanker scrap in the desert? 💪\n\nOne fights with a shotgun and a bad mood. The other fights like the road owes her money.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "DESERT DUEL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18472075981185364",
+      "reply_id": "18139285198660007"
     }
   ],
   "ghosts": [
