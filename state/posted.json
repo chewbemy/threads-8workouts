@@ -1,5 +1,5 @@
 {
-  "counter": 280,
+  "counter": 281,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3267,6 +3267,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18362480641174107",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T18:31:32+00:00",
+      "text": "Best trash talker of all time: Muhammad Ali or Conor McGregor? 🔥\n\nOne made the press room a stage. The other made every walkout a show.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "TRASH TALK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18152317654570362",
       "reply_id": null
     }
   ],
