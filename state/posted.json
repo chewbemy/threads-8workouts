@@ -1,5 +1,5 @@
 {
-  "counter": 281,
+  "counter": 282,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3281,6 +3281,19 @@
       "community": null,
       "thread_id": "18152317654570362",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T19:02:17+00:00",
+      "text": "Best battle cry in a fight film: Kill Bill, Kickboxer or The Last Dragon? 🔥\n\nBig yell, small breath. Which one would still work when round three starts?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "emblem-gloves",
+      "card": "BATTLE CRY?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17916022089575965",
+      "reply_id": "18106472168640510"
     }
   ],
   "ghosts": [
