@@ -1,5 +1,5 @@
 {
-  "counter": 275,
+  "counter": 276,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3203,6 +3203,19 @@
       "community": null,
       "thread_id": "18406251178203063",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T16:02:22+00:00",
+      "text": "⚡ Best animated fight: Kung Fu Panda or Spider-Man: Into the Spider-Verse?\n\nOne keeps the sightlines clean and the feet readable. The other breaks the frame on purpose.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "flying-kick",
+      "card": "ANIME FIGHT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17908379709603775",
+      "reply_id": "17877938169692139"
     }
   ],
   "ghosts": [
