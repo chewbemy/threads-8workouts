@@ -1,5 +1,5 @@
 {
-  "counter": 286,
+  "counter": 287,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3345,6 +3345,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17919953079489452",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T21:31:36+00:00",
+      "text": "Best southpaw of all time: Pernell Whitaker or Marco Antonio Barrera? 🔥\n\nPick one and tell me why your orthodox sparring partners hated you first.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "BEST SOUTHPAW?",
+      "product": null,
+      "community": null,
+      "thread_id": "17924771331459839",
       "reply_id": null
     }
   ],
