@@ -1,5 +1,5 @@
 {
-  "counter": 279,
+  "counter": 280,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3255,6 +3255,19 @@
       "community": null,
       "thread_id": "17912290617333742",
       "reply_id": "18290743702293585"
+    },
+    {
+      "date": "2026-12-08T18:01:36+00:00",
+      "text": "Bring one legend back for one more fight: Sugar Ray Leonard or Joe Frazier? 🥊\n\nPrime version only, no comeback tour. Who do you back, and why?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "ONE MORE FIGHT",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18362480641174107",
+      "reply_id": null
     }
   ],
   "ghosts": [
