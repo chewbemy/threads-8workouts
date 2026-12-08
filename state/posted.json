@@ -1,5 +1,5 @@
 {
-  "counter": 273,
+  "counter": 274,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3177,6 +3177,19 @@
       "community": null,
       "thread_id": "17923613751466516",
       "reply_id": "17962211145328189"
+    },
+    {
+      "date": "2026-12-08T15:01:39+00:00",
+      "text": "Best boxer of all time: Sugar Ray Robinson or Floyd Mayweather? 💪\n\nOne was pure textbook. The other lives on footwork and timing. Pick one and give me your reason in five words.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "BEST BOXER?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18000901104098566",
+      "reply_id": null
     }
   ],
   "ghosts": [
