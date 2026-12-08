@@ -1,5 +1,5 @@
 {
-  "counter": 278,
+  "counter": 279,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3242,6 +3242,19 @@
       "community": "movies",
       "thread_id": "18145485955738821",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T17:32:07+00:00",
+      "text": "⚡ I thought the deadliest style had the longest name on the wall. Then I found one that trains the punch in your head first. Years later, the punch is still in your head.\n\nWhich style has the best spirit and the worst cardio? Defend yours.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "STYLE WARS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17912290617333742",
+      "reply_id": "18290743702293585"
     }
   ],
   "ghosts": [
