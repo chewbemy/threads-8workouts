@@ -1,5 +1,5 @@
 {
-  "counter": 282,
+  "counter": 283,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3294,6 +3294,19 @@
       "community": "boxing",
       "thread_id": "17916022089575965",
       "reply_id": "18106472168640510"
+    },
+    {
+      "date": "2026-12-08T19:31:24+00:00",
+      "text": "Best hallway fight: Oldboy or Hard Boiled? 🔥\n\nOne is a corridor, a hammer and pure stubborn rage. The other is a hospital, a mountain of gunfire and no room to breathe.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "HALLWAY WAR?",
+      "product": null,
+      "community": null,
+      "thread_id": "17947653039092366",
+      "reply_id": null
     }
   ],
   "ghosts": [
