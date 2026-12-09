@@ -1,5 +1,5 @@
 {
-  "counter": 298,
+  "counter": 299,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3501,6 +3501,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18234788992333815",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T15:31:33+00:00",
+      "text": "Hit-Girl or Lara Croft: who wins a hallway scrap? 🥊\n\nOne trained like a weapon from age ten. The other brings the bigger toolkit and a lot of ceiling-climbing.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "HALLWAY SCRAP?",
+      "product": null,
+      "community": null,
+      "thread_id": "18137268239479326",
       "reply_id": null
     }
   ],
