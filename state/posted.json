@@ -1,5 +1,5 @@
 {
-  "counter": 311,
+  "counter": 312,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3671,6 +3671,19 @@
       "community": null,
       "thread_id": "18455185363134331",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T22:02:19+00:00",
+      "text": "Which film got a martial art most right: Crouching Tiger or The Matrix? 🥊\n\nDefend your pick in one line.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "REAL OR FILM?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18091802864705743",
+      "reply_id": "17899582947426852"
     }
   ],
   "ghosts": [
