@@ -1,5 +1,5 @@
 {
-  "counter": 294,
+  "counter": 295,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3450,6 +3450,19 @@
       "community": "boxing",
       "thread_id": "17963492283270962",
       "reply_id": "18109560452568421"
+    },
+    {
+      "date": "2026-12-09T13:31:32+00:00",
+      "text": "Most stacked weight class ever: middleweight or lightweight? 💪\n\nOne has so much depth that every ranking turns into an argument.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "STACKED?",
+      "product": null,
+      "community": null,
+      "thread_id": "18080793272744738",
+      "reply_id": null
     }
   ],
   "ghosts": [
