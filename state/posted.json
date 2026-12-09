@@ -1,5 +1,5 @@
 {
-  "counter": 314,
+  "counter": 315,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3710,6 +3710,19 @@
       "community": "movies",
       "thread_id": "18651015010041546",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T23:32:15+00:00",
+      "text": "Some styles promise a knockout without contact. Funny, every knockout I've ever seen ended with the floor touching a face. 💪\n\nWhich style has the most wins by remote control?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "NO-TOUCH KO?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18122213153601486",
+      "reply_id": "18147534490647156"
     }
   ],
   "ghosts": [
