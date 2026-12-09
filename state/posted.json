@@ -1,5 +1,5 @@
 {
-  "counter": 307,
+  "counter": 308,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3618,6 +3618,19 @@
       "product": null,
       "community": null,
       "thread_id": "18164787013512108",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T20:01:43+00:00",
+      "text": "Best movie fight for footwork: Ninja Assassin or The Protector? 💪\n\nWhich one would you drill first?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "FOOTWORK FILM?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18102042785397839",
       "reply_id": null
     }
   ],
