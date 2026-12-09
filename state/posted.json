@@ -1,5 +1,5 @@
 {
-  "counter": 300,
+  "counter": 301,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3528,6 +3528,19 @@
       "community": "boxing",
       "thread_id": "17976551847193315",
       "reply_id": "18121839112791275"
+    },
+    {
+      "date": "2026-12-09T16:31:33+00:00",
+      "text": "Best champion of the 2000s: Bernard Hopkins or Joe Calzaghe? 🥊\n\nName the one fight that settles it for you.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "DECADE KING?",
+      "product": null,
+      "community": null,
+      "thread_id": "18010393200031033",
+      "reply_id": null
     }
   ],
   "ghosts": [
