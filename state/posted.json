@@ -1,5 +1,5 @@
 {
-  "counter": 310,
+  "counter": 311,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3657,6 +3657,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18006715764001103",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T21:31:28+00:00",
+      "text": "Best final fight: Warrior or Creed? ⚡\n\nOne is two brothers and a cage with no exit. The other is a young fighter with a famous name and a lot to prove.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "FINAL FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18455185363134331",
       "reply_id": null
     }
   ],
