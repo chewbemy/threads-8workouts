@@ -1,5 +1,5 @@
 {
-  "counter": 301,
+  "counter": 302,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3540,6 +3540,19 @@
       "product": null,
       "community": null,
       "thread_id": "18010393200031033",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T17:01:53+00:00",
+      "text": "Drunken Master or Police Story: best fight that uses every prop in the room? ⚡\n\nOne runs on wobbles and wine. The other turns a whole shopping centre into a weapon.",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "PROP FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18402444751203702",
       "reply_id": null
     }
   ],
