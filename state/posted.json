@@ -1,5 +1,5 @@
 {
-  "counter": 296,
+  "counter": 297,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3476,6 +3476,19 @@
       "community": "movies",
       "thread_id": "17947955829383687",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T14:32:16+00:00",
+      "text": "Best anime fight: Naruto vs Pain or One Punch Man's first round? 💪\n\nOne is a long, messy war of chakra and grudges. The other is one punch and a very short lesson in patience.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "judo-throw",
+      "card": "ANIME FIGHT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18095055293705793",
+      "reply_id": "18042836108891475"
     }
   ],
   "ghosts": [
