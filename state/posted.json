@@ -1,5 +1,5 @@
 {
-  "counter": 302,
+  "counter": 303,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3554,6 +3554,19 @@
       "community": "movies",
       "thread_id": "18402444751203702",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T17:32:17+00:00",
+      "text": "Best walkout ever: Mike Tyson or Ronda Rousey? 🔥\n\nMusic, the stare or the slow walk. Defend your pick.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "BEST WALKOUT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18091694585330336",
+      "reply_id": "18105458462378791"
     }
   ],
   "ghosts": [
