@@ -1,5 +1,5 @@
 {
-  "counter": 297,
+  "counter": 298,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3489,6 +3489,19 @@
       "community": null,
       "thread_id": "18095055293705793",
       "reply_id": "18042836108891475"
+    },
+    {
+      "date": "2026-12-09T15:02:01+00:00",
+      "text": "Movie fighters never take a knee, never lose their breath, never check the clock.\n\nIf a real cornerman was watching, which film fight gets the towel in first: Rocky III, Kickboxer or Bloodsport? ⚡",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "REAL OR FILM?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18234788992333815",
+      "reply_id": null
     }
   ],
   "ghosts": [
