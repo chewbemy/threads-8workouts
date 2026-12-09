@@ -1,5 +1,5 @@
 {
-  "counter": 312,
+  "counter": 313,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3684,6 +3684,19 @@
       "community": "boxing",
       "thread_id": "18091802864705743",
       "reply_id": "17899582947426852"
+    },
+    {
+      "date": "2026-12-09T22:31:28+00:00",
+      "text": "The Bride or Neo: who wins a warehouse scrap? 🥊\n\nA sword and a grudge list, against a lobby full of guards and a lot of bullet time.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "BRIDE OR NEO?",
+      "product": null,
+      "community": null,
+      "thread_id": "18086586341341050",
+      "reply_id": null
     }
   ],
   "ghosts": [
