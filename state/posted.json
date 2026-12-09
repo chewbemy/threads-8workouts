@@ -1,5 +1,5 @@
 {
-  "counter": 303,
+  "counter": 304,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3567,6 +3567,19 @@
       "community": null,
       "thread_id": "18091694585330336",
       "reply_id": "18105458462378791"
+    },
+    {
+      "date": "2026-12-09T18:01:40+00:00",
+      "text": "Best fight in a non-action film: Groundhog Day's dojo or Fight Club's basement? 🥊\n\nOne is a montage that keeps resetting. The other is two guys with no plan and nowhere to go.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "NON-ACTION?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18098259803680426",
+      "reply_id": null
     }
   ],
   "ghosts": [
