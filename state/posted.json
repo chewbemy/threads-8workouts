@@ -1,5 +1,5 @@
 {
-  "counter": 305,
+  "counter": 306,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3593,6 +3593,19 @@
       "community": null,
       "thread_id": "18113303084627928",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T19:02:29+00:00",
+      "text": "Conan or Kratos: who wins a cliff-top scrap? 🥊\n\nOne has a blade and a long stride. The other has chains, a grip like a vice and zero interest in backing off.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "CLIFF SCRAP?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18139679038659239",
+      "reply_id": "18130179667677985"
     }
   ],
   "ghosts": [
