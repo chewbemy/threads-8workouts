@@ -1,5 +1,5 @@
 {
-  "counter": 309,
+  "counter": 310,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3645,6 +3645,19 @@
       "community": null,
       "thread_id": "18591835897077489",
       "reply_id": "17969876283212161"
+    },
+    {
+      "date": "2026-12-09T21:01:41+00:00",
+      "text": "Hardest puncher ever: Earnie Shavers, Deontay Wilder or Sonny Liston? 🥊\n\nWhich one would you least want to see load up?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "BIGGEST PUNCH?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18006715764001103",
+      "reply_id": null
     }
   ],
   "ghosts": [
