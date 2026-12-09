@@ -1,5 +1,5 @@
 {
-  "counter": 293,
+  "counter": 294,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3437,6 +3437,19 @@
       "community": null,
       "thread_id": "18081190274460271",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T13:02:15+00:00",
+      "text": "Best heavyweight of the 1990s: Evander Holyfield or Riddick Bowe? 🥊\n\nPick one and tell me who you'd least want to clinch with for three rounds.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "BEST 90S?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17963492283270962",
+      "reply_id": "18109560452568421"
     }
   ],
   "ghosts": [
