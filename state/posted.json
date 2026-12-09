@@ -1,5 +1,5 @@
 {
-  "counter": 299,
+  "counter": 300,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3515,6 +3515,19 @@
       "community": null,
       "thread_id": "18137268239479326",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T16:02:37+00:00",
+      "text": "I thought boxing was the best martial art... then I remembered every martial art thinks it's the best martial art. 🥊\n\nBoxing just wears gloves and skips the argument. Which style claims the most and spars the least?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "STYLE WAR?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17976551847193315",
+      "reply_id": "18121839112791275"
     }
   ],
   "ghosts": [
