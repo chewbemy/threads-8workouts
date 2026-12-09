@@ -1,5 +1,5 @@
 {
-  "counter": 291,
+  "counter": 292,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3411,6 +3411,19 @@
       "community": null,
       "thread_id": "18116505412890274",
       "reply_id": "18112582397307642"
+    },
+    {
+      "date": "2026-12-09T12:02:12+00:00",
+      "text": "Mulan or Black Widow: who wins a training yard scrap? 💪\n\nOne fights with a staff and a lot to prove. The other learned quiet, close-range work and never wastes a motion.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18117128042162613",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -3488,6 +3501,11 @@
       "date": "2026-12-08T12:01:29+00:00",
       "text": "Which fighter's style do you secretly steal from when nobody's watching? The slip, the shuffle, or that weird head movement? ⚡",
       "thread_id": "18133084478483144"
+    },
+    {
+      "date": "2026-12-09T12:01:45+00:00",
+      "text": "⚡ Weirdest place you've ever trained? Hotel room, car park, beach, a stairwell at 6am? Go.",
+      "thread_id": "18113291711247738"
     }
   ],
   "started": "2026-11-24"
