@@ -1,5 +1,5 @@
 {
-  "counter": 292,
+  "counter": 293,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3423,6 +3423,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18117128042162613",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T12:31:39+00:00",
+      "text": "⚡ Every style has a legend who trained on a mountain, lived on one grain of rice and never got tired. Funny, that legend never shows up for the pad work.\n\nWhich style's ancestors would still be standing in round five?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "MYTH CHECK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18081190274460271",
       "reply_id": null
     }
   ],
