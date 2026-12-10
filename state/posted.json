@@ -1,5 +1,5 @@
 {
-  "counter": 329,
+  "counter": 330,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3905,6 +3905,19 @@
       "community": null,
       "thread_id": "18116404514247548",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T19:02:32+00:00",
+      "text": "Best 1980s champion for range work: Thomas Hearns or Marvin Hagler? ⚡\n\nOne wins from the long jab. The other wins by walking you down.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "karate-vs-boxer",
+      "card": "LONG OR TIGHT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18119243129033828",
+      "reply_id": "18088072847650823"
     }
   ],
   "ghosts": [
