@@ -1,5 +1,5 @@
 {
-  "counter": 327,
+  "counter": 328,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3879,6 +3879,19 @@
       "community": null,
       "thread_id": "18130281757898698",
       "reply_id": "18174609727474130"
+    },
+    {
+      "date": "2026-12-10T18:01:42+00:00",
+      "text": "Best screen henchman in a fight: Oddjob or the Crazy 88? 🥊\n\nOne relies on a hat and a sharp sense of timing. The other just keeps coming in a line that never ends.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "HENCHMEN?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17875274547646707",
+      "reply_id": null
     }
   ],
   "ghosts": [
