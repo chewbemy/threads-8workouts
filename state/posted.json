@@ -1,5 +1,5 @@
 {
-  "counter": 335,
+  "counter": 336,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3983,6 +3983,19 @@
       "community": null,
       "thread_id": "18151259677588784",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T22:02:36+00:00",
+      "text": "Thought my style had the most complete syllabus. Then I remembered who wrote it and who grades it. ⚡\n\nBoxing has one bag, one timer and a coach who never lets you off the hook. Which style's grading panel has never been hit?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "touch-gloves",
+      "card": "WHO GRADES?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17945258286391904",
+      "reply_id": "17987793237133599"
     }
   ],
   "ghosts": [
