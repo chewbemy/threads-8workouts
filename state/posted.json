@@ -1,5 +1,5 @@
 {
-  "counter": 317,
+  "counter": 318,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3749,6 +3749,19 @@
       "community": null,
       "thread_id": "18139085323782078",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T13:02:40+00:00",
+      "text": "Best fight in an animated film: Kung Fu Panda or Spider-Man: Into the Spider-Verse? 🔥\n\n⚡ One is a panda learning his style from a bowl of noodles. The other is a comic-book fight where the frames themselves get loud. Which one would you study for footwork?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "karate-vs-boxer",
+      "card": "BEST CARTOON?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18110106551371991",
+      "reply_id": "18141716206636306"
     }
   ],
   "ghosts": [
