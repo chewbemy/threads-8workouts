@@ -1,5 +1,5 @@
 {
-  "counter": 333,
+  "counter": 334,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3957,6 +3957,19 @@
       "community": null,
       "thread_id": "18186200608434061",
       "reply_id": "18113707766265413"
+    },
+    {
+      "date": "2026-12-10T21:01:53+00:00",
+      "text": "Ip Man or Mr. Miyagi: who wins a rooftop sparring session? 💪\n\nOne teaches sticky hands and the wooden dummy. The other makes you sand the deck first.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "MENTOR MATCH",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18106666502534816",
+      "reply_id": null
     }
   ],
   "ghosts": [
