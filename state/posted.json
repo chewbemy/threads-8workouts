@@ -1,5 +1,5 @@
 {
-  "counter": 330,
+  "counter": 331,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3918,6 +3918,19 @@
       "community": "boxing",
       "thread_id": "18119243129033828",
       "reply_id": "18088072847650823"
+    },
+    {
+      "date": "2026-12-10T19:31:31+00:00",
+      "text": "🔥 Best chin of all time: Joe Frazier or Micky Ward?\n\nWho takes the most clean shots and still walks forward?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "BEST CHIN?",
+      "product": null,
+      "community": null,
+      "thread_id": "17916112524586986",
+      "reply_id": null
     }
   ],
   "ghosts": [
