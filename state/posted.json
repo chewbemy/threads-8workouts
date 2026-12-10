@@ -1,5 +1,5 @@
 {
-  "counter": 325,
+  "counter": 326,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3852,6 +3852,19 @@
       "product": null,
       "community": null,
       "thread_id": "18039104822669084",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T17:01:49+00:00",
+      "text": "Movie fighters never gas out, never lose a tooth, never ask for the water bottle.\n\nWhich screen hero needs the stool first: Neo, Rocky or Tony Jaa in Ong-Bak? ⚡",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "STOOL FIRST?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18430156252158481",
       "reply_id": null
     }
   ],
