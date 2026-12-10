@@ -1,5 +1,5 @@
 {
-  "counter": 323,
+  "counter": 324,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3827,6 +3827,19 @@
       "community": null,
       "thread_id": "18021685487744842",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T16:02:32+00:00",
+      "text": "Best UFC fighter ever: Georges St-Pierre or Jon Jones? 🥊\n\nPick one and defend it in one line.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "touch-gloves",
+      "card": "UFC GOAT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18173808178480569",
+      "reply_id": "18054495149821395"
     }
   ],
   "ghosts": [
