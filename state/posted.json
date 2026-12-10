@@ -1,5 +1,5 @@
 {
-  "counter": 334,
+  "counter": 335,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3969,6 +3969,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18106666502534816",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T21:31:32+00:00",
+      "text": "Best boxing film about the gym, not just the belt: Girlfight or Million Dollar Baby? 💪\n\nOne is all sparring, sweat and pride on the gym floor. The other is a corner, a stool and a very long road. Which one feels more like real camp?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "GYM FILM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18151259677588784",
       "reply_id": null
     }
   ],
