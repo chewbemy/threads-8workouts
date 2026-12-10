@@ -1,5 +1,5 @@
 {
-  "counter": 319,
+  "counter": 320,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3774,6 +3774,19 @@
       "product": null,
       "community": null,
       "thread_id": "17947574547390021",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T14:01:48+00:00",
+      "text": "Rama from The Raid or Boyka from Undisputed 2: who wins a tight-room brawl? 🥊\n\nOne fights his way through a building one floor at a time. The other never backs up, even when the room is too small to turn around in.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17880143244584556",
       "reply_id": null
     }
   ],
