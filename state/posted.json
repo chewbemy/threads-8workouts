@@ -1,5 +1,5 @@
 {
-  "counter": 315,
+  "counter": 316,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3723,6 +3723,19 @@
       "community": null,
       "thread_id": "18122213153601486",
       "reply_id": "18147534490647156"
+    },
+    {
+      "date": "2026-12-10T12:02:00+00:00",
+      "text": "Old-school roadwork or modern strength training: which builds the better engine? ⚡\n\nMiles on the road or sessions under the bar. Which one do you trust when the pace drops and the pads come out?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ROAD OR GYM?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18120514532026245",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -3805,6 +3818,11 @@
       "date": "2026-12-09T12:01:45+00:00",
       "text": "⚡ Weirdest place you've ever trained? Hotel room, car park, beach, a stairwell at 6am? Go.",
       "thread_id": "18113291711247738"
+    },
+    {
+      "date": "2026-12-10T12:01:33+00:00",
+      "text": "Jump rope: can you do unbroken doubles, or are you still tripping over the rope? Be honest. ⚡",
+      "thread_id": "18036715904910930"
     }
   ],
   "started": "2026-11-24"
