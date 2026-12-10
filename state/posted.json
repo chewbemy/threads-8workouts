@@ -1,5 +1,5 @@
 {
-  "counter": 336,
+  "counter": 337,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3996,6 +3996,19 @@
       "community": "boxing",
       "thread_id": "17945258286391904",
       "reply_id": "17987793237133599"
+    },
+    {
+      "date": "2026-12-10T22:31:36+00:00",
+      "text": "Best heavyweight era: the 1970s or the 1990s? 🥊\n\nOne had a crowded top shelf of big names. The other had the bigger arguments. Which decade would you pick to train in? 💪",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "BEST ERA?",
+      "product": null,
+      "community": null,
+      "thread_id": "17921458605493291",
+      "reply_id": null
     }
   ],
   "ghosts": [
