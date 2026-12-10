@@ -1,5 +1,5 @@
 {
-  "counter": 324,
+  "counter": 325,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3840,6 +3840,19 @@
       "community": "boxing",
       "thread_id": "18173808178480569",
       "reply_id": "18054495149821395"
+    },
+    {
+      "date": "2026-12-10T16:31:39+00:00",
+      "text": "Best bathhouse fight: Eastern Promises or Hanna? 🥊\n\nOne is close, ugly and fought on wet tile with a knife in the room. The other is a chase where nobody stops moving.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "WET TILE OR?",
+      "product": null,
+      "community": null,
+      "thread_id": "18039104822669084",
+      "reply_id": null
     }
   ],
   "ghosts": [
