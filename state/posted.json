@@ -1,5 +1,5 @@
 {
-  "counter": 326,
+  "counter": 327,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3866,6 +3866,19 @@
       "community": "movies",
       "thread_id": "18430156252158481",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T17:32:26+00:00",
+      "text": "Thor or Captain America: who wins a cage scrap? ⚡\n\nOne swings a hammer, one carries a shield. Who survives the first clinch?",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "kickboxers-ring",
+      "card": "CAGE SCRAP?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18130281757898698",
+      "reply_id": "18174609727474130"
     }
   ],
   "ghosts": [
