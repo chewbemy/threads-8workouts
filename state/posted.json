@@ -1,5 +1,5 @@
 {
-  "counter": 316,
+  "counter": 317,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3735,6 +3735,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18120514532026245",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T12:31:36+00:00",
+      "text": "Pick one knockout artist for a single round: Rocky Marciano or Mike Tyson? 🥊\n\nNo reputations, just the first shot that lands. Who ends it quicker?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "KO ARTIST?",
+      "product": null,
+      "community": null,
+      "thread_id": "18139085323782078",
       "reply_id": null
     }
   ],
