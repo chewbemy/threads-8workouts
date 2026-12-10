@@ -1,5 +1,5 @@
 {
-  "counter": 322,
+  "counter": 323,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3813,6 +3813,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17909524770354009",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T15:31:31+00:00",
+      "text": "Best rivalry of the 1970s: Frazier or Foreman? 🥊\n\nTwo very different ways to hit a man. Which one would you rather study on the pads?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "RIVALRY PICK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18021685487744842",
       "reply_id": null
     }
   ],
