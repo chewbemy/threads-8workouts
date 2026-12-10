@@ -1,5 +1,5 @@
 {
-  "counter": 320,
+  "counter": 321,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3788,6 +3788,19 @@
       "community": "movies",
       "thread_id": "17880143244584556",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T14:32:19+00:00",
+      "text": "Best fight film where the sound does the work: Enter the Dragon or Fist of Legend? 🔥\n\nWhich one makes you flinch first?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "ring-sparring",
+      "card": "SOUND CHECK?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18005996109040455",
+      "reply_id": "17980038795177748"
     }
   ],
   "ghosts": [
