@@ -1,5 +1,5 @@
 {
-  "counter": 328,
+  "counter": 329,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -3891,6 +3891,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17875274547646707",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T18:31:39+00:00",
+      "text": "Every style has the form where you beat off six attackers at once. Somehow they always queue up politely, one at a time, and wait their turn like it's the bank.\n\nWhich style's imaginary crowd has the best manners? 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "SIX ATTACKERS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18116404514247548",
       "reply_id": null
     }
   ],
