@@ -1,5 +1,5 @@
 {
-  "counter": 342,
+  "counter": 343,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4074,6 +4074,19 @@
       "community": "boxing",
       "thread_id": "17880248886585411",
       "reply_id": "17933169372180352"
+    },
+    {
+      "date": "2026-12-11T13:31:31+00:00",
+      "text": "Thought boxing was the most honest martial art. Then I remembered some styles are too deadly for sparring. Funny how their deadliest move has never met a pad. ⚡\n\nWhich style has the most lethal technique with the safest track record?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "TOO DEADLY?",
+      "product": null,
+      "community": null,
+      "thread_id": "17972401673973645",
+      "reply_id": null
     }
   ],
   "ghosts": [
