@@ -1,5 +1,5 @@
 {
-  "counter": 354,
+  "counter": 355,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4230,6 +4230,19 @@
       "community": "boxing",
       "thread_id": "18079824911467017",
       "reply_id": "18055487567818721"
+    },
+    {
+      "date": "2026-12-11T19:31:34+00:00",
+      "text": "The Bride or Eggsy: who wins a church-hall scrap? 🔥\n\nOne has a sword and a grudge list. The other has a good tailor and a lot of luck.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "BRIDE VS SPY",
+      "product": null,
+      "community": null,
+      "thread_id": "18152207224563485",
+      "reply_id": null
     }
   ],
   "ghosts": [
