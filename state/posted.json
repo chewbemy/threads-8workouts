@@ -1,5 +1,5 @@
 {
-  "counter": 347,
+  "counter": 348,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4139,6 +4139,19 @@
       "community": null,
       "thread_id": "18470038612186137",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T16:02:34+00:00",
+      "text": "Drunken Master or Kung Fu Hustle: who wins a wine-shop brawl? 🔥\n\nOne fights loose and off-balance, all rubber limbs and bad timing that somehow works. The other makes rhythm the weapon. Which one would you rather drill for a messy sparring session?",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "DRUNK STYLE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18131778626488277",
+      "reply_id": "18477380326139154"
     }
   ],
   "ghosts": [
