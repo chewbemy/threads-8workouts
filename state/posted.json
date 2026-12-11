@@ -1,5 +1,5 @@
 {
-  "counter": 340,
+  "counter": 341,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4047,6 +4047,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18393239929238482",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T12:31:36+00:00",
+      "text": "Furiosa or Lorraine Broughton: who wins a stairwell scrap? 🥊\n\nOne runs on momentum and a very tough arm. The other is a spy who plans the escape, then has to improvise the fight.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "WHO WINS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18107389640562633",
       "reply_id": null
     }
   ],
