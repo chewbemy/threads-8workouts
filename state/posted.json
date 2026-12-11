@@ -1,5 +1,5 @@
 {
-  "counter": 345,
+  "counter": 346,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4113,6 +4113,19 @@
       "community": null,
       "thread_id": "18122038858997885",
       "reply_id": "18182571244444022"
+    },
+    {
+      "date": "2026-12-11T15:01:58+00:00",
+      "text": "Toughest era to be a welterweight: the 1980s or the 2010s? 💪\n\nOne had a deeper pool of hard men. The other had better footage and nicer gloves.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "TOUGHEST ERA?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18002551194059993",
+      "reply_id": null
     }
   ],
   "ghosts": [
