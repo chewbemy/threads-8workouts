@@ -1,5 +1,5 @@
 {
-  "counter": 346,
+  "counter": 347,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4125,6 +4125,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18002551194059993",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T15:31:32+00:00",
+      "text": "Most unrealistic movie move: the spinning back fist or the flying kick off a wall? 🔥\n\nWhich one ends your night first?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "FAKE MOVE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18470038612186137",
       "reply_id": null
     }
   ],
