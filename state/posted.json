@@ -1,5 +1,5 @@
 {
-  "counter": 351,
+  "counter": 352,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4191,6 +4191,19 @@
       "community": null,
       "thread_id": "18095119856701770",
       "reply_id": "18062675780808146"
+    },
+    {
+      "date": "2026-12-11T18:01:42+00:00",
+      "text": "Greatest of all time: Muhammad Ali or Sugar Ray Leonard? 🥊\n\nWho would you pay to watch in a rematch?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "GOAT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18171644938522889",
+      "reply_id": null
     }
   ],
   "ghosts": [
