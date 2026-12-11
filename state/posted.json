@@ -1,5 +1,5 @@
 {
-  "counter": 344,
+  "counter": 345,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4100,6 +4100,19 @@
       "community": "movies",
       "thread_id": "18395372815224100",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T14:32:31+00:00",
+      "text": "Bring one legend back for one more fight: Roberto Duran or Julio César Chávez? 🔥\n\nWho do you buy a ticket for?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "emblem-gloves",
+      "card": "ONE MORE BOUT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18122038858997885",
+      "reply_id": "18182571244444022"
     }
   ],
   "ghosts": [
