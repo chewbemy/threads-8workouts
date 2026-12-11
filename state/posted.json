@@ -1,5 +1,5 @@
 {
-  "counter": 341,
+  "counter": 342,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4061,6 +4061,19 @@
       "community": null,
       "thread_id": "18107389640562633",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T13:02:38+00:00",
+      "text": "Best training montage: The Karate Kid's fence and deck, or Bloodsport's jungle grind? 🥊\n\nWhich one would you actually get up for at 6am?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "BEST MONTAGE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17880248886585411",
+      "reply_id": "17933169372180352"
     }
   ],
   "ghosts": [
