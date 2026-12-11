@@ -1,5 +1,5 @@
 {
-  "counter": 357,
+  "counter": 358,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4269,6 +4269,19 @@
       "community": null,
       "thread_id": "18136493965744492",
       "reply_id": "18143235643672060"
+    },
+    {
+      "date": "2026-12-11T21:01:38+00:00",
+      "text": "⚡ Some styles promise a knockout without ever touching you. Strange how the only one who ever hits the floor is the student, around week three.\n\nWhat's the wildest no-touch claim you've ever heard on a gym floor?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "NO-TOUCH KO?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18123182440779977",
+      "reply_id": null
     }
   ],
   "ghosts": [
