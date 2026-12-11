@@ -1,5 +1,5 @@
 {
-  "counter": 361,
+  "counter": 362,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4320,6 +4320,19 @@
       "product": null,
       "community": null,
       "thread_id": "17999833686024578",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T23:01:34+00:00",
+      "text": "Mad Max or Rambo: who wins a scrap in the dust? ⚡\n\nOne fights with a V8 and a grudge. The other has a knife, a lot of mud and a very long walk to the next fight.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "DESERT SCRAP?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18023268734959291",
       "reply_id": null
     }
   ],
