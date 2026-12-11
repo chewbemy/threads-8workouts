@@ -1,5 +1,5 @@
 {
-  "counter": 353,
+  "counter": 354,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4217,6 +4217,19 @@
       "community": null,
       "thread_id": "18659127952033206",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T19:02:27+00:00",
+      "text": "Movie fights always cut away right before the hit lands. Which film hero needs a mouth guard first: Jason Bourne, Ethan Hunt or Lara Croft? 🥊\n\nNo cheating, just the one who'd be picking teeth off the canvas by round two.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "MOUTHGUARD?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18079824911467017",
+      "reply_id": "18055487567818721"
     }
   ],
   "ghosts": [
