@@ -1,5 +1,5 @@
 {
-  "counter": 356,
+  "counter": 357,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4256,6 +4256,19 @@
       "community": "movies",
       "thread_id": "17974565804961320",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T20:32:01+00:00",
+      "text": "Best final fight in a sports movie: Warrior or Southpaw? 🥊\n\nOne is a brother-versus-brother cage finale with no easy way out. The other is a comeback built one hard round at a time. Which finale would you rather survive in camp?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "emblem-gloves",
+      "card": "FINAL ROUND?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18136493965744492",
+      "reply_id": "18143235643672060"
     }
   ],
   "ghosts": [
