@@ -1,5 +1,5 @@
 {
-  "counter": 355,
+  "counter": 356,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4242,6 +4242,19 @@
       "product": null,
       "community": null,
       "thread_id": "18152207224563485",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T20:01:42+00:00",
+      "text": "Best basement gym scene on film: Warrior or Fight Club? 🥊\n\nWhich one would you actually want to sweep the floor for?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "BASEMENT GYM?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17974565804961320",
       "reply_id": null
     }
   ],
