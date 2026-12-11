@@ -1,5 +1,5 @@
 {
-  "counter": 348,
+  "counter": 349,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4152,6 +4152,19 @@
       "community": "boxing",
       "thread_id": "18131778626488277",
       "reply_id": "18477380326139154"
+    },
+    {
+      "date": "2026-12-11T16:31:33+00:00",
+      "text": "Best hallway fight on film: Police Story or Hard Boiled? 🥊\n\nOne uses every prop in the room and gets hurt doing it. The other is one long, messy take. Which one would you rather have to clear?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "HALLWAY FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "17920673742513235",
+      "reply_id": null
     }
   ],
   "ghosts": [
