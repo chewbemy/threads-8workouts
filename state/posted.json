@@ -1,5 +1,5 @@
 {
-  "counter": 362,
+  "counter": 363,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4334,6 +4334,19 @@
       "community": "movies",
       "thread_id": "18023268734959291",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T23:32:13+00:00",
+      "text": "Best elevator fight on film: The Raid or Hard Target? 🔥\n\nTight box, no room to back off. Which one feels more real?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "flying-kick",
+      "card": "BEST ELEVATOR?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18422736667091634",
+      "reply_id": "17905820217611115"
     }
   ],
   "ghosts": [
