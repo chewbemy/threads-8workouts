@@ -1,5 +1,5 @@
 {
-  "counter": 339,
+  "counter": 340,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4035,6 +4035,19 @@
       "community": null,
       "thread_id": "18145008346620463",
       "reply_id": "18136252120704092"
+    },
+    {
+      "date": "2026-12-11T12:02:06+00:00",
+      "text": "Movie stance check: Rocky's bounce, Kill Bill's wide split or The Matrix's loose wobble? ⚡\n\nWhich one gets you a lecture in week one?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STANCE CHECK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18393239929238482",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4122,6 +4135,11 @@
       "date": "2026-12-10T12:01:33+00:00",
       "text": "Jump rope: can you do unbroken doubles, or are you still tripping over the rope? Be honest. ⚡",
       "thread_id": "18036715904910930"
+    },
+    {
+      "date": "2026-12-11T12:01:41+00:00",
+      "text": "One round with any fighter ever, living or gone. Who do you pick? One name, no debate. 🥊",
+      "thread_id": "18652608463005542"
     }
   ],
   "started": "2026-11-24"
