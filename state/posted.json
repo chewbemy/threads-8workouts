@@ -1,5 +1,5 @@
 {
-  "counter": 363,
+  "counter": 364,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4347,6 +4347,19 @@
       "community": null,
       "thread_id": "18422736667091634",
       "reply_id": "17905820217611115"
+    },
+    {
+      "date": "2026-12-12T12:01:52+00:00",
+      "text": "Best animated fight: Kung Fu Panda or Spider-Verse? 🥊\n\nOne is all rhythm and rooted weight. The other never stops changing angles.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ANIME FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17868356034696375",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4439,6 +4452,11 @@
       "date": "2026-12-11T12:01:41+00:00",
       "text": "One round with any fighter ever, living or gone. Who do you pick? One name, no debate. 🥊",
       "thread_id": "18652608463005542"
+    },
+    {
+      "date": "2026-12-12T12:01:24+00:00",
+      "text": "Do you count your rounds out loud or in your head? 🔥 Or do you lose count and just guess? One line, be honest.",
+      "thread_id": "18074608421785082"
     }
   ],
   "started": "2026-11-24"
