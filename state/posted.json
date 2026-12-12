@@ -1,5 +1,5 @@
 {
-  "counter": 378,
+  "counter": 379,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4542,6 +4542,19 @@
       "community": "boxing",
       "thread_id": "18394170940230187",
       "reply_id": "18136333621795136"
+    },
+    {
+      "date": "2026-12-12T19:31:30+00:00",
+      "text": "Every style swears it's the complete system. Funny how the complete system always runs a separate class for the bit it said it never needed. ⚡\n\nWhich style quietly added the thing it used to call a waste of time?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "FULL SYSTEM?",
+      "product": null,
+      "community": null,
+      "thread_id": "17958475671339970",
+      "reply_id": null
     }
   ],
   "ghosts": [
