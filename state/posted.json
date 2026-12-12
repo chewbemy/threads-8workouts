@@ -1,5 +1,5 @@
 {
-  "counter": 372,
+  "counter": 373,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4464,6 +4464,19 @@
       "community": "boxing",
       "thread_id": "17895677436452910",
       "reply_id": "18128464375934086"
+    },
+    {
+      "date": "2026-12-12T16:31:21+00:00",
+      "text": "Best 1980s middleweight: Marvin Hagler, Thomas Hearns or Iran Barkley? 🥊",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "DECADE KINGS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18002167260048019",
+      "reply_id": null
     }
   ],
   "ghosts": [
