@@ -1,5 +1,5 @@
 {
-  "counter": 368,
+  "counter": 369,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4412,6 +4412,19 @@
       "community": "movies",
       "thread_id": "18126415807986420",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T14:32:05+00:00",
+      "text": "Clubber Lang or Ivan Drago: who wins a gym-floor scrap? 🥊\n\nOne walks in swinging with no plan B. The other stays long and patient until the range closes.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "WHO WINS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18237126265323502",
+      "reply_id": "18127379030515756"
     }
   ],
   "ghosts": [
