@@ -1,5 +1,5 @@
 {
-  "counter": 365,
+  "counter": 366,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4373,6 +4373,19 @@
       "community": null,
       "thread_id": "18202561186392202",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T13:02:21+00:00",
+      "text": "Best 2000s champion: Bernard Hopkins or Floyd Mayweather Jr? 🥊\nOne was a patient counter-puncher with a long memory. The other picked his spots like a sniper. Who would you train to beat?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "2000S CHAMP?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18138561013888910",
+      "reply_id": "18001577970048887"
     }
   ],
   "ghosts": [
