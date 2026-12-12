@@ -1,5 +1,5 @@
 {
-  "counter": 377,
+  "counter": 378,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4529,6 +4529,19 @@
       "community": null,
       "thread_id": "18121046911815900",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T19:02:30+00:00",
+      "text": "Best drama fight scene: Raging Bull's ring or The Fighter's street brawl? 🥊\n\nOne is a slow, stylised study of pressure and footwork. The other is raw, close and messy. Which one would you rather train for?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "DRAMA FIGHT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18394170940230187",
+      "reply_id": "18136333621795136"
     }
   ],
   "ghosts": [
