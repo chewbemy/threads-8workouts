@@ -1,5 +1,5 @@
 {
-  "counter": 383,
+  "counter": 384,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4607,6 +4607,19 @@
       "community": null,
       "thread_id": "18122842034469572",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T22:02:23+00:00",
+      "text": "Best training montage on film: Rocky III or The Karate Kid? 🥊\n\nOne is sprints, sweat and big music. The other is chores with a hidden lesson. Which one would you actually follow?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "judo-throw",
+      "card": "BEST MONTAGE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18093820982271095",
+      "reply_id": "18348658120261738"
     }
   ],
   "ghosts": [
