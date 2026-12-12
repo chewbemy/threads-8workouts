@@ -1,5 +1,5 @@
 {
-  "counter": 374,
+  "counter": 375,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4490,6 +4490,19 @@
       "community": "movies",
       "thread_id": "17921636127472003",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T17:32:10+00:00",
+      "text": "Best chin of all time: Joe Frazier or Chuck Wepner? 🥊\n\nWho was harder to put down? Pick one and be ready to argue.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "BEST CHIN?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18003884670109206",
+      "reply_id": "17951549175085724"
     }
   ],
   "ghosts": [
