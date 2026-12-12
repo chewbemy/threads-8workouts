@@ -1,5 +1,5 @@
 {
-  "counter": 379,
+  "counter": 380,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4554,6 +4554,19 @@
       "product": null,
       "community": null,
       "thread_id": "17958475671339970",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T20:01:31+00:00",
+      "text": "Which movie fight would the ref stop first: Road House or Rocky IV? 💪",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "REF STOPS IT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17899566015684687",
       "reply_id": null
     }
   ],
