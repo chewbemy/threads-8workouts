@@ -1,5 +1,5 @@
 {
-  "counter": 382,
+  "counter": 383,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4593,6 +4593,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18658530352051465",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T21:31:32+00:00",
+      "text": "Neo or Ryu from Street Fighter: who wins a dojo scrap? 🔥\n\nOne bends time to dodge. The other just waits for the fireball to come to him.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "NEO OR RYU?",
+      "product": null,
+      "community": null,
+      "thread_id": "18122842034469572",
       "reply_id": null
     }
   ],
