@@ -1,5 +1,5 @@
 {
-  "counter": 375,
+  "counter": 376,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4503,6 +4503,19 @@
       "community": null,
       "thread_id": "18003884670109206",
       "reply_id": "17951549175085724"
+    },
+    {
+      "date": "2026-12-12T18:01:32+00:00",
+      "text": "Jack Reacher or Dominic Toretto: who wins a bar brawl? 💪\n\nOne counts the exits and hits with zero wasted motion. The other fights like there's a car waiting outside.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "BAR BRAWL?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17927112756222237",
+      "reply_id": null
     }
   ],
   "ghosts": [
