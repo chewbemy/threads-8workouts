@@ -1,5 +1,5 @@
 {
-  "counter": 369,
+  "counter": 370,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4425,6 +4425,19 @@
       "community": null,
       "thread_id": "18237126265323502",
       "reply_id": "18127379030515756"
+    },
+    {
+      "date": "2026-12-12T15:01:44+00:00",
+      "text": "Best fight scene on film: Enter the Dragon's mirror hall or Crouching Tiger's bamboo tops? 🥊\n\nWhich one would you survive longer in?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "BEST SCENE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18143974045724200",
+      "reply_id": null
     }
   ],
   "ghosts": [
