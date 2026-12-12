@@ -1,5 +1,5 @@
 {
-  "counter": 381,
+  "counter": 382,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4581,6 +4581,19 @@
       "community": null,
       "thread_id": "18462567826192541",
       "reply_id": "17877169791649174"
+    },
+    {
+      "date": "2026-12-12T21:01:31+00:00",
+      "text": "Best knockout artist ever: Sonny Liston or George Foreman? 🔥\n\nWhich one would you least want to face on a bad night?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "BEST KO?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18658530352051465",
+      "reply_id": null
     }
   ],
   "ghosts": [
