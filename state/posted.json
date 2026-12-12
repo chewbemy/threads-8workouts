@@ -1,5 +1,5 @@
 {
-  "counter": 376,
+  "counter": 377,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4515,6 +4515,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17927112756222237",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T18:31:33+00:00",
+      "text": "Best fight-film choreography: Ip Man's wing chun wall or Drunken Master's bottle-bench? 🔥\n\nPick one and defend it. Loudly.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "FILM FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18121046911815900",
       "reply_id": null
     }
   ],
