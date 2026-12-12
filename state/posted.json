@@ -1,5 +1,5 @@
 {
-  "counter": 364,
+  "counter": 365,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4359,6 +4359,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17868356034696375",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T12:31:24+00:00",
+      "text": "Thought my style was the most practical for the street. Then I remembered the street doesn't bow first, doesn't wait for the count and doesn't care what colour your belt is. 🥊\n\nWhich style still expects the street to play by dojo rules?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "STREET TEST?",
+      "product": null,
+      "community": null,
+      "thread_id": "18202561186392202",
       "reply_id": null
     }
   ],
