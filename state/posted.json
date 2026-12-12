@@ -1,5 +1,5 @@
 {
-  "counter": 366,
+  "counter": 367,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4386,6 +4386,19 @@
       "community": "boxing",
       "thread_id": "18138561013888910",
       "reply_id": "18001577970048887"
+    },
+    {
+      "date": "2026-12-12T13:31:25+00:00",
+      "text": "Best pure striker in MMA: Israel Adesanya or Jose Aldo? 🥊\nOne works angles and timing. The other works pressure and footwork. Which one do you drill first?",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "BEST STRIKER?",
+      "product": null,
+      "community": null,
+      "thread_id": "18516614110103877",
+      "reply_id": null
     }
   ],
   "ghosts": [
