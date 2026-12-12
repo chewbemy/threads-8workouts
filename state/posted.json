@@ -1,5 +1,5 @@
 {
-  "counter": 371,
+  "counter": 372,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4451,6 +4451,19 @@
       "community": null,
       "thread_id": "18001614930044210",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T16:02:11+00:00",
+      "text": "Some schools have more belt colours than a paint shop. Funny how the heavy bag never asks what rank you are.\n\nHow many colours does your style hand out before you've taken a single real hit? ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "judo-throw",
+      "card": "BELT COUNT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17895677436452910",
+      "reply_id": "18128464375934086"
     }
   ],
   "ghosts": [
