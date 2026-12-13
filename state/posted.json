@@ -1,5 +1,5 @@
 {
-  "counter": 391,
+  "counter": 392,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4710,6 +4710,19 @@
       "product": null,
       "community": null,
       "thread_id": "18052624397899436",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T14:01:31+00:00",
+      "text": "Best anime fight: Naruto or Hunter x Hunter? 🔥\n\nOne runs on big power and louder rivalries. The other keeps the bodies close and the choices tight. Which one do you rewatch for the footwork?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "ANIME FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18124473218097260",
       "reply_id": null
     }
   ],
