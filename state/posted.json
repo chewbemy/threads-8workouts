@@ -1,5 +1,5 @@
 {
-  "counter": 399,
+  "counter": 400,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4815,6 +4815,19 @@
       "community": null,
       "thread_id": "18114881621189258",
       "reply_id": "18101785385402466"
+    },
+    {
+      "date": "2026-12-13T18:01:46+00:00",
+      "text": "Worst guard in movie history: Keanu in John Wick, Chris Hemsworth in Extraction or Jackie Chan in Rumble in the Bronx? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "fighter-kick",
+      "card": "WORST GUARD?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18099842894690401",
+      "reply_id": null
     }
   ],
   "ghosts": [
