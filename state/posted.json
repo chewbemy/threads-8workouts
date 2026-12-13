@@ -1,5 +1,5 @@
 {
-  "counter": 387,
+  "counter": 388,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4659,6 +4659,19 @@
       "community": null,
       "thread_id": "17882608623566245",
       "reply_id": "18131043010657084"
+    },
+    {
+      "date": "2026-12-13T12:02:23+00:00",
+      "text": "Best 1970s lightweight: Roberto Duran or Alexis Arguello? 🥊\n\nOne is pure pressure and nerve. The other is timing and patience. Which one would you study first?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "70S LIGHTWEIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18000173931047314",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4756,6 +4769,11 @@
       "date": "2026-12-12T12:01:24+00:00",
       "text": "Do you count your rounds out loud or in your head? 🔥 Or do you lose count and just guess? One line, be honest.",
       "thread_id": "18074608421785082"
+    },
+    {
+      "date": "2026-12-13T12:01:55+00:00",
+      "text": "What's in your gym bag that would confuse a stranger? Spare tape, a rogue sock, a snack you won't admit to? One line. 🥊",
+      "thread_id": "18651952243009143"
     }
   ],
   "started": "2026-11-24"
