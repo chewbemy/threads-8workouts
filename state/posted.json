@@ -1,5 +1,5 @@
 {
-  "counter": 389,
+  "counter": 390,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4685,6 +4685,19 @@
       "community": null,
       "thread_id": "17962279569021758",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T13:02:25+00:00",
+      "text": "Wonder Woman or Captain America: who wins a sparring session? 🥊\n\nOne trained on a hidden island with a lasso in her hand. The other trained in a 1940s army program with a shield and a drill sergeant who never blinked. 💪",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "kickboxers-ring",
+      "card": "SPARRING WHO?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17947640445384217",
+      "reply_id": "18163245346506245"
     }
   ],
   "ghosts": [
