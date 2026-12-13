@@ -1,16 +1,6 @@
 {
-  "counter": 407,
+  "counter": 408,
   "posts": [
-    {
-      "date": "2026-11-25T15:01:29+00:00",
-      "text": "Distance drill for sparring: \"range ladder\" 🥊\n\n1. With a partner, light touch only. Round one: stay at long range. Jab and step out, no clinching, no trading.\n2. Round two: step to mid range, throw one shot, then leave at an angle. Never straight back.\n3. 3 rounds of 2 minutes, 1 minute rest. Swap roles each round.\n\nGoal: you choose the distance, not your partner. Keep it slow, keep it friendly. ⚡",
-      "pillar": "fight_iq",
-      "format": "drill",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18017572154979166",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T16:31:13+00:00",
       "text": "Common beginner mistake: going all-in for two weeks, then vanishing. 🔥\n\nThe fix: train less than you think you can. Three sessions a week, 30 minutes each, same days, same time. Write them down like a work meeting.\n\nOn low-motivation days, just do the warm-up. Most days you'll keep going. Some days you won't, and that still counts. 💪",
@@ -4849,6 +4839,19 @@
       "community": null,
       "thread_id": "18083770982781218",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T22:02:20+00:00",
+      "text": "Some styles train a perfect bow. Funny how the bag never bows back. 🥊\n\nWhich style has the prettiest forms and the least contact?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "ring-sparring",
+      "card": "BOW OR BAG?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17974177346964022",
+      "reply_id": "17983579628916756"
     }
   ],
   "ghosts": [
