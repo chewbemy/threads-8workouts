@@ -1,5 +1,5 @@
 {
-  "counter": 394,
+  "counter": 395,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4749,6 +4749,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18653343604053479",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T15:31:31+00:00",
+      "text": "Bring one legend back for one more fight: Sugar Ray Robinson or Muhammad Ali? 🥊\n\nOne old-school sweetness and footwork. The other a long, loud legacy. Which one would you want to watch in the gym for a week?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "ONE MORE BOUT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18109358264147894",
       "reply_id": null
     }
   ],
