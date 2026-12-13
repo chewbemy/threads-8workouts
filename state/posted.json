@@ -1,5 +1,5 @@
 {
-  "counter": 393,
+  "counter": 394,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4737,6 +4737,19 @@
       "community": null,
       "thread_id": "18657444580039522",
       "reply_id": "18120680222147134"
+    },
+    {
+      "date": "2026-12-13T15:01:34+00:00",
+      "text": "Every style has a move that works from one inch away. Funny how that one inch always ends up on the other guy's fist.\n\nWhich 'one inch' myth did your first sparring session wreck? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "INCH CHECK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18653343604053479",
+      "reply_id": null
     }
   ],
   "ghosts": [
