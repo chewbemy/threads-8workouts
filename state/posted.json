@@ -1,5 +1,5 @@
 {
-  "counter": 390,
+  "counter": 391,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4698,6 +4698,19 @@
       "community": "boxing",
       "thread_id": "17947640445384217",
       "reply_id": "18163245346506245"
+    },
+    {
+      "date": "2026-12-13T13:31:27+00:00",
+      "text": "Best kickboxing movie: Bloodsport or Kickboxer? 🔥\n\nOne has a tournament and a lot of nerve. The other has a bigger bad guy and a training montage you can't unsee. Which one would you rather be dragged through?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "KICKBOX FILM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18052624397899436",
+      "reply_id": null
     }
   ],
   "ghosts": [
