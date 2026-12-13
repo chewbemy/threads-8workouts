@@ -1,16 +1,6 @@
 {
-  "counter": 402,
+  "counter": 403,
   "posts": [
-    {
-      "date": "2026-11-24T17:01:16+00:00",
-      "text": "Conditioning cue for the bag: exhale on every punch. 🔥\n\nNot a big gasp. A short, sharp \"tss\" through your teeth with each shot.\n\nWhy it works: you stop holding your breath when you get tired. That's what makes your arms feel heavy by round two. Breathing out keeps your shoulders loose and your heart rate steadier.\n\nTry it on your next 3-minute round. 💪",
-      "pillar": "conditioning",
-      "format": "cue",
-      "product": null,
-      "community": null,
-      "thread_id": "18121117792799756",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T19:31:07+00:00",
       "text": "Myth: power comes from your arm. 🥊\n\nTruth: power starts at the floor. Push through the ball of your back foot, turn the hip, let the shoulder follow, and the fist just arrives.\n\nTry it on the cross: throw it with your feet planted and arm only, then again with the full turn. Same effort, very different thud.\n\nArms deliver. Legs load. 💪",
@@ -4834,6 +4824,19 @@
       "community": "boxing",
       "thread_id": "17993079108095712",
       "reply_id": "18457571596133999"
+    },
+    {
+      "date": "2026-12-13T19:31:27+00:00",
+      "text": "Best MMA champion ever: Georges St-Pierre or Jon Jones? 🥊\n\nPick one and bring your reasons.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "heavy-bag",
+      "card": "MMA GOAT?",
+      "product": null,
+      "community": null,
+      "thread_id": "17964635622259310",
+      "reply_id": null
     }
   ],
   "ghosts": [
