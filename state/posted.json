@@ -1,16 +1,6 @@
 {
-  "counter": 405,
+  "counter": 406,
   "posts": [
-    {
-      "date": "2026-11-25T12:01:32+00:00",
-      "text": "Last week I watched a guy skip his warm-up three sessions in a row. Jumped straight onto the bag, cold hips, tight shoulders. By round two his jab looked like a rusty gate.\n\nWe gave him 6 minutes: easy skipping, hip circles, arm swings, a few slow shadow rounds. Same guy, same bag, smoother everything.\n\nWarm-up isn't extra. It's round zero. 🔥",
-      "pillar": "recovery",
-      "format": "story",
-      "product": null,
-      "community": "fitness",
-      "thread_id": "18378774868214245",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T13:31:11+00:00",
       "text": "Most people think a good session needs a gym, a bag and an hour. Most of mine start with a patch of floor and 10 minutes. ⚡\n\nThree rounds of shadowboxing, two minutes each: round one jab and footwork only, round two add the cross and a slip, round three move and breathe. 🥊\n\nWhat's the one thing that kills your home sessions: space, time or motivation?",
@@ -4843,6 +4833,19 @@
       "community": null,
       "thread_id": "18213947137374485",
       "reply_id": "18104836226651669"
+    },
+    {
+      "date": "2026-12-13T21:01:50+00:00",
+      "text": "Best hallway fight: The Raid or Hard Boiled's hospital? 🔥\n\nOne is a tight building push where every door is a new problem. The other is a long, loud corridor that keeps getting bigger. Which one makes you check the exits first?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "HALLWAY FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18139428710506150",
+      "reply_id": null
     }
   ],
   "ghosts": [
