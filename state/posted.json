@@ -1,16 +1,6 @@
 {
-  "counter": 403,
+  "counter": 404,
   "posts": [
-    {
-      "date": "2026-11-24T19:31:07+00:00",
-      "text": "Myth: power comes from your arm. 🥊\n\nTruth: power starts at the floor. Push through the ball of your back foot, turn the hip, let the shoulder follow, and the fist just arrives.\n\nTry it on the cross: throw it with your feet planted and arm only, then again with the full turn. Same effort, very different thud.\n\nArms deliver. Legs load. 💪",
-      "pillar": "technique",
-      "format": "myth",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18108491570633564",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T22:01:13+00:00",
       "text": "20-minute strength session. Bring a pair of dumbbells or a kettlebell. 💪\n\nWarm up 5 min first: easy skipping, hip circles, a few light squats.\n\n4 rounds, rest 90 seconds between:\n5 goblet squats, slow down, fast up\n5 push-ups per side of a staggered hand position\n30 sec farmer carry, heavy, tall posture\n20 sec hard plank\n\nLeave 1-2 reps in the tank. Strong, not wrecked. ⚡",
@@ -4836,6 +4826,19 @@
       "product": null,
       "community": null,
       "thread_id": "17964635622259310",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T20:01:37+00:00",
+      "text": "Arya Stark or Brienne of Tarth: who wins a training-yard scrap? 🔥\n\nOne is small, quick and fights dirty. The other is tall, disciplined and hits like a closing door.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "YARD SCRAP?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18108049046381401",
       "reply_id": null
     }
   ],
