@@ -1,5 +1,5 @@
 {
-  "counter": 396,
+  "counter": 397,
   "posts": [
     {
       "date": "2026-11-24T12:01:32+00:00",
@@ -4776,6 +4776,19 @@
       "community": "boxing",
       "thread_id": "18117307571137761",
       "reply_id": "18014575985778409"
+    },
+    {
+      "date": "2026-12-13T16:31:29+00:00",
+      "text": "Hit-Girl or Furiosa: who wins a stairwell scrap? 💪\n\nOne is fast, close and very precise with her knives. The other fights like the floor is moving and she's already three moves ahead.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "FIGHT FILM?",
+      "product": null,
+      "community": null,
+      "thread_id": "18139280155707414",
+      "reply_id": null
     }
   ],
   "ghosts": [
