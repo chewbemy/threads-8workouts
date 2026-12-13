@@ -1,16 +1,6 @@
 {
-  "counter": 400,
+  "counter": 401,
   "posts": [
-    {
-      "date": "2026-11-24T12:01:32+00:00",
-      "text": "Drill for a lazy jab: the \"touch and reset\" 🥊\n\n1. Stand a glove-length from a wall or heavy bag. Jab, tap it lightly, snap back to your chin.\n2. Step in with the jab, step out with the rear foot. Feet stay shoulder-width, never cross.\n3. 3 rounds of 2 minutes. Slow first round, then speed up.\n\nIf your hand returns late, you're punching, not jabbing. ⚡",
-      "pillar": "technique",
-      "format": "drill",
-      "product": null,
-      "community": null,
-      "thread_id": "18134084620825763",
-      "reply_id": null
-    },
     {
       "date": "2026-11-24T14:31:14+00:00",
       "text": "Common sparring mistake: you throw your best shots in the first 30 seconds, then spend the round surviving. 🥊\n\nThe fix: use round one to read. Jab, move, watch. Does he drop his hand after the jab? Does he step straight back?\n\nFind one habit. Then build one plan around it.\n\nCalm eyes beat fast hands. ⚡",
@@ -4827,6 +4817,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18099842894690401",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T18:31:30+00:00",
+      "text": "Striking people say every fight ends standing up. Grapplers say it ends on the floor. Funny how both are right right up until the other one shows up. ⚡\n\nWhich one do you drill harder, the feet or the floor?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "STAND OR FLOOR",
+      "product": null,
+      "community": null,
+      "thread_id": "18135990373690392",
       "reply_id": null
     }
   ],
