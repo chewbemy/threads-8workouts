@@ -1,16 +1,6 @@
 {
-  "counter": 408,
+  "counter": 409,
   "posts": [
-    {
-      "date": "2026-11-25T16:31:13+00:00",
-      "text": "Common beginner mistake: going all-in for two weeks, then vanishing. 🔥\n\nThe fix: train less than you think you can. Three sessions a week, 30 minutes each, same days, same time. Write them down like a work meeting.\n\nOn low-motivation days, just do the warm-up. Most days you'll keep going. Some days you won't, and that still counts. 💪",
-      "pillar": "consistency",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "18080181425744276",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T18:01:21+00:00",
       "text": "Skipping cue that fixes dead legs: jump an inch, not a foot. ⚡\n\nMost people hop high, land hard and cook their calves in 90 seconds. Stay low, land soft, and turn the rope with your wrists, not your arms.\n\nLess height means less wasted energy, so you can hold a steady rhythm for a full round. Same rhythm you need late in a fight. 🥊\n\nTry 3 rounds. Stay light.",
@@ -4852,6 +4842,19 @@
       "community": "boxing",
       "thread_id": "17974177346964022",
       "reply_id": "17983579628916756"
+    },
+    {
+      "date": "2026-12-13T22:31:33+00:00",
+      "text": "Best 1990s welterweight: Pernell Whitaker or Oscar De La Hoya? 🥊\n\nOne was all footwork and slick defence. The other was big, bright and built for the spotlight. Which one would you study on a loop?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "BEST WELTER?",
+      "product": null,
+      "community": null,
+      "thread_id": "17879727744594604",
+      "reply_id": null
     }
   ],
   "ghosts": [
