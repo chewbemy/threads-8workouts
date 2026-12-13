@@ -1,16 +1,6 @@
 {
-  "counter": 409,
+  "counter": 410,
   "posts": [
-    {
-      "date": "2026-11-25T18:01:21+00:00",
-      "text": "Skipping cue that fixes dead legs: jump an inch, not a foot. ⚡\n\nMost people hop high, land hard and cook their calves in 90 seconds. Stay low, land soft, and turn the rope with your wrists, not your arms.\n\nLess height means less wasted energy, so you can hold a steady rhythm for a full round. Same rhythm you need late in a fight. 🥊\n\nTry 3 rounds. Stay light.",
-      "pillar": "conditioning",
-      "format": "cue",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18218167030362999",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T19:31:14+00:00",
       "text": "Myth: a hook is a big swing around the side. 🥊\n\nTruth: a hook is a short hinge. Elbow up, arm bent around 90 degrees, and it keeps that shape. Pivot on the lead foot, turn the hips, and the fist travels like a door on its hinge.\n\nMirror check: if your arm straightens as you throw, it's a swing. Keep the angle, shorten the path. ⚡",
@@ -4854,6 +4844,19 @@
       "product": null,
       "community": null,
       "thread_id": "17879727744594604",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T23:01:49+00:00",
+      "text": "Rambo or Chev Chelios from Crank: who wins a bar fight on no sleep? ⚡\n\nPick one and defend it.",
+      "pillar": "movie_matchups",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "TOUGH GUY?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17953965696359848",
       "reply_id": null
     }
   ],
