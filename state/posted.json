@@ -1,16 +1,6 @@
 {
-  "counter": 404,
+  "counter": 405,
   "posts": [
-    {
-      "date": "2026-11-24T22:01:13+00:00",
-      "text": "20-minute strength session. Bring a pair of dumbbells or a kettlebell. 💪\n\nWarm up 5 min first: easy skipping, hip circles, a few light squats.\n\n4 rounds, rest 90 seconds between:\n5 goblet squats, slow down, fast up\n5 push-ups per side of a staggered hand position\n30 sec farmer carry, heavy, tall posture\n20 sec hard plank\n\nLeave 1-2 reps in the tank. Strong, not wrecked. ⚡",
-      "pillar": "strength",
-      "format": "workout",
-      "product": null,
-      "community": null,
-      "thread_id": "18044337005837585",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T12:01:32+00:00",
       "text": "Last week I watched a guy skip his warm-up three sessions in a row. Jumped straight onto the bag, cold hips, tight shoulders. By round two his jab looked like a rusty gate.\n\nWe gave him 6 minutes: easy skipping, hip circles, arm swings, a few slow shadow rounds. Same guy, same bag, smoother everything.\n\nWarm-up isn't extra. It's round zero. 🔥",
@@ -4840,6 +4830,19 @@
       "community": "movies",
       "thread_id": "18108049046381401",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T20:32:12+00:00",
+      "text": "Most useless movie stance: Bruce Lee's or Keanu's in John Wick? 🔥\n\nWhich one gets you tagged first in a real sparring round?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "karate-vs-boxer",
+      "card": "STANCE CHECK?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18213947137374485",
+      "reply_id": "18104836226651669"
     }
   ],
   "ghosts": [
