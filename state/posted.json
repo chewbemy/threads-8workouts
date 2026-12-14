@@ -1,16 +1,6 @@
 {
-  "counter": 411,
+  "counter": 412,
   "posts": [
-    {
-      "date": "2026-11-25T21:01:22+00:00",
-      "text": "15-minute power session. One kettlebell or dumbbell, a bar to hang from. ⚡\n\nWarm up 4 min: skipping, hip hinges, arm circles.\n\n5 rounds, rest 60 sec:\n8 swings, snap the hips, arms just hang on\n5 one-arm rows per side, pause at the top\n20 sec dead hang, grip tight\n6 slow dead bugs per side\n\nStop with reps left. Power needs fresh muscles. 💪",
-      "pillar": "strength",
-      "format": "workout",
-      "product": null,
-      "community": "fitness",
-      "thread_id": "18457847311121626",
-      "reply_id": null
-    },
     {
       "date": "2026-11-25T22:31:03+00:00",
       "text": "Last month I felt flat for a full week. Jab slow, legs heavy, bag felt like wet sand. My first thought was to add more rounds and push through.\n\nInstead I cut volume in half, slept an extra hour, and spent ten minutes on hips and shoulders before each session. By week two the snap was back.\n\nA deload isn't quitting. It's how you come back sharper. 🔥💪",
@@ -4861,6 +4851,19 @@
       "community": null,
       "thread_id": "18174230719463572",
       "reply_id": "18293703946291341"
+    },
+    {
+      "date": "2026-12-14T12:01:58+00:00",
+      "text": "⚡ Best fight-film kick: Jet Li in Fearless or Tony Jaa in Ong-Bak?\n\nWhich one would you try to copy in the bag room first?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST KICK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18132111998480863",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -4963,6 +4966,11 @@
       "date": "2026-12-13T12:01:55+00:00",
       "text": "What's in your gym bag that would confuse a stranger? Spare tape, a rogue sock, a snack you won't admit to? One line. 🥊",
       "thread_id": "18651952243009143"
+    },
+    {
+      "date": "2026-12-14T12:01:31+00:00",
+      "text": "Mouthguard in sparring: do you actually wear one, or did you learn the hard way? One line, be honest. 🥊",
+      "thread_id": "17979742326172155"
     }
   ],
   "started": "2026-11-24"
