@@ -1,16 +1,6 @@
 {
-  "counter": 434,
+  "counter": 435,
   "posts": [
-    {
-      "date": "2026-11-27T20:31:05+00:00",
-      "text": "I thought Muay Thai had the toughest shins. Then I remembered the style too deadly for competition. Somehow it's never been tested by anyone who isn't a friend of the instructor. 🔥\n\nDefend your style. 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": null,
-      "thread_id": "18112606109227752",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T21:31:13+00:00",
       "text": "Myth: good footwork means bouncing nonstop on your toes.\n\nTruth: bouncing burns your legs and you get caught mid-hop. Good footwork is small, purposeful steps. Land balanced, hands up. 🔥\n\nCue: move the foot closest to your direction first, the other follows. Feet never cross. If you can't jab the moment you land, the step was too big. ⚡",
@@ -4930,6 +4920,19 @@
       "community": "movies",
       "thread_id": "18028876661930923",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T23:32:11+00:00",
+      "text": "Most useless movie move: the slow-motion spinning back kick or the wall-run flying kick? 🔥\n\nWhich one gets you countered before the spin even finishes?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "FAKE MOVE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18104467937540947",
+      "reply_id": "18136351426829800"
     }
   ],
   "ghosts": [
