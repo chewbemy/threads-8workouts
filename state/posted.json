@@ -1,16 +1,6 @@
 {
-  "counter": 430,
+  "counter": 431,
   "posts": [
-    {
-      "date": "2026-11-27T17:31:15+00:00",
-      "text": "Common home workout mistake: training only when you have a full hour. 🔥\n\nThe fix: build a 10-minute version you can do in socks. Two rounds of shadowboxing, 20 slow squats, 30 seconds of plank. Done.\n\nOn busy days, the short session keeps the habit alive. A habit alive beats a perfect plan you skip. 💪",
-      "pillar": "home",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "17945776767099099",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T18:01:22+00:00",
       "text": "One cue for flat weeks: after every session, write one line about what felt sharp. ⚡\n\n\"Jab came back faster.\" \"Stayed calm in round three.\" Ten seconds in your phone notes.\n\nWhy it works: your mood lies. On a bad week you'll swear you're not improving. The log shows proof, and proof gets you to the gym when motivation won't. 🥊",
@@ -4917,6 +4907,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18195048841409001",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T21:31:37+00:00",
+      "text": "Best 1990s champ: Roy Jones Jr or Bernard Hopkins? 🥊\n\nSpeed that looked unfair, or patience that never ran out. Pick one.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "empty-ring-belt",
+      "card": "BEST DECADE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18143408617630984",
       "reply_id": null
     }
   ],
