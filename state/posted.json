@@ -1,16 +1,6 @@
 {
-  "counter": 433,
+  "counter": 434,
   "posts": [
-    {
-      "date": "2026-11-27T20:01:13+00:00",
-      "text": "Boxer with a perfect jab or wrestler who never gets put on his back? Pick the one you'd hate to fight. 🔥",
-      "pillar": "debate",
-      "format": "versus",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18034778981684473",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T20:31:05+00:00",
       "text": "I thought Muay Thai had the toughest shins. Then I remembered the style too deadly for competition. Somehow it's never been tested by anyone who isn't a friend of the instructor. 🔥\n\nDefend your style. 🥊",
@@ -4926,6 +4916,19 @@
       "product": null,
       "community": null,
       "thread_id": "17983149915139033",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T23:01:46+00:00",
+      "text": "Ninja Scroll's village fight or Kung Fu Panda's kitchen brawl: which animated fight is better? 🔥\n\nOne is hand-drawn blades and blood. The other is a clumsy hero, a pile of kitchen gear and surprisingly good timing.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "judo-throw",
+      "card": "BEST ANIMATED?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18028876661930923",
       "reply_id": null
     }
   ],
