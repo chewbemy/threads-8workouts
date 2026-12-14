@@ -1,16 +1,6 @@
 {
-  "counter": 428,
+  "counter": 429,
   "posts": [
-    {
-      "date": "2026-11-27T15:31:12+00:00",
-      "text": "Post-training reset drill: \"the 5-minute cooldown\" 💪\n\n1. Walk or skip easy for 2 minutes until your breathing drops. No sitting down yet.\n2. Deep squat hold, 3 breaths. Then a slow lunge with a gentle reach overhead, 3 breaths per side. Never force it.\n3. Lie on your back, legs up on a chair or wall, 1 minute of slow nose breathing.\n\nYou finish calm, not wired. That helps sleep. ⚡",
-      "pillar": "recovery",
-      "format": "drill",
-      "product": null,
-      "community": null,
-      "thread_id": "18130448105488011",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T16:31:09+00:00",
       "text": "Best chin in combat sports: who takes the cleanest shot and just keeps walking forward? 🔥\n\nPick one name or a style: a boxer, a kickboxer, an MMA heavyweight. Defend it. 🥊",
@@ -4912,6 +4902,19 @@
       "community": "movies",
       "thread_id": "18142991494634336",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T20:32:35+00:00",
+      "text": "Kato or Shang-Chi: who wins a bamboo-forest sparring session? 🥊\n\nOne has quick hands and a sharp suit. The other trained in a hidden village with a staff, a chain and a lot of patience.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "uppercut-ring",
+      "card": "KATO OR SHANG?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18125409625946543",
+      "reply_id": "17886879786534296"
     }
   ],
   "ghosts": [
