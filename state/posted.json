@@ -1,16 +1,6 @@
 {
-  "counter": 431,
+  "counter": 432,
   "posts": [
-    {
-      "date": "2026-11-27T18:01:22+00:00",
-      "text": "One cue for flat weeks: after every session, write one line about what felt sharp. ⚡\n\n\"Jab came back faster.\" \"Stayed calm in round three.\" Ten seconds in your phone notes.\n\nWhy it works: your mood lies. On a bad week you'll swear you're not improving. The log shows proof, and proof gets you to the gym when motivation won't. 🥊",
-      "pillar": "consistency",
-      "format": "cue",
-      "product": null,
-      "community": "fitness",
-      "thread_id": "18134833255805446",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T19:01:26+00:00",
       "text": "I thought boxing had the best defense. Then I remembered the no-touch knockout master. Undefeated, as long as the opponent is his own student. 🥊\n\nDefend your style below. ⚡",
@@ -4921,6 +4911,19 @@
       "community": null,
       "thread_id": "18143408617630984",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T22:02:32+00:00",
+      "text": "Best jab ever: Larry Holmes or Joe Louis? 🥊\n\nOne ruled with a long, straight stick. The other made it look like a short, quick hammer.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "emblem-gloves",
+      "card": "BEST JAB?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18129749956681475",
+      "reply_id": "17921643579469889"
     }
   ],
   "ghosts": [
