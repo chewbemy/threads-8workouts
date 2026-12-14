@@ -1,16 +1,6 @@
 {
-  "counter": 413,
+  "counter": 414,
   "posts": [
-    {
-      "date": "2026-11-26T12:01:33+00:00",
-      "text": "Watch what happens in sparring when someone eats a clean shot. Most go stiff: shoulders up, eyes wide, breath gone. ⚡\n\nThe calm ones do something small. They exhale, drop the shoulders, and step off the line before they answer.\n\nWhat's your first reset when a shot lands on you: breath, footwork or something else? 🥊",
-      "pillar": "fight_iq",
-      "format": "question",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18078398657761886",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T13:01:26+00:00",
       "text": "Six-minute drill for tiny spaces: \"the line\" 💪\n\n1. Find a straight line on the floor: tile edge, floorboard, tape. Lead foot on it.\n2. Throw jab-cross, then pivot 45 degrees off the line and face it again. Hands up the whole time.\n3. 4 rounds of 1 minute, 30 seconds rest. Slow first round, sharp last one.\n\nHitting is half the job. Leaving the line is the other half. 🔥",
@@ -4867,6 +4857,19 @@
       "community": null,
       "thread_id": "17971933500252596",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T13:02:25+00:00",
+      "text": "Which movie hero would last a real three-round amateur fight: Jason Statham, Bruce Willis or Tom Cruise? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "flying-kick",
+      "card": "WHO LASTS?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17919932028558631",
+      "reply_id": "17995835486858909"
     }
   ],
   "ghosts": [
