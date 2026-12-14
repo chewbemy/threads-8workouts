@@ -1,16 +1,6 @@
 {
-  "counter": 432,
+  "counter": 433,
   "posts": [
-    {
-      "date": "2026-11-27T19:01:26+00:00",
-      "text": "I thought boxing had the best defense. Then I remembered the no-touch knockout master. Undefeated, as long as the opponent is his own student. 🥊\n\nDefend your style below. ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17980955469070042",
-      "reply_id": "17972586875965540"
-    },
     {
       "date": "2026-11-27T20:01:13+00:00",
       "text": "Boxer with a perfect jab or wrestler who never gets put on his back? Pick the one you'd hate to fight. 🔥",
@@ -4924,6 +4914,19 @@
       "community": "boxing",
       "thread_id": "18129749956681475",
       "reply_id": "17921643579469889"
+    },
+    {
+      "date": "2026-12-14T22:31:39+00:00",
+      "text": "Which fight movie would you rather spar in for a month: Bloodsport or Kickboxer? 🥊",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "PICK ONE",
+      "product": null,
+      "community": null,
+      "thread_id": "17983149915139033",
+      "reply_id": null
     }
   ],
   "ghosts": [
