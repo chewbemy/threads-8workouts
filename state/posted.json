@@ -1,16 +1,6 @@
 {
-  "counter": 429,
+  "counter": 430,
   "posts": [
-    {
-      "date": "2026-11-27T16:31:09+00:00",
-      "text": "Best chin in combat sports: who takes the cleanest shot and just keeps walking forward? 🔥\n\nPick one name or a style: a boxer, a kickboxer, an MMA heavyweight. Defend it. 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "18116579494868600",
-      "reply_id": "18020060348970849"
-    },
     {
       "date": "2026-11-27T17:31:15+00:00",
       "text": "Common home workout mistake: training only when you have a full hour. 🔥\n\nThe fix: build a 10-minute version you can do in socks. Two rounds of shadowboxing, 20 slow squats, 30 seconds of plank. Done.\n\nOn busy days, the short session keeps the habit alive. A habit alive beats a perfect plan you skip. 💪",
@@ -4915,6 +4905,19 @@
       "community": null,
       "thread_id": "18125409625946543",
       "reply_id": "17886879786534296"
+    },
+    {
+      "date": "2026-12-14T21:01:40+00:00",
+      "text": "Some styles say their moves are too deadly for the ring. Strange how those moves never make it past the gym mirror. 🥊\n\nDefend your style. Which one has the best excuse?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "STYLE WAR?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18195048841409001",
+      "reply_id": null
     }
   ],
   "ghosts": [
