@@ -1,16 +1,6 @@
 {
-  "counter": 423,
+  "counter": 424,
   "posts": [
-    {
-      "date": "2026-11-26T23:01:23+00:00",
-      "text": "Coaching cue for showing up: attach training to something that already happens every day. 🥊\n\nNot \"I'll train at 6.\" Try: \"When I close my laptop, I wrap my hands.\" Same trigger, same first move, every time.\n\nWhy it works: clocks are easy to ignore. A trigger isn't. Your day hands you the cue, so you skip the debate and start moving. 💪",
-      "pillar": "consistency",
-      "format": "cue",
-      "product": "desk_defense_free",
-      "community": "fitness",
-      "thread_id": "18074951060790255",
-      "reply_id": "18128318921294846"
-    },
     {
       "date": "2026-11-27T12:01:36+00:00",
       "text": "Myth: a thick neck is just for show. 🥊\n\nTruth: a strong neck helps you hold your head steady when you take a shot or get pushed around in the clinch. Train it slowly and lightly.\n\nTry this: lie on your back, chin tucked, lift your head one inch and hold 10 seconds. Do 3 sets. Never jerk, never crank it. Add the sides only when this feels easy. 💪",
@@ -4897,6 +4887,19 @@
       "community": null,
       "thread_id": "17981433246152214",
       "reply_id": "18108841670357257"
+    },
+    {
+      "date": "2026-12-14T18:01:43+00:00",
+      "text": "Best heavyweight of the 1970s: Joe Frazier or George Foreman? 🥊\nDrop your vote and the one clip that sold it.",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "70S KING?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18106291862410115",
+      "reply_id": null
     }
   ],
   "ghosts": [
