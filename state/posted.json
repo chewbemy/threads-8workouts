@@ -1,16 +1,6 @@
 {
-  "counter": 422,
+  "counter": 423,
   "posts": [
-    {
-      "date": "2026-11-26T22:01:15+00:00",
-      "text": "Common home mistake: shadowboxing like you're swatting flies. 🥊\n\nArms fly out, elbows snap straight, feet stay glued to the floor.\n\nThe fix: picture a chin right in front of you. Punch to it, not through it. Stop at the target, bring the hand back, then move your feet before the next combo.\n\nTwo honest minutes like that beat five minutes of flailing. ⚡",
-      "pillar": "home",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "18105146696532243",
-      "reply_id": null
-    },
     {
       "date": "2026-11-26T23:01:23+00:00",
       "text": "Coaching cue for showing up: attach training to something that already happens every day. 🥊\n\nNot \"I'll train at 6.\" Try: \"When I close my laptop, I wrap my hands.\" Same trigger, same first move, every time.\n\nWhy it works: clocks are easy to ignore. A trigger isn't. Your day hands you the cue, so you skip the debate and start moving. 💪",
@@ -4894,6 +4884,19 @@
       "community": "movies",
       "thread_id": "17954106588357333",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T17:32:22+00:00",
+      "text": "Every style swears it's the real street one. Then the street shows up and everyone finds out their stance was more of a suggestion. 🔥\n\nWhich style has the best exit plan?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "VIDEO",
+      "figure": "cage-grappling",
+      "card": "STREET TEST?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17981433246152214",
+      "reply_id": "18108841670357257"
     }
   ],
   "ghosts": [
