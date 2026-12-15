@@ -1,16 +1,6 @@
 {
-  "counter": 457,
+  "counter": 458,
   "posts": [
-    {
-      "date": "2026-11-29T13:31:10+00:00",
-      "text": "I thought Brazilian jiu-jitsu was the most humble art. Then I remembered the \"secret pressure point\" style. One touch on the wrist and your whole body shuts down, but only if you believe hard enough. 🥊\n\nWhich style's favorite myth do you defend? ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18141038032640783",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T14:01:15+00:00",
       "text": "Striker with iron hands or grappler who always finds the takedown? 🥊\n\nOne rule: you can't pick \"it depends.\" Who do you back? ⚡",
@@ -4998,6 +4988,19 @@
       "product": null,
       "community": null,
       "thread_id": "18125681903032941",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T23:01:49+00:00",
+      "text": "Which fight film gets a beginner through the gym door fastest: The Karate Kid, Enter the Dragon or Fist of Legend? 🥊\n\nThen which one has them quitting by week two?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "FIRST CLASS?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18139640218681045",
       "reply_id": null
     }
   ],
