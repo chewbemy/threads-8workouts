@@ -1,16 +1,6 @@
 {
-  "counter": 451,
+  "counter": 452,
   "posts": [
-    {
-      "date": "2026-11-28T21:31:16+00:00",
-      "text": "I thought kickboxing had the best conditioning. Then I remembered the 'ancient art' where the master takes a 40-minute breathing break after every kata. Undefeated cardio, because nobody has ever timed it. 🔥\n\nWhich style's training cliché do you defend anyway? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18136853143795546",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T22:01:19+00:00",
       "text": "Greatest boxer of all time: Ali, Sugar Ray Robinson, Mayweather or Joe Louis? 🥊\n\nOne name. One reason. No essays. 🔥",
@@ -4980,6 +4970,19 @@
       "product": null,
       "community": null,
       "thread_id": "18118441712158283",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T20:01:46+00:00",
+      "text": "Fight-film hero with the best cardio: Bruce Lee, Jackie Chan or Chuck Norris? 🔥\n\nWho never looks out of breath once the cameras stop rolling?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "kickboxers-ring",
+      "card": "CARDIO CHECK?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17921173983514470",
       "reply_id": null
     }
   ],
