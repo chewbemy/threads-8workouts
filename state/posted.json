@@ -1,16 +1,6 @@
 {
-  "counter": 435,
+  "counter": 436,
   "posts": [
-    {
-      "date": "2026-11-27T21:31:13+00:00",
-      "text": "Myth: good footwork means bouncing nonstop on your toes.\n\nTruth: bouncing burns your legs and you get caught mid-hop. Good footwork is small, purposeful steps. Land balanced, hands up. 🔥\n\nCue: move the foot closest to your direction first, the other follows. Feet never cross. If you can't jab the moment you land, the step was too big. ⚡",
-      "pillar": "technique",
-      "format": "myth",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "18144529282714934",
-      "reply_id": "18022839614991801"
-    },
     {
       "date": "2026-11-27T22:31:05+00:00",
       "text": "Toughest era in boxing: the heavy-hitting 70s heavyweights, the stacked 80s middleweights, or today's four-belt chaos? 🥊\n\nPick one. Bring your reasons. 🔥",
@@ -4933,6 +4923,19 @@
       "community": null,
       "thread_id": "18104467937540947",
       "reply_id": "18136351426829800"
+    },
+    {
+      "date": "2026-12-15T12:02:15+00:00",
+      "text": "Ivan Drago or Clubber Lang: who wins a weigh-in brawl? 🥊\n\nOne is cold and heavy. The other is loud and hungry.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18361451830169658",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5040,6 +5043,11 @@
       "date": "2026-12-14T12:01:31+00:00",
       "text": "Mouthguard in sparring: do you actually wear one, or did you learn the hard way? One line, be honest. 🥊",
       "thread_id": "17979742326172155"
+    },
+    {
+      "date": "2026-12-15T12:01:45+00:00",
+      "text": "🔥 Shadow boxing in front of a mirror. Do you do it, or only when the flat is empty? One line, be honest.",
+      "thread_id": "18096795233701450"
     }
   ],
   "started": "2026-11-24"
