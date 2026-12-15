@@ -1,16 +1,6 @@
 {
-  "counter": 452,
+  "counter": 453,
   "posts": [
-    {
-      "date": "2026-11-28T22:01:19+00:00",
-      "text": "Greatest boxer of all time: Ali, Sugar Ray Robinson, Mayweather or Joe Louis? 🥊\n\nOne name. One reason. No essays. 🔥",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "18431665234146074",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T22:31:12+00:00",
       "text": "Common beginner mistake: going hard for two weeks, then vanishing for a month. 💪\n\nThe fix: start smaller than feels useful. Three sessions a week, 15 minutes each. Stop while you still have gas.\n\nYou're not training for the best week. You're training for the one where you're tired and busy, and you still show up. 🔥",
@@ -4984,6 +4974,19 @@
       "community": "movies",
       "thread_id": "17921173983514470",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T20:32:34+00:00",
+      "text": "Best body puncher ever: Julio César Chávez or Gennady Golovkin? ⚡\n\nOne worked the ribs until the whole fight got heavy. The other kept the pressure on and the target low. Which one would you least want in the next pad session?",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "heavy-bag",
+      "card": "BODY SHOTS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18125367721946722",
+      "reply_id": "18143413765633417"
     }
   ],
   "ghosts": [
