@@ -1,16 +1,6 @@
 {
-  "counter": 448,
+  "counter": 449,
   "posts": [
-    {
-      "date": "2026-11-28T19:01:21+00:00",
-      "text": "Best trash talker in combat sports: the quiet assassin, the loud entertainer, or the one who sells the fight with one perfect line? 🔥\n\nPick a style, not just a name. Defend it. 💪",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "18040341203911246",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T20:01:21+00:00",
       "text": "I thought MMA was the most complete style. Then I remembered the Saturday seminar that teaches \"every street situation\" in three hours, with a certificate and a group photo. 🔥\n\nWhich style's biggest myth do you secretly defend? 💪",
@@ -4971,6 +4961,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18122431289584698",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T18:31:44+00:00",
+      "text": "Which movie gets the cutman most right: Rocky or Million Dollar Baby? 🥊\n\nOne has a towel, a stool and a lot of shouting. The other keeps the corner calm and the plan simple. Which one is closer to the gym you've actually stood in?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "CORNER CALL?",
+      "product": null,
+      "community": null,
+      "thread_id": "18121379090120306",
       "reply_id": null
     }
   ],
