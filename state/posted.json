@@ -1,16 +1,6 @@
 {
-  "counter": 446,
+  "counter": 447,
   "posts": [
-    {
-      "date": "2026-11-28T18:01:17+00:00",
-      "text": "Best knockout artist ever: the one-punch sleeper, the combination finisher, or the kicker who ends it with a shin to the head? 🔥\n\nPick one. Say why. 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "18026317442939147",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T18:31:19+00:00",
       "text": "Old-school roadwork at sunrise or modern sprint intervals for fight cardio? 🔥\n\nOne has fresh air and a long playlist. The other has a timer and regret. ⚡",
@@ -4966,6 +4956,19 @@
       "community": "movies",
       "thread_id": "18063309716800791",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T17:32:28+00:00",
+      "text": "Best walkout ever: Muhammad Ali or Conor McGregor? 💪\n\nEntrance or substance. Which one would you queue for?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "judo-throw",
+      "card": "BEST WALKOUT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18049595024832940",
+      "reply_id": "18104687744448513"
     }
   ],
   "ghosts": [
