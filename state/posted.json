@@ -1,16 +1,6 @@
 {
-  "counter": 449,
+  "counter": 450,
   "posts": [
-    {
-      "date": "2026-11-28T20:01:21+00:00",
-      "text": "I thought MMA was the most complete style. Then I remembered the Saturday seminar that teaches \"every street situation\" in three hours, with a certificate and a group photo. 🔥\n\nWhich style's biggest myth do you secretly defend? 💪",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18121784677995063",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T20:31:14+00:00",
       "text": "⚡ Most stacked weight class: featherweight or heavyweight?\n\nOne is speed and cardio all night. The other is one clean shot and the lights go out. 🔥",
@@ -4975,6 +4965,19 @@
       "community": null,
       "thread_id": "18121379090120306",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T19:02:39+00:00",
+      "text": "💪 Rama from The Raid or Frank Martin from The Transporter: who wins a car park scrap?\n\nOne is a rookie with a tight guard and no room to breathe. The other is a driver who keeps the rules, the timing and the exit plan ready.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "CAR PARK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18028018298950076",
+      "reply_id": "17949420105365497"
     }
   ],
   "ghosts": [
