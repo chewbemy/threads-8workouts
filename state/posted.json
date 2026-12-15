@@ -1,16 +1,6 @@
 {
-  "counter": 438,
+  "counter": 439,
   "posts": [
-    {
-      "date": "2026-11-28T12:01:39+00:00",
-      "text": "Strength session for fighters, 18 minutes. One barbell, or two dumbbells, and a wall. 💪\n\nWarm up 4 min: easy skipping, hip hinges, shoulder circles.\n\n4 rounds, rest 75 seconds:\n5 deadlifts, smooth up, controlled down\n6 jump squats, land soft and quiet\n8 push-ups, chest to the floor\n20 sec wall sit, breathe slowly\n\nStop with 2 reps left. Heavy, fast, fresh. ⚡",
-      "pillar": "strength",
-      "format": "workout",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18038897885666803",
-      "reply_id": "17991241479077093"
-    },
     {
       "date": "2026-11-28T13:01:17+00:00",
       "text": "Best walkout of all time: the silent stare, the full-arena singalong, or the entrance that takes five minutes and runs the card late? 🔥\n\nPick one. Defend it. 🥊",
@@ -4942,6 +4932,19 @@
       "community": "boxing",
       "thread_id": "18661945153047402",
       "reply_id": "18125128184004405"
+    },
+    {
+      "date": "2026-12-15T13:31:36+00:00",
+      "text": "Most stacked weight class ever: lightweight or middleweight? 🥊\n\nBring the depth chart, not the highlight reel.",
+      "pillar": "debate",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "flying-kick",
+      "card": "STACKED?",
+      "product": null,
+      "community": null,
+      "thread_id": "18090997403316611",
+      "reply_id": null
     }
   ],
   "ghosts": [
