@@ -1,16 +1,6 @@
 {
-  "counter": 436,
+  "counter": 437,
   "posts": [
-    {
-      "date": "2026-11-27T22:31:05+00:00",
-      "text": "Toughest era in boxing: the heavy-hitting 70s heavyweights, the stacked 80s middleweights, or today's four-belt chaos? 🥊\n\nPick one. Bring your reasons. 🔥",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "17946315120097549",
-      "reply_id": null
-    },
     {
       "date": "2026-11-27T23:31:07+00:00",
       "text": "Belt factory black belt or three years of live sparring in a sweaty garage? 🥊\n\nOne has a fancy certificate. The other has answers. ⚡",
@@ -4935,6 +4925,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18361451830169658",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T12:31:49+00:00",
+      "text": "Every style has a secret technique they only show you after year four. Meanwhile the jab has been quietly winning rounds since day one. 🥊\n\nWhich style is hiding its best move in the back room?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "media": "IMAGE",
+      "figure": "touch-gloves",
+      "card": "SECRET MOVE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18060955640803339",
       "reply_id": null
     }
   ],
