@@ -1,16 +1,6 @@
 {
-  "counter": 447,
+  "counter": 448,
   "posts": [
-    {
-      "date": "2026-11-28T18:31:19+00:00",
-      "text": "Old-school roadwork at sunrise or modern sprint intervals for fight cardio? 🔥\n\nOne has fresh air and a long playlist. The other has a timer and regret. ⚡",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17938071255144358",
-      "reply_id": "18123390454952115"
-    },
     {
       "date": "2026-11-28T19:01:21+00:00",
       "text": "Best trash talker in combat sports: the quiet assassin, the loud entertainer, or the one who sells the fight with one perfect line? 🔥\n\nPick a style, not just a name. Defend it. 💪",
@@ -4969,6 +4959,19 @@
       "community": null,
       "thread_id": "18049595024832940",
       "reply_id": "18104687744448513"
+    },
+    {
+      "date": "2026-12-15T18:02:02+00:00",
+      "text": "Best fight in a non-action movie: Fight Club's basement or Billy Elliot's boxing lesson? 🥊\n\nOne is bare knuckles and bad ideas. The other is a kid whose footwork came from dancing.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "NON-ACTION?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18122431289584698",
+      "reply_id": null
     }
   ],
   "ghosts": [
