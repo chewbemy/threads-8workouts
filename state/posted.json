@@ -1,16 +1,6 @@
 {
-  "counter": 455,
+  "counter": 456,
   "posts": [
-    {
-      "date": "2026-11-29T12:01:38+00:00",
-      "text": "⚡ Scariest look across the ring: full-sleeve tattoos, face ink, or zero ink and a dead-calm stare?\n\nOne answer. No hiding behind \"it depends.\" 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18098589872696200",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T13:01:16+00:00",
       "text": "Coaching cue for shadowboxing at home: shadowbox in the smallest space you have. 🥊\n\nA hallway, a gap between the sofa and the wall. Small space forces short steps, tight punches and a pivot instead of a lunge.\n\nWhy it works: big rooms hide sloppy footwork. Tight rooms expose it. Fix it there and it carries over to a real ring. ⚡",
@@ -4993,6 +4983,19 @@
       "community": null,
       "thread_id": "18380390302210962",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T22:02:32+00:00",
+      "text": "Least realistic movie fight move: the villain who politely waits for the hero to finish his speech, or the hero who takes off his jacket first? 🔥\n\nWhich one gets you hit before the zipper's down?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "empty-ring-belt",
+      "card": "JACKET OFF?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18586148131072234",
+      "reply_id": "18022236032967391"
     }
   ],
   "ghosts": [
