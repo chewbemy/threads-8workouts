@@ -1,16 +1,6 @@
 {
-  "counter": 441,
+  "counter": 442,
   "posts": [
-    {
-      "date": "2026-11-28T14:31:11+00:00",
-      "text": "I thought sparring was the real test. Then I remembered board breaking. Undefeated, because the board never dodges, never counters and never moves its feet. 🥊\n\nWhich style's favorite myth do you secretly love? 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18133273360877459",
-      "reply_id": "18042635384846547"
-    },
     {
       "date": "2026-11-28T15:01:19+00:00",
       "text": "Switch-hitting southpaw or orthodox pressure fighter? Pick the one you'd hate to face in the first round. 🥊\n\nOne changes angles every minute. The other just keeps walking you down. ⚡",
@@ -4951,6 +4941,19 @@
       "community": null,
       "thread_id": "18063549200803357",
       "reply_id": "18203491723381711"
+    },
+    {
+      "date": "2026-12-15T15:01:47+00:00",
+      "text": "Which movie fight gets the clinch most right: Warrior, Rocky IV or Ong-Bak? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "uppercut-ring",
+      "card": "CLINCH TRUTH?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18658204339007043",
+      "reply_id": null
     }
   ],
   "ghosts": [
