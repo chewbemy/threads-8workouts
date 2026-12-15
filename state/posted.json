@@ -1,16 +1,6 @@
 {
-  "counter": 445,
+  "counter": 446,
   "posts": [
-    {
-      "date": "2026-11-28T17:01:19+00:00",
-      "text": "I thought judo was the most honest martial art. Then I remembered the \"street-proof\" style that only trains against opponents who attack in slow motion and fall over on cue. 🥊\n\nWhich style's cliché do you defend anyway? ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18289471138290156",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T18:01:17+00:00",
       "text": "Best knockout artist ever: the one-punch sleeper, the combination finisher, or the kicker who ends it with a shin to the head? 🔥\n\nPick one. Say why. 🥊",
@@ -4962,6 +4952,19 @@
       "product": null,
       "community": null,
       "thread_id": "18150614965607090",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T17:01:50+00:00",
+      "text": "Best fight-film training camp: Rocky's road work or Kickboxer's mountain camp? 🥊\n\nOne is hills, stairs and stubbornness. The other is a far-off camp and a lot of pain. Which one would you survive a week of?",
+      "pillar": "movies",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "ring-sparring",
+      "card": "CAMP OR ROAD?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18063309716800791",
       "reply_id": null
     }
   ],
