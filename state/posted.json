@@ -1,16 +1,6 @@
 {
-  "counter": 456,
+  "counter": 457,
   "posts": [
-    {
-      "date": "2026-11-29T13:01:16+00:00",
-      "text": "Coaching cue for shadowboxing at home: shadowbox in the smallest space you have. 🥊\n\nA hallway, a gap between the sofa and the wall. Small space forces short steps, tight punches and a pivot instead of a lunge.\n\nWhy it works: big rooms hide sloppy footwork. Tight rooms expose it. Fix it there and it carries over to a real ring. ⚡",
-      "pillar": "home",
-      "format": "cue",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18123962852066657",
-      "reply_id": "17961317976268598"
-    },
     {
       "date": "2026-11-29T13:31:10+00:00",
       "text": "I thought Brazilian jiu-jitsu was the most humble art. Then I remembered the \"secret pressure point\" style. One touch on the wrist and your whole body shuts down, but only if you believe hard enough. 🥊\n\nWhich style's favorite myth do you defend? ⚡",
@@ -4996,6 +4986,19 @@
       "community": "boxing",
       "thread_id": "18586148131072234",
       "reply_id": "18022236032967391"
+    },
+    {
+      "date": "2026-12-15T22:31:34+00:00",
+      "text": "Chev Chelios from Crank or Robert McCall from The Equalizer: who wins a hardware store scrap?\n\nOne runs on adrenaline and bad decisions. The other has counted every exit before the first punch. ⚡",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "emblem-gloves",
+      "card": "PLAN OR PANIC?",
+      "product": null,
+      "community": null,
+      "thread_id": "18125681903032941",
+      "reply_id": null
     }
   ],
   "ghosts": [
