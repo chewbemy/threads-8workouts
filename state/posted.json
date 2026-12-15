@@ -1,16 +1,6 @@
 {
-  "counter": 437,
+  "counter": 438,
   "posts": [
-    {
-      "date": "2026-11-27T23:31:07+00:00",
-      "text": "Belt factory black belt or three years of live sparring in a sweaty garage? 🥊\n\nOne has a fancy certificate. The other has answers. ⚡",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18130821838968451",
-      "reply_id": null
-    },
     {
       "date": "2026-11-28T12:01:39+00:00",
       "text": "Strength session for fighters, 18 minutes. One barbell, or two dumbbells, and a wall. 💪\n\nWarm up 4 min: easy skipping, hip hinges, shoulder circles.\n\n4 rounds, rest 75 seconds:\n5 deadlifts, smooth up, controlled down\n6 jump squats, land soft and quiet\n8 push-ups, chest to the floor\n20 sec wall sit, breathe slowly\n\nStop with 2 reps left. Heavy, fast, fresh. ⚡",
@@ -4939,6 +4929,19 @@
       "community": null,
       "thread_id": "18060955640803339",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T13:02:30+00:00",
+      "text": "One more fight, one night, no tune-up camp. Which legend comes out of retirement for it: Sugar Ray Robinson or Muhammad Ali? 🥊",
+      "pillar": "legends",
+      "format": "hot_question",
+      "media": "VIDEO",
+      "figure": "fighter-kick",
+      "card": "ONE MORE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18661945153047402",
+      "reply_id": "18125128184004405"
     }
   ],
   "ghosts": [
