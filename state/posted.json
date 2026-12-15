@@ -1,16 +1,6 @@
 {
-  "counter": 454,
+  "counter": 455,
   "posts": [
-    {
-      "date": "2026-11-28T23:31:08+00:00",
-      "text": "Pad work with a coach or heavy bag with a loud playlist? 🥊\n\nOne tells you the truth. The other lets you believe your hooks are perfect. ⚡",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": null,
-      "community": null,
-      "thread_id": "18661247959022970",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T12:01:38+00:00",
       "text": "⚡ Scariest look across the ring: full-sleeve tattoos, face ink, or zero ink and a dead-calm stare?\n\nOne answer. No hiding behind \"it depends.\" 🥊",
@@ -4989,6 +4979,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "18382264141215499",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T21:31:50+00:00",
+      "text": "Best final fight: Enter the Dragon's mirror room or Kill Bill's House of Blue Leaves? 🔥\n\nOne is mirrors, reflections and a long walk to the last door. The other is a tight room, a sword and a lot of noise.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "media": "IMAGE",
+      "figure": "karate-vs-boxer",
+      "card": "FINAL FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18380390302210962",
       "reply_id": null
     }
   ],
