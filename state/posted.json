@@ -1,16 +1,6 @@
 {
-  "counter": 464,
+  "counter": 465,
   "posts": [
-    {
-      "date": "2026-11-29T17:31:01+00:00",
-      "text": "I thought Taekwondo had the best kicks. Then I remembered the style where the master snaps a flaming brick with his forehead. Great demo. Bricks have terrible footwork and zero jab. 🔥\n\nWhich style's party trick do you still love? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": null,
-      "thread_id": "18146170870613215",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T18:01:24+00:00",
       "text": "Best chin ever: the guy who walks through bombs, or the guy who never gets hit clean at all? 🥊\n\nOne answer. Defending counts as a chin. ⚡",
@@ -5023,6 +5013,20 @@
       "community": "movies",
       "thread_id": "18137893994491677",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T14:31:45+00:00",
+      "text": "Most unrealistic movie technique: the one-inch punch or the wire-assisted flip finisher? 🔥\n\nWhich one would leave you flat on the mat before you finished the move?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FAKE OR REAL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18123406006799467",
+      "reply_id": "18105762578459298"
     }
   ],
   "ghosts": [
