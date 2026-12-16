@@ -1,16 +1,6 @@
 {
-  "counter": 482,
+  "counter": 483,
   "posts": [
-    {
-      "date": "2026-11-30T15:31:15+00:00",
-      "text": "Common mistake: waiting to feel ready before you train. 🔥\n\nMotivation shows up late, if at all. So lower the bar to the floor: gloves on, one 3-minute round of shadowboxing. That's the whole deal.\n\nMost days you'll keep going once you're moving. If not, you still showed up, and that counts. 💪",
-      "pillar": "consistency",
-      "format": "mistake",
-      "product": null,
-      "community": null,
-      "thread_id": "18601402660067838",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T16:01:32+00:00",
       "text": "I thought wrestling had the toughest sparring. Then I remembered the style that's undefeated because it only fights its own reflection. 🥊\n\nDefend yours. 🔥",
@@ -5095,6 +5085,20 @@
       "community": "movies",
       "thread_id": "18110739563252101",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T23:31:28+00:00",
+      "text": "Best head movement: Neo dodging bullets in The Matrix or Floyd Mayweather in the ring? 🥊\n\nOne is slow motion and a computer's idea of luck. The other is real feet, real shoulders and years of getting hit less. Which one would you rather spar?",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SLIP OR DODGE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18103662383536578",
+      "reply_id": "17974023480198823"
     }
   ],
   "ghosts": [
