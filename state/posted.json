@@ -1,16 +1,6 @@
 {
-  "counter": 481,
+  "counter": 482,
   "posts": [
-    {
-      "date": "2026-11-30T15:01:26+00:00",
-      "text": "Best walkout ever: slow and silent, full production with pyro, or the fighter who just strolls out like it's a Tuesday? 💪\n\nOne pick. Mood matters more than the music. 🔥",
-      "pillar": "debate",
-      "format": "versus",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18112097819346048",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T15:31:15+00:00",
       "text": "Common mistake: waiting to feel ready before you train. 🔥\n\nMotivation shows up late, if at all. So lower the bar to the floor: gloves on, one 3-minute round of shadowboxing. That's the whole deal.\n\nMost days you'll keep going once you're moving. If not, you still showed up, and that counts. 💪",
@@ -5090,6 +5080,20 @@
       "product": null,
       "community": null,
       "thread_id": "18138748198782227",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T23:01:38+00:00",
+      "text": "Best Western brawl: the saloon fight in Unforgiven or the barroom scrap in Shane? 💪\n\nOne is cold, slow and over before you're ready. The other is fists, furniture and a lot of dust. Which one would you rather be standing in when the bottles start flying?",
+      "pillar": "movie_scenes",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WESTERN BRAWL?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18110739563252101",
       "reply_id": null
     }
   ],
