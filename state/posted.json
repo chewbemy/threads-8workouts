@@ -1,16 +1,6 @@
 {
-  "counter": 475,
+  "counter": 476,
   "posts": [
-    {
-      "date": "2026-11-30T12:01:45+00:00",
-      "text": "⚡ I thought Muay Thai had the scariest clinch. Then I remembered the master who knocks people out from three meters away with pure energy.\n\nFunny thing: it only works on his own students. Strangers keep standing there. 🥊\n\nWhich style's myth is too fun to retire?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18197394985395463",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T12:31:20+00:00",
       "text": "Hip opener for stiff fighters, 6 minutes before pad work or sparring. 🔥\n\n1. Deep squat hold, heels down, elbows pushing knees out. Breathe slow for 30 seconds.\n2. Standing leg swing, front to back, holding a wall. 10 swings per leg, easy range, no forcing.\n3. Rock side to side in a wide stance, 8 reps each way.\n\nDo 2 rounds. Looser hips mean better pivots and kicks. 💪",
@@ -5066,6 +5056,20 @@
       "product": null,
       "community": null,
       "thread_id": "18016930220989938",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T20:01:54+00:00",
+      "text": "Best anime fight: Hajime no Ippo's ring or Yuyu Hakusho's tournament? 🔥\n\nOne is footwork, body blows and a rivalry built one round at a time. The other is spirit blasts, team tactics and a lot of shouting.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ANIME OR FILM?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18149592352609659",
       "reply_id": null
     }
   ],
