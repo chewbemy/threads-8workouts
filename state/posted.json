@@ -1,16 +1,6 @@
 {
-  "counter": 462,
+  "counter": 463,
   "posts": [
-    {
-      "date": "2026-11-29T16:31:08+00:00",
-      "text": "Nastiest way to lose a fight: the liver shot, the head kick or the choke that puts you to sleep? 🔥\n\nPick one. Say why it's the worst. 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18112365572461676",
-      "reply_id": "17901424449405128"
-    },
     {
       "date": "2026-11-29T17:01:23+00:00",
       "text": "Myth: grip strength only matters if you grapple. 🔥\n\nTruth: a weak grip shows up everywhere. Heavy deadlifts get sloppy, pull-ups end early, and a tired fist can't stay tight when you throw.\n\nTry this: hold a heavy dumbbell or loaded bar at your side for 30 seconds, 3 rounds per hand. Shoulders down, no shrugging. Add weight only when the last round feels steady. 💪",
@@ -5015,6 +5005,20 @@
       "community": "boxing",
       "thread_id": "17925222702243887",
       "reply_id": "18139373017858338"
+    },
+    {
+      "date": "2026-12-16T13:31:39+00:00",
+      "text": "Which movie fighter survives a real amateur smoker: Jason Bourne, John Wick or Ethan Hunt? 🥊\n\nNo stunt double, no reset button, just a mouthguard and a bad night. Who makes it to round three?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "REAL ROUNDS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18141964702637204",
+      "reply_id": null
     }
   ],
   "ghosts": [
