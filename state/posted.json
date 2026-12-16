@@ -1,16 +1,6 @@
 {
-  "counter": 471,
+  "counter": 472,
   "posts": [
-    {
-      "date": "2026-11-29T22:01:29+00:00",
-      "text": "Last month on the heavy bag I went out hot: 3-minute round, every punch full power. By minute two my hands were low and my breathing was a mess. 🥊\n\nCoach said: \"Pick a pace you could hold for ten rounds, then add 10 percent.\"\n\nSame round, smaller engine, better output. Last 30 seconds was my sharpest. Pace first, fireworks later. ⚡",
-      "pillar": "conditioning",
-      "format": "story",
-      "product": "desk_defense_free",
-      "community": "fitness",
-      "thread_id": "18190590349370528",
-      "reply_id": "18122634025996280"
-    },
     {
       "date": "2026-11-29T22:31:08+00:00",
       "text": "Sparring someone better than you? Stop hunting for points. Pick one thing to watch, like their feet when they step in. One clear pattern teaches more than ten wild swings. 🥊\n\nSparring someone newer? Your job is to give them problems they can solve, not to show who's boss.\n\nWhat's your personal rule when you spar someone less experienced? ⚡",
@@ -5051,6 +5041,20 @@
       "community": null,
       "thread_id": "18131355562873092",
       "reply_id": "18658270900044745"
+    },
+    {
+      "date": "2026-12-16T18:01:43+00:00",
+      "text": "💪 Which movie fighter looks gassed by round three: Rocky Balboa or Tony Jaa?\n\nOne keeps taking shots and somehow keeps coming. The other stays sharp until the bell says otherwise.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GASSED BY R3?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18120550748581175",
+      "reply_id": null
     }
   ],
   "ghosts": [
