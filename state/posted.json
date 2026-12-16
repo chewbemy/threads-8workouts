@@ -1,16 +1,6 @@
 {
-  "counter": 476,
+  "counter": 477,
   "posts": [
-    {
-      "date": "2026-11-30T12:31:20+00:00",
-      "text": "Hip opener for stiff fighters, 6 minutes before pad work or sparring. 🔥\n\n1. Deep squat hold, heels down, elbows pushing knees out. Breathe slow for 30 seconds.\n2. Standing leg swing, front to back, holding a wall. 10 swings per leg, easy range, no forcing.\n3. Rock side to side in a wide stance, 8 reps each way.\n\nDo 2 rounds. Looser hips mean better pivots and kicks. 💪",
-      "pillar": "recovery",
-      "format": "drill",
-      "product": null,
-      "community": null,
-      "thread_id": "18097625750448094",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T13:01:25+00:00",
       "text": "🔥 Toughest era ever: old-school boxing with 15-rounders, early MMA with almost no rules, or today's all-round athletes?\n\nPick one era and send its best fighter back in time. 🥊",
@@ -5071,6 +5061,20 @@
       "community": "movies",
       "thread_id": "18149592352609659",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T20:31:43+00:00",
+      "text": "Which movie gets the warm-up most wrong: Bloodsport, Fight Club or Creed? 🥊\n\nNobody in these films ever seems to do a single hip circle or shoulder roll before the big scrap. Real gyms don't work that way.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WARM-UP CHECK",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18114605621255381",
+      "reply_id": "18116932517240717"
     }
   ],
   "ghosts": [
