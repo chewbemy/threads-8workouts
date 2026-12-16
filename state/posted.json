@@ -1,16 +1,6 @@
 {
-  "counter": 463,
+  "counter": 464,
   "posts": [
-    {
-      "date": "2026-11-29T17:01:23+00:00",
-      "text": "Myth: grip strength only matters if you grapple. 🔥\n\nTruth: a weak grip shows up everywhere. Heavy deadlifts get sloppy, pull-ups end early, and a tired fist can't stay tight when you throw.\n\nTry this: hold a heavy dumbbell or loaded bar at your side for 30 seconds, 3 rounds per hand. Shoulders down, no shrugging. Add weight only when the last round feels steady. 💪",
-      "pillar": "strength",
-      "format": "myth",
-      "product": null,
-      "community": "fitness",
-      "thread_id": "18103325987445627",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T17:31:01+00:00",
       "text": "I thought Taekwondo had the best kicks. Then I remembered the style where the master snaps a flaming brick with his forehead. Great demo. Bricks have terrible footwork and zero jab. 🔥\n\nWhich style's party trick do you still love? 🥊",
@@ -5018,6 +5008,20 @@
       "product": null,
       "community": null,
       "thread_id": "18141964702637204",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T14:01:45+00:00",
+      "text": "Ip Man or Bane: who wins a bare-hands fight in a small room? 🥊\n\nOne keeps the elbows tight and the centre line closed. The other grabs, lifts and never asks your permission.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CLOSE RANGE?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18137893994491677",
       "reply_id": null
     }
   ],
