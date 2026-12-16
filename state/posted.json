@@ -1,16 +1,6 @@
 {
-  "counter": 467,
+  "counter": 468,
   "posts": [
-    {
-      "date": "2026-11-29T19:31:07+00:00",
-      "text": "I thought Karate had the best discipline. Then I remembered the dojo where you earn a new belt every time you learn a new stretch. Black belt by spring, flexibility by never. 🥊\n\nWhat's your style's most embarrassing cliché? 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "17940703710404236",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T20:01:18+00:00",
       "text": "Most underrated weapon in a fight: the jab, the body shot or the low kick?\n\nPick the one you'd hate to eat for three rounds. Defend it. ⚡",
@@ -5035,6 +5025,20 @@
       "community": null,
       "thread_id": "18161809999522463",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T16:01:49+00:00",
+      "text": "Southpaw or orthodox, who would you rather face on a bad night: the lefty from Southpaw, or Manny Pacquiao? 🥊\n\nWhich one would you least want across the ring when you're already tired?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SOUTHPAW?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18107940569643264",
+      "reply_id": "18141765739732828"
     }
   ],
   "ghosts": [
