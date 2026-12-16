@@ -1,16 +1,6 @@
 {
-  "counter": 469,
+  "counter": 470,
   "posts": [
-    {
-      "date": "2026-11-29T20:31:07+00:00",
-      "text": "Southpaw who fights off the back foot or orthodox who owns the center of the ring? 🥊\n\nOne makes you miss all night. The other makes you feel the ropes. ⚡",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18102770666544646",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T21:01:18+00:00",
       "text": "Better fight to watch: twelve rounds of tactical chess or a two-round phone booth brawl? 🥊\n\nPick one. Only one of them keeps you off your phone. 💪",
@@ -5042,6 +5032,20 @@
       "product": null,
       "community": null,
       "thread_id": "17876464512646018",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T17:01:41+00:00",
+      "text": "Which movie montage would actually work: The Karate Kid's fence painting or Rocky IV's snow run? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MONTAGE TEST",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18096914903230694",
       "reply_id": null
     }
   ],
