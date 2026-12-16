@@ -1,16 +1,6 @@
 {
-  "counter": 468,
+  "counter": 469,
   "posts": [
-    {
-      "date": "2026-11-29T20:01:18+00:00",
-      "text": "Most underrated weapon in a fight: the jab, the body shot or the low kick?\n\nPick the one you'd hate to eat for three rounds. Defend it. ⚡",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18172780282465464",
-      "reply_id": "18139967323639955"
-    },
     {
       "date": "2026-11-29T20:31:07+00:00",
       "text": "Southpaw who fights off the back foot or orthodox who owns the center of the ring? 🥊\n\nOne makes you miss all night. The other makes you feel the ropes. ⚡",
@@ -5039,6 +5029,20 @@
       "community": "boxing",
       "thread_id": "18107940569643264",
       "reply_id": "18141765739732828"
+    },
+    {
+      "date": "2026-12-16T16:31:44+00:00",
+      "text": "Best long-take brawl: Oldboy's corridor or Kingsman's church fight? 🔥\n\nOne is a hammer, a narrow space and a lot of pain. The other is a tailored suit, a church and a lot of style.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "LONG TAKE?",
+      "product": null,
+      "community": null,
+      "thread_id": "17876464512646018",
+      "reply_id": null
     }
   ],
   "ghosts": [
