@@ -1,16 +1,6 @@
 {
-  "counter": 473,
+  "counter": 474,
   "posts": [
-    {
-      "date": "2026-11-29T23:01:25+00:00",
-      "text": "I thought boxing had the best defense. Then I remembered Aikido, where the attacker sprints in, launches himself into the air and lands a perfect roll without being touched. Elite teamwork. 💪\n\nWhat myth does your own style need to retire? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "17983010198915301",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T23:31:13+00:00",
       "text": "Left hook or overhand right? 🔥\n\nPick the one you'd trust when your legs are gone in round three. ⚡",
@@ -5059,6 +5049,20 @@
       "community": null,
       "thread_id": "18140252959786413",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T19:01:51+00:00",
+      "text": "Best pure defence ever: Pernell Whitaker or Willie Pep? ⚡\n\nOne made missing look like a hobby. The other made it look like a dance step nobody could copy. Which one would you least want to chase for twelve rounds?",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "PURE DEFENCE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18104282114439075",
+      "reply_id": "18088892999353742"
     }
   ],
   "ghosts": [
