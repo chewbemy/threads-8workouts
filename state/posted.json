@@ -1,16 +1,6 @@
 {
-  "counter": 480,
+  "counter": 481,
   "posts": [
-    {
-      "date": "2026-11-30T14:31:17+00:00",
-      "text": "I thought Muay Thai was the toughest. Then I remembered the style that's \"too deadly for competition.\" Funny how the deadliest art always has the shortest highlight reel. ⚡\n\nWhat's your style's best excuse for never sparring? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18019721801969958",
-      "reply_id": "18190936045412901"
-    },
     {
       "date": "2026-11-30T15:01:26+00:00",
       "text": "Best walkout ever: slow and silent, full production with pyro, or the fighter who just strolls out like it's a Tuesday? 💪\n\nOne pick. Mood matters more than the music. 🔥",
@@ -5087,6 +5077,20 @@
       "community": "boxing",
       "thread_id": "18125686447746369",
       "reply_id": "17970673511982605"
+    },
+    {
+      "date": "2026-12-16T22:31:28+00:00",
+      "text": "Apollo Creed or Clubber Lang: which Rocky rival would you rather meet in round one? 🥊\n\nOne brings the showboating. The other brings hunger and no small talk.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ROCKY RIVALS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18138748198782227",
+      "reply_id": null
     }
   ],
   "ghosts": [
