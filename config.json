@@ -1,5 +1,9 @@
 {
   "model": "claude-haiku-5-5",
+  "openrouter_models": [
+    "z-ai/glm-5.3-flash",
+    "z-ai/glm-5.3:free"
+  ],
   "active_hours_utc": {
     "start": 12,
     "end": 24
@@ -257,7 +261,7 @@
         "movie_realism",
         "movie_matchups"
       ],
-      "brief": "ONE punchy, divisive question in 1 to 3 short lines, optionally with 2 to 4 named options; no explanation, no answer, no essay. Make people want to argue in the replies."
+      "brief": "ONE punchy, divisive question in 1 to 3 short lines, optionally with 2 to 4 named options; no explanation, no answer, no essay. Make people want to argue in the replies. Be specific: name a real, recognisable film, scene, character or fighter that fight and movie fans know, never a generic 'which movie is best'."
     },
     {
       "id": "sarcastic",
@@ -279,7 +283,7 @@
         "movie_realism",
         "movie_matchups"
       ],
-      "brief": "'X or Y?' in a single line plus at most one short line of context: two fighters, two styles, two eras or two training methods. Nothing else."
+      "brief": "'X or Y?' in a single line plus at most one short line of context: two fighters, two styles, two eras or two training methods. Nothing else. Be specific: name a real, recognisable film, scene, character or fighter that fight and movie fans know, never a generic 'which movie is best'."
     }
   ],
   "products": [
@@ -327,11 +331,11 @@
     "note": "Dec 2026: questions about martial arts MOVIES perform best (4 of 7 focus pillars are movie questions), then debates, legends and style wars. Set share below 1 to mix in training posts again."
   },
   "visual": {
-    "enabled": true,
+    "enabled": false,
     "animated_every": 3,
     "media_dir": "media",
     "keep_days": 3,
     "host": "raw",
-    "note": "Every post carries a picture made by code: 2 posts out of 3 a still image (ring and fighters) with a short title, 1 out of 3 the animated gold engraving. Figures in visuals/figures (z_image, 0.15 credits each, generated once)."
+    "note": "Dec 16 2026: images/GIFs made by code got no traction; switched off. Posts are text written by the AI model (GLM via OpenRouter, Claude as fallback), focused on martial arts movie questions. Set enabled true to bring images back."
   }
 }
