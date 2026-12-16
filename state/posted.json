@@ -1,16 +1,6 @@
 {
-  "counter": 460,
+  "counter": 461,
   "posts": [
-    {
-      "date": "2026-11-29T15:01:18+00:00",
-      "text": "⚡ Best UFC fighter ever: Georges St-Pierre, Anderson Silva, Jon Jones or Khabib?\n\nOne name. No \"different eras\" excuses. 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "18118999282827790",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T16:01:20+00:00",
       "text": "⚡ Dutch kickboxing low-kick barrage or Muay Thai clinch and knees?\n\nOne chops your leg down like a tree. The other hugs you until you rethink your life choices. 🥊",
@@ -5007,6 +4997,19 @@
       "product": null,
       "community": "mma",
       "thread_id": "17938816140145805",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T12:31:44+00:00",
+      "text": "Best chin ever: Joe Louis or Roberto Duran? 🥊\n\nWho would you bet your teeth on?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "media": "IMAGE",
+      "figure": "cage-grappling",
+      "card": "BEST CHIN?",
+      "product": null,
+      "community": null,
+      "thread_id": "17926588128452942",
       "reply_id": null
     }
   ],
