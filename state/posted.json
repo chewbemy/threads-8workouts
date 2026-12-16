@@ -1,16 +1,6 @@
 {
-  "counter": 459,
+  "counter": 460,
   "posts": [
-    {
-      "date": "2026-11-29T14:31:12+00:00",
-      "text": "I thought wrestling had the best takedowns. Then I remembered the style with six months of wrist-grab escapes. Perfect, if your attacker grabs a wrist and waits politely. 🥊\n\nDefend yours. ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "17958570516275773",
-      "reply_id": "18115792943233870"
-    },
     {
       "date": "2026-11-29T15:01:18+00:00",
       "text": "⚡ Best UFC fighter ever: Georges St-Pierre, Anderson Silva, Jon Jones or Khabib?\n\nOne name. No \"different eras\" excuses. 🥊",
@@ -5005,6 +4995,19 @@
       "community": null,
       "thread_id": "18019474886758403",
       "reply_id": "17901191547419361"
+    },
+    {
+      "date": "2026-12-16T12:02:07+00:00",
+      "text": "Hagler or Hearns: which 80s middleweight would you rather face on a bad day? 🥊\n\nOne came forward like a closing door and made every round smaller. The other stayed long, sharp and far away, making you chase a punch you never saw coming.",
+      "pillar": "legends",
+      "format": "versus",
+      "media": "TEXT",
+      "figure": null,
+      "card": "80S RIVALRY?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17938816140145805",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5117,6 +5120,11 @@
       "date": "2026-12-15T12:01:45+00:00",
       "text": "🔥 Shadow boxing in front of a mirror. Do you do it, or only when the flat is empty? One line, be honest.",
       "thread_id": "18096795233701450"
+    },
+    {
+      "date": "2026-12-16T12:01:40+00:00",
+      "text": "🔥 Which punch do you throw worst but still throw anyway? Left hook, uppercut, the wild overhand? One line, be honest.",
+      "thread_id": "18148781449594653"
     }
   ],
   "started": "2026-11-24"
