@@ -1,16 +1,6 @@
 {
-  "counter": 474,
+  "counter": 475,
   "posts": [
-    {
-      "date": "2026-11-29T23:31:13+00:00",
-      "text": "Left hook or overhand right? 🔥\n\nPick the one you'd trust when your legs are gone in round three. ⚡",
-      "pillar": "debate",
-      "format": "versus",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18099899576688940",
-      "reply_id": "18118338017031238"
-    },
     {
       "date": "2026-11-30T12:01:45+00:00",
       "text": "⚡ I thought Muay Thai had the scariest clinch. Then I remembered the master who knocks people out from three meters away with pure energy.\n\nFunny thing: it only works on his own students. Strangers keep standing there. 🥊\n\nWhich style's myth is too fun to retire?",
@@ -5063,6 +5053,20 @@
       "community": "boxing",
       "thread_id": "18104282114439075",
       "reply_id": "18088892999353742"
+    },
+    {
+      "date": "2026-12-16T19:31:29+00:00",
+      "text": "Toughest heavyweight era: Frazier and Foreman, or Lewis and Holyfield? 🥊\n\nName your top three from each.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TOUGHEST ERA?",
+      "product": null,
+      "community": null,
+      "thread_id": "18016930220989938",
+      "reply_id": null
     }
   ],
   "ghosts": [
