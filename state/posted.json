@@ -1,16 +1,6 @@
 {
-  "counter": 461,
+  "counter": 462,
   "posts": [
-    {
-      "date": "2026-11-29T16:01:20+00:00",
-      "text": "⚡ Dutch kickboxing low-kick barrage or Muay Thai clinch and knees?\n\nOne chops your leg down like a tree. The other hugs you until you rethink your life choices. 🥊",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18193834588414991",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T16:31:08+00:00",
       "text": "Nastiest way to lose a fight: the liver shot, the head kick or the choke that puts you to sleep? 🔥\n\nPick one. Say why it's the worst. 🥊",
@@ -5011,6 +5001,20 @@
       "community": null,
       "thread_id": "17926588128452942",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T13:01:50+00:00",
+      "text": "Best one-take fight: Daredevil's hallway or John Wick's nightclub? 🔥\n\nGrit in a corridor, or neon and nonstop motion?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE TAKE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17925222702243887",
+      "reply_id": "18139373017858338"
     }
   ],
   "ghosts": [
