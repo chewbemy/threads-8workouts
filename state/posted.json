@@ -1,16 +1,6 @@
 {
-  "counter": 466,
+  "counter": 467,
   "posts": [
-    {
-      "date": "2026-11-29T19:01:22+00:00",
-      "text": "Quick jab session, 15 minutes, no bag needed. 🥊\n\nRound 1 (3 min): jab only, in place. Snap it out, snap it back to your chin.\nRound 2 (3 min): jab, then one small step in or out. Land balanced.\nRound 3 (3 min): jab, then pivot off the line.\n\nRest 1 minute between rounds. Do 3 rounds total.\n\nCue: the hand comes home as fast as it leaves. If your guard drops, slow down. ⚡",
-      "pillar": "technique",
-      "format": "workout",
-      "product": null,
-      "community": null,
-      "thread_id": "18109993880345987",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T19:31:07+00:00",
       "text": "I thought Karate had the best discipline. Then I remembered the dojo where you earn a new belt every time you learn a new stretch. Black belt by spring, flexibility by never. 🥊\n\nWhat's your style's most embarrassing cliché? 🔥",
@@ -5030,6 +5020,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18226153129352204",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T15:31:37+00:00",
+      "text": "Best drunken-style fight: Drunken Master or Once Upon a Time in China? 🔥\n\nOne is wobbly timing and sneaky angles. The other is a tall stance and clean, fast kicks. Which one would you actually train?",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "DRUNK OR CLEAN?",
+      "product": null,
+      "community": null,
+      "thread_id": "18161809999522463",
       "reply_id": null
     }
   ],
