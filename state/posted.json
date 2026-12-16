@@ -1,16 +1,6 @@
 {
-  "counter": 470,
+  "counter": 471,
   "posts": [
-    {
-      "date": "2026-11-29T21:01:18+00:00",
-      "text": "Better fight to watch: twelve rounds of tactical chess or a two-round phone booth brawl? 🥊\n\nPick one. Only one of them keeps you off your phone. 💪",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "18118921787608014",
-      "reply_id": null
-    },
     {
       "date": "2026-11-29T22:01:29+00:00",
       "text": "Last month on the heavy bag I went out hot: 3-minute round, every punch full power. By minute two my hands were low and my breathing was a mess. 🥊\n\nCoach said: \"Pick a pace you could hold for ten rounds, then add 10 percent.\"\n\nSame round, smaller engine, better output. Last 30 seconds was my sharpest. Pace first, fireworks later. ⚡",
@@ -5047,6 +5037,20 @@
       "community": "movies",
       "thread_id": "18096914903230694",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T17:31:32+00:00",
+      "text": "Trinity from The Matrix or Yu Shu Lien from Crouching Tiger, Hidden Dragon: who wins a rooftop scrap? 🔥\n\nOne is fast, modern and built on quick, clean hits. The other is sword-and-wire timing with a lot of footwork and patience.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ROOFTOP DUEL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18131355562873092",
+      "reply_id": "18658270900044745"
     }
   ],
   "ghosts": [
