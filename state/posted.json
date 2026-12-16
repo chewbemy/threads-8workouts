@@ -1,16 +1,6 @@
 {
-  "counter": 465,
+  "counter": 466,
   "posts": [
-    {
-      "date": "2026-11-29T18:01:24+00:00",
-      "text": "Best chin ever: the guy who walks through bombs, or the guy who never gets hit clean at all? 🥊\n\nOne answer. Defending counts as a chin. ⚡",
-      "pillar": "debate",
-      "format": "versus",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "17913052056595856",
-      "reply_id": "18113931149214440"
-    },
     {
       "date": "2026-11-29T19:01:22+00:00",
       "text": "Quick jab session, 15 minutes, no bag needed. 🥊\n\nRound 1 (3 min): jab only, in place. Snap it out, snap it back to your chin.\nRound 2 (3 min): jab, then one small step in or out. Land balanced.\nRound 3 (3 min): jab, then pivot off the line.\n\nRest 1 minute between rounds. Do 3 rounds total.\n\nCue: the hand comes home as fast as it leaves. If your guard drops, slow down. ⚡",
@@ -5027,6 +5017,20 @@
       "community": null,
       "thread_id": "18123406006799467",
       "reply_id": "18105762578459298"
+    },
+    {
+      "date": "2026-12-16T15:02:04+00:00",
+      "text": "Some styles spend a whole year perfecting the bow. Boxing spends that year on the jab. 🥊\n\nWhich one gets you hit first in round one? Defend your style.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "JAB OR BOW?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18226153129352204",
+      "reply_id": null
     }
   ],
   "ghosts": [
