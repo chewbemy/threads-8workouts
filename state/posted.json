@@ -1,16 +1,6 @@
 {
-  "counter": 484,
+  "counter": 485,
   "posts": [
-    {
-      "date": "2026-11-30T16:31:15+00:00",
-      "text": "Best gas tank in combat sports: wrestlers, boxers, Muay Thai fighters or BJJ players? 💪\n\nOne pick. Pretend you have to go five hard rounds with them. ⚡",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "18077630648770827",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T17:01:26+00:00",
       "text": "Judo throw or wrestling double leg? 💪\n\nOne wants a jacket to grab. The other just wants your hips and has zero manners. ⚡",
@@ -5102,6 +5092,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18118144763579007",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T12:31:36+00:00",
+      "text": "Ivan Drago or Yuri Boyka: who wins a ring with no referee? 🔥\n\nOne is a machine built in a lab with a heavy right and no small talk. The other learned to fight in a prison camp, where the rules were whatever was left standing.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": null,
+      "thread_id": "17926598673461553",
       "reply_id": null
     }
   ],
