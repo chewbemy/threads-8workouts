@@ -1,16 +1,6 @@
 {
-  "counter": 498,
+  "counter": 499,
   "posts": [
-    {
-      "date": "2026-11-30T23:31:09+00:00",
-      "text": "Greatest boxer of all time: Ali, Sugar Ray Robinson, Mayweather or Tyson?\n\nOne name, one sentence to defend it. 🔥",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18157628500494114",
-      "reply_id": "18135068794878533"
-    },
     {
       "date": "2026-12-01T12:01:39+00:00",
       "text": "BJJ guard pull or judo throw? 🔥\n\nOne lies down to start the fight. The other makes you lie down. ⚡",
@@ -5159,6 +5149,20 @@
       "community": "boxing",
       "thread_id": "18137433004809356",
       "reply_id": "17924771352541623"
+    },
+    {
+      "date": "2026-12-17T19:31:32+00:00",
+      "text": "Mad Max or Furiosa: who wins a bare-knuckle scrap on a moving fuel tanker? 🔥\n\nOne fights like a rough road with a grudge. The other fights like someone who knows every bolt in the truck.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MAD MAX VS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18463431982125348",
+      "reply_id": null
     }
   ],
   "ghosts": [
