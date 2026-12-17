@@ -1,16 +1,6 @@
 {
-  "counter": 492,
+  "counter": 493,
   "posts": [
-    {
-      "date": "2026-11-30T20:31:22+00:00",
-      "text": "Long slow roadwork or hard interval sprints? 🔥\n\nOne builds your base. The other builds regret first, then your base. ⚡",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17967755640214943",
-      "reply_id": "18130609598483968"
-    },
     {
       "date": "2026-11-30T21:01:31+00:00",
       "text": "Better finish: the last-round KO from a fighter who was losing every round, or the 20-second blast that ends it before you sit down? ⚡\n\nOne pick. Drama or efficiency? 🔥",
@@ -5135,6 +5125,20 @@
       "community": "boxing",
       "thread_id": "18480249034142513",
       "reply_id": "18138817174786269"
+    },
+    {
+      "date": "2026-12-17T16:31:28+00:00",
+      "text": "Best movie fight to hear through the apartment wall: Jackie Chan's ladder brawl in Police Story or Donnie Yen in Ip Man? 🥊\n\nOne is props, falls and a lot of wood creaking. The other is short, sharp and loud enough to knock on the door. Which neighbour would complain first?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "NEXT DOOR?",
+      "product": null,
+      "community": null,
+      "thread_id": "18119947373122862",
+      "reply_id": null
     }
   ],
   "ghosts": [
