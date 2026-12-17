@@ -1,16 +1,6 @@
 {
-  "counter": 490,
+  "counter": 491,
   "posts": [
-    {
-      "date": "2026-11-30T19:31:16+00:00",
-      "text": "I thought Krav Maga had the most realistic training. Then I remembered the style where every drill ends with the attacker freezing in a dramatic pose so the hero can finish the move. Real streets don't give you a cue. 🥊\n\nWhich style's choreography do you secretly enjoy? ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": null,
-      "thread_id": "18225763663350410",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T20:01:22+00:00",
       "text": "Most stacked weight class ever: heavyweight, welterweight or lightweight? 🥊\n\nPick one. Bonus points if you can name three killers from it without Googling. 💪",
@@ -5126,6 +5116,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18112293998214904",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T15:31:25+00:00",
+      "text": "Movie fighters never ice their hands. Which one ends the night with the worst knuckles: John Wick, Rocky Balboa or Jason Statham? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WORST KNUCKLES?",
+      "product": null,
+      "community": null,
+      "thread_id": "18138566998839107",
       "reply_id": null
     }
   ],
