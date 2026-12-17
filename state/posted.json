@@ -1,16 +1,6 @@
 {
-  "counter": 489,
+  "counter": 490,
   "posts": [
-    {
-      "date": "2026-11-30T19:01:21+00:00",
-      "text": "Best trash talker in combat sports: the loud one who never stops, or the quiet one who says one line and walks away? 🔥\n\nOne pick. The best talkers still have to back it up. 🥊",
-      "pillar": "debate",
-      "format": "versus",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18001971783039478",
-      "reply_id": "18583691347078994"
-    },
     {
       "date": "2026-11-30T19:31:16+00:00",
       "text": "I thought Krav Maga had the most realistic training. Then I remembered the style where every drill ends with the attacker freezing in a dramatic pose so the hero can finish the move. Real streets don't give you a cue. 🥊\n\nWhich style's choreography do you secretly enjoy? ⚡",
@@ -5123,6 +5113,20 @@
       "community": null,
       "thread_id": "18460336585127845",
       "reply_id": "18120788027616931"
+    },
+    {
+      "date": "2026-12-17T15:01:43+00:00",
+      "text": "Best trash talker: Muhammad Ali or Conor McGregor? 🔥\n\nWhich voice would you rather hear across the gym on a Tuesday?",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TRASH TALK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18112293998214904",
+      "reply_id": null
     }
   ],
   "ghosts": [
