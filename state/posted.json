@@ -1,16 +1,6 @@
 {
-  "counter": 504,
+  "counter": 505,
   "posts": [
-    {
-      "date": "2026-12-01T14:31:16+00:00",
-      "text": "I thought BJJ had the slowest fights. Then I remembered Tai Chi push hands: two people lean on each other for ten minutes and both walk away convinced they won. 🥊\n\nDefend your pace. ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18163898260512427",
-      "reply_id": "18123752689757872"
-    },
     {
       "date": "2026-12-01T15:01:25+00:00",
       "text": "Last week on the skipping rope I tripped three times in the first round. Same cause every time: I was jumping too high and landing loud. 🔥\n\nCoach just said, \"Smaller jumps. Stay on the balls of your feet. Let the rope barely clear.\"\n\nNext round I stayed light and relaxed, and my heart rate settled. I finished five rounds without a single trip.\n\nLow and quiet is the efficient way to skip. 💪",
@@ -5183,6 +5173,20 @@
       "community": "boxing",
       "thread_id": "18659619646031266",
       "reply_id": "17908165164608518"
+    },
+    {
+      "date": "2026-12-17T23:01:57+00:00",
+      "text": "Who lasts longer in a real amateur bout: Jason Bourne or Batman from The Dark Knight? 🥊\n\nOne has tight elbows and a lot of close-range work. The other needs a cape, a dark alley and a lot of editing. Which one would you rather spar?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BOURNE OR BAT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18141974086730735",
+      "reply_id": null
     }
   ],
   "ghosts": [
