@@ -1,16 +1,6 @@
 {
-  "counter": 488,
+  "counter": 489,
   "posts": [
-    {
-      "date": "2026-11-30T18:31:20+00:00",
-      "text": "I thought judo had the cleanest throws. Then I remembered the movie-style fighting where twelve attackers surround one guy and wait politely for their turn. Perfect record. Zero resistance. ⚡\n\nWhich style's favorite fantasy do you still enjoy? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": null,
-      "thread_id": "18109813814127897",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T19:01:21+00:00",
       "text": "Best trash talker in combat sports: the loud one who never stops, or the quiet one who says one line and walks away? 🔥\n\nOne pick. The best talkers still have to back it up. 🥊",
@@ -5119,6 +5109,20 @@
       "community": "movies",
       "thread_id": "17997999360074738",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T14:31:30+00:00",
+      "text": "Greatest of all time: Sugar Ray Robinson or Muhammad Ali? 🥊\n\nWhich one would you least want across the ring on a long night?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GOAT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18460336585127845",
+      "reply_id": "18120788027616931"
     }
   ],
   "ghosts": [
