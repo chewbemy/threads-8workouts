@@ -1,16 +1,6 @@
 {
-  "counter": 503,
+  "counter": 504,
   "posts": [
-    {
-      "date": "2026-12-01T14:01:21+00:00",
-      "text": "Best tattoo in combat sports: the full-body sleeve masterpiece or one small, meaningful piece? 🔥\n\nPick one. Does ink make a fighter look tougher, or just look cooler? ⚡",
-      "pillar": "debate",
-      "format": "versus",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18113887292184961",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T14:31:16+00:00",
       "text": "I thought BJJ had the slowest fights. Then I remembered Tai Chi push hands: two people lean on each other for ten minutes and both walk away convinced they won. 🥊\n\nDefend your pace. ⚡",
@@ -5179,6 +5169,20 @@
       "community": null,
       "thread_id": "18092681927322709",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T22:31:43+00:00",
+      "text": "Best chin ever: Joe Frazier or Chuck Wepner? 🥊\n\nWhich one would you rather spend twelve rounds trying to hurt?",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CHIN CHECK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18659619646031266",
+      "reply_id": "17908165164608518"
     }
   ],
   "ghosts": [
