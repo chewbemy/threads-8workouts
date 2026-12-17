@@ -1,16 +1,6 @@
 {
-  "counter": 487,
+  "counter": 488,
   "posts": [
-    {
-      "date": "2026-11-30T18:01:20+00:00",
-      "text": "Best knockout artist ever: the one-punch sniper, the volume guy who breaks you down, or the head-kick specialist? 🥊\n\nOne pick. Highlight reels don't count as an argument. 🔥",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18107694512033937",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T18:31:20+00:00",
       "text": "I thought judo had the cleanest throws. Then I remembered the movie-style fighting where twelve attackers surround one guy and wait politely for their turn. Perfect record. Zero resistance. ⚡\n\nWhich style's favorite fantasy do you still enjoy? 🥊",
@@ -5114,6 +5104,20 @@
       "product": null,
       "community": null,
       "thread_id": "18652151743048776",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T14:01:56+00:00",
+      "text": "Best boxing scene in a drama: Raging Bull's ring or Cinderella Man's comeback fight? 🥊\n\nOne is black and white, close-ups and a lot of blood on the canvas. The other is slow, grinding and built on hunger and bad hands.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "RING WARS?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17997999360074738",
       "reply_id": null
     }
   ],
