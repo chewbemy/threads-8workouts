@@ -1,16 +1,6 @@
 {
-  "counter": 497,
+  "counter": 498,
   "posts": [
-    {
-      "date": "2026-11-30T23:01:19+00:00",
-      "text": "I thought sambo had the best leg locks. Then I remembered the \"ancient warrior monk\" style that trains on one leg, on a mountain, for twenty years. Great balance. Shame about the lack of anyone to spar. 💪\n\nWhich style's origin story is the wildest? 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "17920072758490706",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T23:31:09+00:00",
       "text": "Greatest boxer of all time: Ali, Sugar Ray Robinson, Mayweather or Tyson?\n\nOne name, one sentence to defend it. 🔥",
@@ -5155,6 +5145,20 @@
       "community": null,
       "thread_id": "18143611939786650",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T19:01:41+00:00",
+      "text": "Movie fighters drop their hands to talk, to flex, to look good for the camera. In a real gym that's how you get tagged before you finish your sentence.\n\nWhich film gets the guard most wrong: Kill Bill, Mission: Impossible or Enter the Dragon? 🔥\n\nWho gets caught by the first jab?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GUARD UP?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18137433004809356",
+      "reply_id": "17924771352541623"
     }
   ],
   "ghosts": [
