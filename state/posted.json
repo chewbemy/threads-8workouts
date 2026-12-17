@@ -1,16 +1,6 @@
 {
-  "counter": 501,
+  "counter": 502,
   "posts": [
-    {
-      "date": "2026-12-01T13:01:26+00:00",
-      "text": "Striker vs grappler. Five rounds, cage, same skill level. Who wins? ⚡\n\nTiebreaker: the cage is a little smaller than you'd like. 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18161680813516436",
-      "reply_id": "17895990771621804"
-    },
     {
       "date": "2026-12-01T13:31:19+00:00",
       "text": "I thought kickboxing had the most complete toolbox. Then I remembered the style that teaches twelve weapons, including a chain, a fan and a staff. Great for a street fight on a movie set. Still has no answer to a jab. 🥊\n\nWhich style brings the most gear to a fistfight? ⚡",
@@ -5171,6 +5161,20 @@
       "community": null,
       "thread_id": "18362603533168628",
       "reply_id": "17940007377413151"
+    },
+    {
+      "date": "2026-12-17T21:01:36+00:00",
+      "text": "Some styles hand out a new belt every three months. Boxing's promotion is a split lip and a sore rib, and the certificate is a bruise. Which one would you frame? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BELT CHECK",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18232275496341721",
+      "reply_id": null
     }
   ],
   "ghosts": [
