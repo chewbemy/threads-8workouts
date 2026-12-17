@@ -1,16 +1,6 @@
 {
-  "counter": 495,
+  "counter": 496,
   "posts": [
-    {
-      "date": "2026-11-30T22:01:28+00:00",
-      "text": "Boxing jab or teep (push kick) as your range-keeper? 🥊\n\nOne is fast and always there. The other says \"stay over there\" with a foot. ⚡",
-      "pillar": "debate",
-      "format": "versus",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "17959884051325023",
-      "reply_id": "18137877241748944"
-    },
     {
       "date": "2026-11-30T22:31:15+00:00",
       "text": "Myth: neck training is dangerous, so fighters should skip it. 💪\n\nTruth: a weak neck is the bigger problem. A stronger neck helps you absorb and stay stable when you take a punch or get scrambled.\n\nStart easy: lie on your back, chin slightly tucked, lift your head 2 inches and hold 10 seconds. 3 sets, slow and pain-free. Build over weeks, not days. 🔥",
@@ -5147,6 +5137,20 @@
       "community": null,
       "thread_id": "17963200425314961",
       "reply_id": "18112693010362207"
+    },
+    {
+      "date": "2026-12-17T18:01:39+00:00",
+      "text": "Best rivalry of all time: Ali and Frazier, or Leonard and Duran? 🥊\n\nWhich pair would you bring back for one more round?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE MORE ROUND?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17916916050571673",
+      "reply_id": null
     }
   ],
   "ghosts": [
