@@ -1,16 +1,6 @@
 {
-  "counter": 494,
+  "counter": 495,
   "posts": [
-    {
-      "date": "2026-11-30T21:31:22+00:00",
-      "text": "I thought kickboxing had the best conditioning. Then I remembered the ninja weekend seminar: smoke bombs, silent rooftop sprints and a certificate so stealthy nobody has ever seen it. 🔥\n\nWhich style has the best secret technique? ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": null,
-      "thread_id": "18135869222495583",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T22:01:28+00:00",
       "text": "Boxing jab or teep (push kick) as your range-keeper? 🥊\n\nOne is fast and always there. The other says \"stay over there\" with a foot. ⚡",
@@ -5143,6 +5133,20 @@
       "community": "movies",
       "thread_id": "17961756339321195",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T17:31:28+00:00",
+      "text": "Forty-move kata, perfect footwork, a clean bow at the end. The imaginary opponent never once swung back.\n\nGym test: put pads in his hands and ask him to throw a jab. Then see whose form survives.\n\nDefend your style below 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FORMS VS PADS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17963200425314961",
+      "reply_id": "18112693010362207"
     }
   ],
   "ghosts": [
