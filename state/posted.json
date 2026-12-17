@@ -1,16 +1,6 @@
 {
-  "counter": 485,
+  "counter": 486,
   "posts": [
-    {
-      "date": "2026-11-30T17:01:26+00:00",
-      "text": "Judo throw or wrestling double leg? 💪\n\nOne wants a jacket to grab. The other just wants your hips and has zero manners. ⚡",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18136005380475970",
-      "reply_id": null
-    },
     {
       "date": "2026-11-30T17:31:15+00:00",
       "text": "Coaching cue for short sessions: breathe out sharp on every punch. 🥊\n\nA quick \"tss\" through your teeth, like air leaving a tyre. Never hold your breath.\n\nWhy it works: the exhale tightens your core right as you throw, so the punch has a base. It also stops the breath-hold that gasses you in 90 seconds.\n\nFive minutes, any room, one sharp breath per punch. ⚡",
@@ -5107,6 +5097,20 @@
       "community": null,
       "thread_id": "17926598673461553",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T13:01:52+00:00",
+      "text": "Best movie elbow: Ong-Bak's market chase or Tom Yum Goong's kitchen? 🥊\n\nWhich one would you least want to catch?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST ELBOW?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17911202019604112",
+      "reply_id": "18137075752830158"
     }
   ],
   "ghosts": [
