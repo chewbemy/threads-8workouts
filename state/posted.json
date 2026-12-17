@@ -1,16 +1,6 @@
 {
-  "counter": 505,
+  "counter": 506,
   "posts": [
-    {
-      "date": "2026-12-01T15:01:25+00:00",
-      "text": "Last week on the skipping rope I tripped three times in the first round. Same cause every time: I was jumping too high and landing loud. 🔥\n\nCoach just said, \"Smaller jumps. Stay on the balls of your feet. Let the rope barely clear.\"\n\nNext round I stayed light and relaxed, and my heart rate settled. I finished five rounds without a single trip.\n\nLow and quiet is the efficient way to skip. 💪",
-      "pillar": "conditioning",
-      "format": "story",
-      "product": null,
-      "community": "fitness",
-      "thread_id": "18131778794488722",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T15:31:25+00:00",
       "text": "🥊 Best UFC fighter ever: Jon Jones, Georges St-Pierre, Anderson Silva or Khabib?\n\nOne name. Peak or longevity, you pick the rule and defend it.",
@@ -5186,6 +5176,20 @@
       "product": null,
       "community": null,
       "thread_id": "18141974086730735",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T23:31:31+00:00",
+      "text": "Jack Reacher or Wolverine: who wins a parking-lot scrap? 🥊\n\nOne is calm, heavy and always counts the exits. The other heals fast and never stops coming forward. Which one would you rather spar?",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18047643293847589",
       "reply_id": null
     }
   ],
