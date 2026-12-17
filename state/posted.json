@@ -1,16 +1,6 @@
 {
-  "counter": 502,
+  "counter": 503,
   "posts": [
-    {
-      "date": "2026-12-01T13:31:19+00:00",
-      "text": "I thought kickboxing had the most complete toolbox. Then I remembered the style that teaches twelve weapons, including a chain, a fan and a staff. Great for a street fight on a movie set. Still has no answer to a jab. 🥊\n\nWhich style brings the most gear to a fistfight? ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": null,
-      "thread_id": "18196846687398840",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T14:01:21+00:00",
       "text": "Best tattoo in combat sports: the full-body sleeve masterpiece or one small, meaningful piece? 🔥\n\nPick one. Does ink make a fighter look tougher, or just look cooler? ⚡",
@@ -5174,6 +5164,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18232275496341721",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T21:31:33+00:00",
+      "text": "Best champion of the 1980s: Marvin Hagler or Sugar Ray Leonard? ⚡\n\nOne was a wall that walked forward. The other was speed, angles and a smile on the way out. Which one would you rather have in your corner between rounds?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST DECADE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18092681927322709",
       "reply_id": null
     }
   ],
