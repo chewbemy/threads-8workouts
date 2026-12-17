@@ -1,16 +1,6 @@
 {
-  "counter": 483,
+  "counter": 484,
   "posts": [
-    {
-      "date": "2026-11-30T16:01:32+00:00",
-      "text": "I thought wrestling had the toughest sparring. Then I remembered the style that's undefeated because it only fights its own reflection. 🥊\n\nDefend yours. 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "18237417166324934",
-      "reply_id": "18116627942612024"
-    },
     {
       "date": "2026-11-30T16:31:15+00:00",
       "text": "Best gas tank in combat sports: wrestlers, boxers, Muay Thai fighters or BJJ players? 💪\n\nOne pick. Pretend you have to go five hard rounds with them. ⚡",
@@ -5099,6 +5089,20 @@
       "community": null,
       "thread_id": "18103662383536578",
       "reply_id": "17974023480198823"
+    },
+    {
+      "date": "2026-12-17T12:01:52+00:00",
+      "text": "Which movie gets the clinch most right: Warrior or The Fighter? 🥊\n\nOne has a lot of wrestling on the mat. The other has a lot of grabbing in the corner. Which one would survive a real sparring round?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CLINCH CHECK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18118144763579007",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5216,6 +5220,11 @@
       "date": "2026-12-16T12:01:40+00:00",
       "text": "🔥 Which punch do you throw worst but still throw anyway? Left hook, uppercut, the wild overhand? One line, be honest.",
       "thread_id": "18148781449594653"
+    },
+    {
+      "date": "2026-12-17T12:01:37+00:00",
+      "text": "Best bruise you've ever been proud of? Where was it, and how did you get it? One line, no hiding the proof. 💪",
+      "thread_id": "18116767175464466"
     }
   ],
   "started": "2026-11-24"
