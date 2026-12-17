@@ -1,16 +1,6 @@
 {
-  "counter": 486,
+  "counter": 487,
   "posts": [
-    {
-      "date": "2026-11-30T17:31:15+00:00",
-      "text": "Coaching cue for short sessions: breathe out sharp on every punch. 🥊\n\nA quick \"tss\" through your teeth, like air leaving a tyre. Never hold your breath.\n\nWhy it works: the exhale tightens your core right as you throw, so the punch has a base. It also stops the breath-hold that gasses you in 90 seconds.\n\nFive minutes, any room, one sharp breath per punch. ⚡",
-      "pillar": "home",
-      "format": "cue",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17969167649983247",
-      "reply_id": "17921776335544559"
-    },
     {
       "date": "2026-11-30T18:01:20+00:00",
       "text": "Best knockout artist ever: the one-punch sniper, the volume guy who breaks you down, or the head-kick specialist? 🥊\n\nOne pick. Highlight reels don't count as an argument. 🔥",
@@ -5111,6 +5101,20 @@
       "community": "boxing",
       "thread_id": "17911202019604112",
       "reply_id": "18137075752830158"
+    },
+    {
+      "date": "2026-12-17T13:31:43+00:00",
+      "text": "Some styles spend ten years perfecting the stance. Then the bell rings and the stance is still waiting for its turn.\n\nWhich style has the prettiest stance and the slowest start? Defend it. ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STANCE WARS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18652151743048776",
+      "reply_id": null
     }
   ],
   "ghosts": [
