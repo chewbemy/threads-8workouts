@@ -1,16 +1,6 @@
 {
-  "counter": 516,
+  "counter": 517,
   "posts": [
-    {
-      "date": "2026-12-01T20:31:17+00:00",
-      "text": "⚡ Most underrated weapon: the body shot, the calf kick or the uppercut?\n\nOne pick. Which one would you hate to eat in round three? 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18110946716293265",
-      "reply_id": "18652719955001918"
-    },
     {
       "date": "2026-12-01T21:01:25+00:00",
       "text": "Heavy bag or focus mitts? 💪\n\nOne never talks back. The other corrects your elbows every single round. ⚡",
@@ -5231,6 +5221,20 @@
       "community": "boxing",
       "thread_id": "18382716646209700",
       "reply_id": "18199889629401720"
+    },
+    {
+      "date": "2026-12-18T17:02:07+00:00",
+      "text": "Bring one back for one more fight: Mike Tyson or Evander Holyfield? 🔥\n\nWhich one would you want in the opposite corner on a rematch night?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE MORE FIGHT",
+      "product": null,
+      "community": null,
+      "thread_id": "18118350782143743",
+      "reply_id": null
     }
   ],
   "ghosts": [
