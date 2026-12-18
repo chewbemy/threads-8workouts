@@ -1,19 +1,6 @@
 {
-  "counter": 526,
+  "counter": 527,
   "posts": [
-    {
-      "date": "2026-12-02T13:31:26+00:00",
-      "text": "Bring one legend back for one last fight: Joe Louis, Roberto Duran or Sugar Ray Leonard? 🥊\n\nAge is not allowed as an excuse. Who would you still pay to watch? 🔥",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "LAST FIGHT?",
-      "product": null,
-      "community": null,
-      "thread_id": "18083841578559501",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T14:01:47+00:00",
       "text": "Southpaw or orthodox: which stance is harder to fight? 🥊\n\nOne reason only. The guy who trains against both all week already knows the answer.",
@@ -5264,6 +5251,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18084539225401478",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T22:31:38+00:00",
+      "text": "Shang-Chi or Jet Li's Nameless from Hero: who wins a bamboo grove duel? 🔥\n\nOne is fast hands, flips and a quick temper. The other waits, reads the wind and strikes once.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BAMBOO DUEL?",
+      "product": null,
+      "community": null,
+      "thread_id": "17983532895176736",
       "reply_id": null
     }
   ],
