@@ -1,16 +1,6 @@
 {
-  "counter": 521,
+  "counter": 522,
   "posts": [
-    {
-      "date": "2026-12-01T23:01:23+00:00",
-      "text": "Myth: lifting heavy makes fighters slow and stiff. 💪\n\nTruth: heavy lifting with crisp reps makes you more explosive, because you learn to produce force fast. Slow, grindy sets with sloppy form are what make you feel stiff.\n\nTry this: trap bar deadlift, 4 sets of 3 reps, leave 2 reps in the tank. Stand up fast, lower with control, rest 2 minutes. Stop when the bar speed drops. ⚡",
-      "pillar": "strength",
-      "format": "myth",
-      "product": null,
-      "community": "fitness",
-      "thread_id": "18128850925681216",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T23:31:12+00:00",
       "text": "I thought MMA was the ultimate test. Then I remembered the style that's \"too deadly for the ring.\" Undefeated, unfilmed, never spars. 🥊\n\nDefend your mystery style. 🔥",
@@ -5251,6 +5241,20 @@
       "community": null,
       "thread_id": "17928025668221987",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T19:31:35+00:00",
+      "text": "Best anime fight: Ippo vs Sendo in Hajime no Ippo or Yusuke vs Toguro in Yu Yu Hakusho? 🥊\n\nOne is counters, body shots and a jaw that keeps taking the hit. The other is spirit blasts and shouting mid-round. Which one teaches more real boxing? ⚡",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ANIME BOXING?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18021958829979055",
+      "reply_id": "17928883593451782"
     }
   ],
   "ghosts": [
