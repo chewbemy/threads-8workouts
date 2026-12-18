@@ -1,16 +1,6 @@
 {
-  "counter": 520,
+  "counter": 521,
   "posts": [
-    {
-      "date": "2026-12-01T22:31:06+00:00",
-      "text": "Best pound-for-pound mindset: the patient counterpuncher who waits for your mistake, or the pressure fighter who walks you down and never lets you breathe? 🥊\n\nOne pick. Which one do you hate sparring more? 🔥",
-      "pillar": "debate",
-      "format": "versus",
-      "product": null,
-      "community": null,
-      "thread_id": "18123008954061812",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T23:01:23+00:00",
       "text": "Myth: lifting heavy makes fighters slow and stiff. 💪\n\nTruth: heavy lifting with crisp reps makes you more explosive, because you learn to produce force fast. Slow, grindy sets with sloppy form are what make you feel stiff.\n\nTry this: trap bar deadlift, 4 sets of 3 reps, leave 2 reps in the tank. Stand up fast, lower with control, rest 2 minutes. Stop when the bar speed drops. ⚡",
@@ -5246,6 +5236,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18095167262267708",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T19:02:08+00:00",
+      "text": "Best drunken fight: Drunken Master or Fearless? 🔥\n\nWhich one would you rather survive in a real sparring round?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "DRUNK STYLE?",
+      "product": null,
+      "community": null,
+      "thread_id": "17928025668221987",
       "reply_id": null
     }
   ],
