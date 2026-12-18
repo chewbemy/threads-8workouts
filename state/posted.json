@@ -1,16 +1,6 @@
 {
-  "counter": 523,
+  "counter": 524,
   "posts": [
-    {
-      "date": "2026-12-02T12:01:40+00:00",
-      "text": "Best walkout in combat sports: the slow, silent march with no music, or the full-production entrance with fire and a crowd singing along? 🔥\n\nOne pick. Does the walk set the tone, or is it just noise before the bell? 🥊",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18140806816572032",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T12:31:26+00:00",
       "text": "Best training montage: the rain-soaked rope climb, or the sandbag drag up a hill with the shirt off? 🔥\n\nMovie gyms make it look easy. Your lungs would disagree. 💪",
@@ -5258,6 +5248,20 @@
       "product": null,
       "community": null,
       "thread_id": "18119551172222633",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T21:01:55+00:00",
+      "text": "Which movie fighter gasses out first in a real three-round amateur bout: Neo from The Matrix or Leonardo from TMNT? ⚡",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GAS OUT FIRST?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17960991318288963",
       "reply_id": null
     }
   ],
