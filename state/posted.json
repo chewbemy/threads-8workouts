@@ -1,16 +1,6 @@
 {
-  "counter": 506,
+  "counter": 507,
   "posts": [
-    {
-      "date": "2026-12-01T15:31:25+00:00",
-      "text": "🥊 Best UFC fighter ever: Jon Jones, Georges St-Pierre, Anderson Silva or Khabib?\n\nOne name. Peak or longevity, you pick the rule and defend it.",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "17914623597570313",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T16:01:28+00:00",
       "text": "You get tagged clean in sparring. Most people speed up and swing back harder. 🔥\n\nThe calm ones do the boring thing: half step off the line, slow exhale, hands back up. Then they decide what comes next.\n\nWhat's your reset move when a round starts getting messy? 🥊",
@@ -5191,6 +5181,20 @@
       "community": "movies",
       "thread_id": "18047643293847589",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T12:02:01+00:00",
+      "text": "Best Bruce Lee film fight: the Rome arena showdown in Way of the Dragon or the dojo scrap in Fist of Fury? 🔥\n\nOne is a stone floor, a crowd and a long walk to the centre. The other is tight rooms, a lot of tension and no room to back off. Which one would you rather be stuck in?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ROME OR DOJO?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18145456610504047",
+      "reply_id": "17981591003936909"
     }
   ],
   "ghosts": [
@@ -5313,6 +5317,11 @@
       "date": "2026-12-17T12:01:37+00:00",
       "text": "Best bruise you've ever been proud of? Where was it, and how did you get it? One line, no hiding the proof. 💪",
       "thread_id": "18116767175464466"
+    },
+    {
+      "date": "2026-12-18T12:01:47+00:00",
+      "text": "If you could add one rule to your gym, what would it be? No phones on the bags? Mandatory fist bumps? One line. 🔥",
+      "thread_id": "17971732653212073"
     }
   ],
   "started": "2026-11-24"
