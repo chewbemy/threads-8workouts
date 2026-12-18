@@ -1,16 +1,6 @@
 {
-  "counter": 512,
+  "counter": 513,
   "posts": [
-    {
-      "date": "2026-12-01T18:31:12+00:00",
-      "text": "Best defensive fighter: slick head movement, or a tight high guard that just soaks it up? 🥊\n\nOne pick. Dodging punches or blocking them, which one do you trust? ⚡",
-      "pillar": "debate",
-      "format": "versus",
-      "product": null,
-      "community": null,
-      "thread_id": "18182726095381947",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T19:01:22+00:00",
       "text": "Common mistake: skipping the warm-up because you're short on time. 🔥\n\nCold joints, rushed first round, sloppy form. Then you spend the session catching up.\n\nFix: 4 minutes. Easy shadowboxing, leg swings, arm circles, a few slow bodyweight squats. Heart rate up, range of motion open, then train.\n\nShort on time? Cut the workout, not the warm-up. 💪",
@@ -5215,6 +5205,20 @@
       "community": "movies",
       "thread_id": "18116119997236233",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T15:01:59+00:00",
+      "text": "Kham from Ong-Bak or Chen Zhen from Fist of Legend: who wins a market street scrap? 🔥\n\nOne is raw, fast and all elbows and knees. The other is precise, disciplined and calm until the moment it counts.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18183752593434095",
+      "reply_id": "17882783763567113"
     }
   ],
   "ghosts": [
