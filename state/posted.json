@@ -1,19 +1,6 @@
 {
-  "counter": 527,
+  "counter": 528,
   "posts": [
-    {
-      "date": "2026-12-02T14:01:47+00:00",
-      "text": "Southpaw or orthodox: which stance is harder to fight? 🥊\n\nOne reason only. The guy who trains against both all week already knows the answer.",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "heavy-bag",
-      "card": "STANCE WAR?",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18099112385158167",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T14:32:15+00:00",
       "text": "🔥 Best fight movie of all time: The Raid, Enter the Dragon or Rocky?\n\nWhich one still makes you throw a jab at the TV?",
@@ -5266,6 +5253,20 @@
       "community": null,
       "thread_id": "17983532895176736",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T23:01:53+00:00",
+      "text": "Best sword duel in a martial arts film: Crouching Tiger's treetop fight or the Zatoichi finale? 🔥\n\nWhich one would you rather be on the wrong end of?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST DUEL?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18146946142613387",
+      "reply_id": "18045566288899368"
     }
   ],
   "ghosts": [
