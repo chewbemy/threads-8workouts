@@ -1,16 +1,6 @@
 {
-  "counter": 517,
+  "counter": 518,
   "posts": [
-    {
-      "date": "2026-12-01T21:01:25+00:00",
-      "text": "Heavy bag or focus mitts? 💪\n\nOne never talks back. The other corrects your elbows every single round. ⚡",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18157382116483808",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T21:31:07+00:00",
       "text": "Toughest era in boxing: the old-school days of fifteen rounds and no rest, or the modern era with better science and deeper talent? 🥊\n\nOne pick. Would you rather fight fifteen rounds or face today's athletes? 🔥",
@@ -5234,6 +5224,20 @@
       "product": null,
       "community": null,
       "thread_id": "18118350782143743",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T17:31:53+00:00",
+      "text": "Creed or Girlfight: which movie gets sparring right? 🥊\n\nBig lights and a big finish, or the grind of a real amateur gym?",
+      "pillar": "movie_realism",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "REAL SPARRING?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17967948729253541",
       "reply_id": null
     }
   ],
