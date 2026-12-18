@@ -1,16 +1,6 @@
 {
-  "counter": 515,
+  "counter": 516,
   "posts": [
-    {
-      "date": "2026-12-01T20:01:20+00:00",
-      "text": "I thought Taekwondo had the fanciest kicks. Then I remembered the style where the master spins three times, jumps through a flaming hoop and lands on a pose. Zero contact. Ten out of ten for the entrance. 🔥\n\nWhich style wins on pure drama? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "mma",
-      "thread_id": "17956140240343644",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T20:31:17+00:00",
       "text": "⚡ Most underrated weapon: the body shot, the calf kick or the uppercut?\n\nOne pick. Which one would you hate to eat in round three? 🥊",
@@ -5227,6 +5217,20 @@
       "community": null,
       "thread_id": "18111419138326958",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T16:31:49+00:00",
+      "text": "A style that drops people with one fingertip from across the room. My fingertip has never dropped anyone. Maybe it's the room. 🔥",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "NO-TOUCH KO?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18382716646209700",
+      "reply_id": "18199889629401720"
     }
   ],
   "ghosts": [
