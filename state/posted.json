@@ -1,16 +1,6 @@
 {
-  "counter": 519,
+  "counter": 520,
   "posts": [
-    {
-      "date": "2026-12-01T22:01:32+00:00",
-      "text": "I thought boxing had the best defense. Then I remembered the no-touch knockout master. 💪\n\nHis students fall over from ten feet away. Strangers just stand there, confused. Funny how the physics only works on people who bowed first.\n\nWhich style needs the most belief to work? 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "17991676919880209",
-      "reply_id": "18399708757207476"
-    },
     {
       "date": "2026-12-01T22:31:06+00:00",
       "text": "Best pound-for-pound mindset: the patient counterpuncher who waits for your mistake, or the pressure fighter who walks you down and never lets you breathe? 🥊\n\nOne pick. Which one do you hate sparring more? 🔥",
@@ -5243,6 +5233,20 @@
       "community": null,
       "thread_id": "17918268153288738",
       "reply_id": "18179554426454830"
+    },
+    {
+      "date": "2026-12-18T18:31:44+00:00",
+      "text": "Tyler Durden or Maximus: who wins a bare-knuckle scrap in a cold warehouse? 💪\n\nOne fights like a man who never plans past the first punch. The other never stops moving his feet.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18095167262267708",
+      "reply_id": null
     }
   ],
   "ghosts": [
