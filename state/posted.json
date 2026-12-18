@@ -1,16 +1,6 @@
 {
-  "counter": 518,
+  "counter": 519,
   "posts": [
-    {
-      "date": "2026-12-01T21:31:07+00:00",
-      "text": "Toughest era in boxing: the old-school days of fifteen rounds and no rest, or the modern era with better science and deeper talent? 🥊\n\nOne pick. Would you rather fight fifteen rounds or face today's athletes? 🔥",
-      "pillar": "debate",
-      "format": "hot_question",
-      "product": null,
-      "community": null,
-      "thread_id": "18118737005584708",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T22:01:32+00:00",
       "text": "I thought boxing had the best defense. Then I remembered the no-touch knockout master. 💪\n\nHis students fall over from ten feet away. Strangers just stand there, confused. Funny how the physics only works on people who bowed first.\n\nWhich style needs the most belief to work? 🔥",
@@ -5239,6 +5229,20 @@
       "community": "movies",
       "thread_id": "17967948729253541",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T18:01:50+00:00",
+      "text": "Best movie tournament final: Bloodsport's last fight or Kickboxer's Tong Po showdown? 🥊\n\nWhich one would you rather be taped up for?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST FINAL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17918268153288738",
+      "reply_id": "18179554426454830"
     }
   ],
   "ghosts": [
