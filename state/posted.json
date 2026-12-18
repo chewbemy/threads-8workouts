@@ -1,16 +1,6 @@
 {
-  "counter": 513,
+  "counter": 514,
   "posts": [
-    {
-      "date": "2026-12-01T19:01:22+00:00",
-      "text": "Common mistake: skipping the warm-up because you're short on time. 🔥\n\nCold joints, rushed first round, sloppy form. Then you spend the session catching up.\n\nFix: 4 minutes. Easy shadowboxing, leg swings, arm circles, a few slow bodyweight squats. Heart rate up, range of motion open, then train.\n\nShort on time? Cut the workout, not the warm-up. 💪",
-      "pillar": "recovery",
-      "format": "mistake",
-      "product": "desk_defense_free",
-      "community": "fitness",
-      "thread_id": "18110083766365305",
-      "reply_id": "18358361860281428"
-    },
     {
       "date": "2026-12-01T19:31:09+00:00",
       "text": "Coaching cue for the days you don't want to train: decide your first round before you leave the house. 🥊\n\nWrite it down. \"3 rounds shadowboxing, jab and cross, then move.\" No thinking at the gym door.\n\nWhy it works: low motivation hates choices. A plan removes the argument with yourself, so you just start. ⚡\n\nDo you plan the first round or wing it?",
@@ -5219,6 +5209,20 @@
       "community": null,
       "thread_id": "18183752593434095",
       "reply_id": "17882783763567113"
+    },
+    {
+      "date": "2026-12-18T15:31:39+00:00",
+      "text": "Best movie training montage: Rocky sprinting the steps or Daniel painting that fence? 🥊\n\nOne is pure cardio and a lot of fist-pumping. The other is blocking drills dressed up as chores. Which one would you actually train from?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST MONTAGE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18117584909221715",
+      "reply_id": null
     }
   ],
   "ghosts": [
