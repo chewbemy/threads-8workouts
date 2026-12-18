@@ -1,16 +1,6 @@
 {
-  "counter": 507,
+  "counter": 508,
   "posts": [
-    {
-      "date": "2026-12-01T16:01:28+00:00",
-      "text": "You get tagged clean in sparring. Most people speed up and swing back harder. 🔥\n\nThe calm ones do the boring thing: half step off the line, slow exhale, hands back up. Then they decide what comes next.\n\nWhat's your reset move when a round starts getting messy? 🥊",
-      "pillar": "fight_iq",
-      "format": "question",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18112652627638418",
-      "reply_id": "18175544479462999"
-    },
     {
       "date": "2026-12-01T16:31:15+00:00",
       "text": "Muay Thai elbow or karate board break? 🥊\n\nOne opens cuts on a moving target. The other beats a board that never swings back. 🔥",
@@ -5195,6 +5185,20 @@
       "community": null,
       "thread_id": "18145456610504047",
       "reply_id": "17981591003936909"
+    },
+    {
+      "date": "2026-12-18T12:31:42+00:00",
+      "text": "Best one-take fight: Hardcore Henry or Atomic Blonde's stairwell? 🥊\n\nOne is a first-person sprint with the camera always moving. The other is a tight stairwell where the footwork does the talking.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE TAKE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18135138085627536",
+      "reply_id": null
     }
   ],
   "ghosts": [
