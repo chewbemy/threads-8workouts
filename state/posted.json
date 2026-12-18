@@ -1,16 +1,6 @@
 {
-  "counter": 511,
+  "counter": 512,
   "posts": [
-    {
-      "date": "2026-12-01T18:01:28+00:00",
-      "text": "I thought boxing had the toughest ranking system. Then I remembered the belt factory style: new belt every eight weeks, black belt before your first real sparring round. 🥊\n\nMost improved skill: tying the knot.\n\nDefend your stripes. 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18120628108818396",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T18:31:12+00:00",
       "text": "Best defensive fighter: slick head movement, or a tight high guard that just soaks it up? 🥊\n\nOne pick. Dodging punches or blocking them, which one do you trust? ⚡",
@@ -5210,6 +5200,20 @@
       "product": null,
       "community": null,
       "thread_id": "18350240305279206",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T14:31:48+00:00",
+      "text": "Most unrealistic movie technique: the crane kick in The Karate Kid or the one-punch knockout in Rocky IV? ⚡",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CRANE OR REAL?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18116119997236233",
       "reply_id": null
     }
   ],
