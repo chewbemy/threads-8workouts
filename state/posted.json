@@ -1,19 +1,6 @@
 {
-  "counter": 528,
+  "counter": 529,
   "posts": [
-    {
-      "date": "2026-12-02T14:32:15+00:00",
-      "text": "🔥 Best fight movie of all time: The Raid, Enter the Dragon or Rocky?\n\nWhich one still makes you throw a jab at the TV?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "uppercut-ring",
-      "card": "FIGHT FILM?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18113994104354694",
-      "reply_id": "17963787237257992"
-    },
     {
       "date": "2026-12-02T15:01:54+00:00",
       "text": "I thought boxing had the best footwork. Then I remembered capoeira: handstands, spin kicks and live music. Now try it with a jab coming back. 🔥",
@@ -5267,6 +5254,20 @@
       "community": "boxing",
       "thread_id": "18146946142613387",
       "reply_id": "18045566288899368"
+    },
+    {
+      "date": "2026-12-18T23:32:02+00:00",
+      "text": "Best Western fight: Unforgiven's saloon brawl or The Hateful Eight's cramped cabin? 🔥\n\nOne is whiskey, bad nerves and a sudden flare-up. The other is close quarters, distrust and nowhere to back off. Which one would you rather be stuck in?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST WESTERN?",
+      "product": null,
+      "community": null,
+      "thread_id": "18138020152667246",
+      "reply_id": null
     }
   ],
   "ghosts": [
