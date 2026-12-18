@@ -1,19 +1,6 @@
 {
-  "counter": 525,
+  "counter": 526,
   "posts": [
-    {
-      "date": "2026-12-02T13:02:18+00:00",
-      "text": "I thought sparring was the ultimate test. Then I remembered the forms-only style: 40 moves, one imaginary opponent who never blocks. 🥊\n\nWho's the most patient training partner in your style? ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "flying-kick",
-      "card": "IMAGINARY FOE?",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "18512741074098069",
-      "reply_id": "18117371123031862"
-    },
     {
       "date": "2026-12-02T13:31:26+00:00",
       "text": "Bring one legend back for one last fight: Joe Louis, Roberto Duran or Sugar Ray Leonard? 🥊\n\nAge is not allowed as an excuse. Who would you still pay to watch? 🔥",
@@ -5264,6 +5251,20 @@
       "community": null,
       "thread_id": "18188136079427404",
       "reply_id": "18008499009040508"
+    },
+    {
+      "date": "2026-12-18T22:01:45+00:00",
+      "text": "Best movie fight to end a family feud: Warrior's cage final or The Fighter's last round? 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FAMILY FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18084539225401478",
+      "reply_id": null
     }
   ],
   "ghosts": [
