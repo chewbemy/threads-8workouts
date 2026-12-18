@@ -1,16 +1,6 @@
 {
-  "counter": 509,
+  "counter": 510,
   "posts": [
-    {
-      "date": "2026-12-01T17:01:22+00:00",
-      "text": "Drill for a lazy lead hand: 3 rounds of 2 minutes, 30 seconds rest. 🥊\n\n1. Jab, then snap it back so your glove touches your cheek. Every single time.\n2. Add a step: jab as your front foot slides forward, back foot follows. No big lunge.\n3. Last 30 seconds of each round: double jab, second one lighter and faster.\n\nCue: the jab is a whip, not a push. If it comes back slow, it was too big. ⚡",
-      "pillar": "technique",
-      "format": "drill",
-      "product": null,
-      "community": "mma",
-      "thread_id": "17900601060417055",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T17:31:13+00:00",
       "text": "⚡ Best chin in combat sports: the one who walks through bombs without blinking, or the one who gets dropped and always beats the count?\n\nOne pick. Who do you want in your corner? 💪",
@@ -5203,6 +5193,20 @@
       "community": null,
       "thread_id": "18119872184140564",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-18T13:31:56+00:00",
+      "text": "Best cornerman in the movies: Mickey from Rocky or Frankie Dunn from Million Dollar Baby? 💪\n\nOne sells you hope with a bad cup of coffee. The other tells you the truth in a quiet room. Which one would you want between rounds?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CORNER MAN?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18234447562335603",
+      "reply_id": "18174799564465760"
     }
   ],
   "ghosts": [
