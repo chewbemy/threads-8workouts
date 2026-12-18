@@ -1,16 +1,6 @@
 {
-  "counter": 508,
+  "counter": 509,
   "posts": [
-    {
-      "date": "2026-12-01T16:31:15+00:00",
-      "text": "Muay Thai elbow or karate board break? 🥊\n\nOne opens cuts on a moving target. The other beats a board that never swings back. 🔥",
-      "pillar": "style_wars",
-      "format": "versus",
-      "product": null,
-      "community": null,
-      "thread_id": "18360420016171865",
-      "reply_id": null
-    },
     {
       "date": "2026-12-01T17:01:22+00:00",
       "text": "Drill for a lazy lead hand: 3 rounds of 2 minutes, 30 seconds rest. 🥊\n\n1. Jab, then snap it back so your glove touches your cheek. Every single time.\n2. Add a step: jab as your front foot slides forward, back foot follows. No big lunge.\n3. Last 30 seconds of each round: double jab, second one lighter and faster.\n\nCue: the jab is a whip, not a push. If it comes back slow, it was too big. ⚡",
@@ -5198,6 +5188,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18135138085627536",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T13:01:47+00:00",
+      "text": "Every style has a secret move that only works on the partner who agreed to fall down. Try it on someone who's still standing. 🔥\n\nWhich style's secret move is the least secret?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SECRET MOVE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18119872184140564",
       "reply_id": null
     }
   ],
