@@ -1,19 +1,6 @@
 {
-  "counter": 531,
+  "counter": 532,
   "posts": [
-    {
-      "date": "2026-12-02T16:02:24+00:00",
-      "text": "Best knockout artist ever: Rocky Marciano, Sonny Liston, Earnie Shavers or Riddick Bowe?\n\nOne name. Raw power or perfect timing, which one makes the real finisher? ⚡",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "emblem-gloves",
-      "card": "KO KING?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18098677274175943",
-      "reply_id": "17901585582405331"
-    },
     {
       "date": "2026-12-02T16:31:24+00:00",
       "text": "Best training montage: fence-painting with The Karate Kid or Rocky running the steps at dawn? 🥊\n\nOne looks like chores. The other looks like a proper camp.",
@@ -5270,6 +5257,20 @@
       "community": null,
       "thread_id": "18459875851127509",
       "reply_id": "18042694040850738"
+    },
+    {
+      "date": "2026-12-19T13:01:50+00:00",
+      "text": "Joe Louis or Jack Dempsey: whose era would you have paid to watch live? 🥊\n\nOne waited, measured and countered. The other walked straight in and kept the pressure on. Which one would you want in your corner between rounds? 💪",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "OLD SCHOOL?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18159862849539264",
+      "reply_id": null
     }
   ],
   "ghosts": [
