@@ -1,19 +1,6 @@
 {
-  "counter": 551,
+  "counter": 552,
   "posts": [
-    {
-      "date": "2026-12-03T14:01:36+00:00",
-      "text": "⚡ Striker or grappler: who wins a fight with no rules and no referee?\n\nOne gets hit a lot. The other gets stuck a lot. Which one are you training to survive?",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "WHO WINS?",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18116512208272955",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T14:32:07+00:00",
       "text": "Best movie fight: Ip Man's kitchen brawl, Warrior's cage final, or Kickboxer's last bout? 🥊\n\nWhich one makes you check your footwork?",
@@ -5290,6 +5277,20 @@
       "community": null,
       "thread_id": "18081707480591673",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T23:01:42+00:00",
+      "text": "Every style swears its forms are for real fights. Then sparring day comes and the forms go very quiet.\n\nMy heavy bag doesn't do kata. It just swings back when I miss.\n\nWhich style's forms have actually been tested on someone who hits back? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "REAL ROUNDS?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17964177069272849",
+      "reply_id": "18444755497183693"
     }
   ],
   "ghosts": [
