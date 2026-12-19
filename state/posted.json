@@ -1,19 +1,6 @@
 {
-  "counter": 536,
+  "counter": 537,
   "posts": [
-    {
-      "date": "2026-12-02T18:31:37+00:00",
-      "text": "Most unrealistic movie technique: the slow-mo one-inch punch, the cape-flip dodge, or the hero who never blocks? 🥊\n\nOne pick. Defend it.",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "fighter-kick",
-      "card": "FAKE MOVES?",
-      "product": null,
-      "community": null,
-      "thread_id": "18110388785574940",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T19:02:32+00:00",
       "text": "I thought Muay Thai had the toughest shins. Then I remembered the style that conditions on a tree for ten years, then asks the tree for feedback. Strong bark, zero clinch work. 💪\n\nWhich style's training partner would quit first?",
@@ -5275,6 +5262,20 @@
       "community": "movies",
       "thread_id": "18136640407755249",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T15:31:29+00:00",
+      "text": "Which film gets the clinch most right: Ong-Bak, Warrior or Kickboxer? 🥊\n\nNo fancy knees to the face needed. Just tell me which one has the closest thing to real control.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CLINCH CHECK?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17981185062168466",
+      "reply_id": "18138093491499723"
     }
   ],
   "ghosts": [
