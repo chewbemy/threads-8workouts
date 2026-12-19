@@ -1,19 +1,6 @@
 {
-  "counter": 537,
+  "counter": 538,
   "posts": [
-    {
-      "date": "2026-12-02T19:02:32+00:00",
-      "text": "I thought Muay Thai had the toughest shins. Then I remembered the style that conditions on a tree for ten years, then asks the tree for feedback. Strong bark, zero clinch work. 💪\n\nWhich style's training partner would quit first?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "flying-kick",
-      "card": "TREE TRAINING?",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "17979324042154843",
-      "reply_id": "17917537344575480"
-    },
     {
       "date": "2026-12-02T19:31:29+00:00",
       "text": "Bernard Hopkins or Mikey Garcia: who was the smarter boxer? 🥊\n\nOne line to defend it. Bonus points if your pick made the other guy's round feel like a long walk.",
@@ -5276,6 +5263,20 @@
       "community": null,
       "thread_id": "17981185062168466",
       "reply_id": "18138093491499723"
+    },
+    {
+      "date": "2026-12-19T16:01:37+00:00",
+      "text": "🥊 I thought the perfect horse stance was the hardest part of training... then I remembered the other guy doesn't have to stand still for it.\n\nWhich style's pretty stance has never been tested on someone who was moving?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STANCE TEST?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18352913719253636",
+      "reply_id": null
     }
   ],
   "ghosts": [
