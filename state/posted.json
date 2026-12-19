@@ -1,19 +1,6 @@
 {
-  "counter": 542,
+  "counter": 543,
   "posts": [
-    {
-      "date": "2026-12-02T21:31:28+00:00",
-      "text": "Best heavyweight of the 1990s: Lennox Lewis, Evander Holyfield or Mike Tyson? 🥊\n\nOne name. Crown your decade's king and tell us the fight that proves it. ⚡",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "empty-ring-belt",
-      "card": "DECADE KING?",
-      "product": null,
-      "community": null,
-      "thread_id": "18106118225391559",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T22:02:21+00:00",
       "text": "Best trash talker: Muhammad Ali or Conor McGregor? 🥊\n\nOne pick. Does the mouth win rounds, or just the headlines? 🔥",
@@ -5281,6 +5268,20 @@
       "community": "movies",
       "thread_id": "17976104706195636",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T18:31:39+00:00",
+      "text": "Best final fight in a boxing movie: Rocky II's rematch or Cinderella Man's last round? 🥊\n\nOne is a grudge match full of pride, swelling and stubborn feet. The other is a tired man in a hard, quiet ring who refuses to go down. Which one would you rather be taped up for?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FINAL ROUND?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18108991334455370",
+      "reply_id": "18149990425502005"
     }
   ],
   "ghosts": [
