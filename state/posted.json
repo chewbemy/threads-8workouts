@@ -1,19 +1,6 @@
 {
-  "counter": 541,
+  "counter": 542,
   "posts": [
-    {
-      "date": "2026-12-02T21:01:40+00:00",
-      "text": "I thought grappling had the most realistic ground game. Then I remembered the style where the attacker always stops after one polite warning. Nobody has ever filmed it, though. 🥊\n\nDefend your style.",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "MYTH CHECK?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "17909047035350251",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T21:31:28+00:00",
       "text": "Best heavyweight of the 1990s: Lennox Lewis, Evander Holyfield or Mike Tyson? 🥊\n\nOne name. Crown your decade's king and tell us the fight that proves it. ⚡",
@@ -5279,6 +5266,20 @@
       "product": null,
       "community": null,
       "thread_id": "18021112700970907",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T18:01:34+00:00",
+      "text": "Best mirror-room fight: Enter the Dragon's hall of mirrors or Kill Bill's House of Blue Leaves? 🔥\n\nWhich one would you rather survive with your footwork intact?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MIRROR FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17976104706195636",
       "reply_id": null
     }
   ],
