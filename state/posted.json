@@ -1,19 +1,6 @@
 {
-  "counter": 538,
+  "counter": 539,
   "posts": [
-    {
-      "date": "2026-12-02T19:31:29+00:00",
-      "text": "Bernard Hopkins or Mikey Garcia: who was the smarter boxer? 🥊\n\nOne line to defend it. Bonus points if your pick made the other guy's round feel like a long walk.",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "SMARTER?",
-      "product": null,
-      "community": null,
-      "thread_id": "18142512397728345",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T20:01:35+00:00",
       "text": "Best boxer of all time: Sugar Ray Robinson, Muhammad Ali or Floyd Mayweather? 🥊\n\nOne pick. Defend it with one fight, not a highlight reel. 🔥",
@@ -5276,6 +5263,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18352913719253636",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T16:31:29+00:00",
+      "text": "Best rivalry: Ali vs Frazier or Rocky vs Apollo Creed? 🥊\n\nOne was two real champions pushing each other across years. The other was a movie rivalry built to make you cheer every round.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST RIVAL?",
+      "product": null,
+      "community": null,
+      "thread_id": "18040545104910273",
       "reply_id": null
     }
   ],
