@@ -1,19 +1,6 @@
 {
-  "counter": 546,
+  "counter": 547,
   "posts": [
-    {
-      "date": "2026-12-02T23:32:00+00:00",
-      "text": "Old-school roadwork or modern sled pushes: which built the better engine? 🥊\n\nBoth camps made monsters. Pick one and tell us which era it defines.",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "cage-grappling",
-      "card": "ROAD OR SLED?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18208456558376833",
-      "reply_id": "18649933099058083"
-    },
     {
       "date": "2026-12-03T12:02:00+00:00",
       "text": "Best UFC fighter ever: Georges St-Pierre, Anderson Silva or Jon Jones? 🥊\n\nName the fight that settles it, and tell us which version of them you'd want in your corner. ⚡",
@@ -5285,6 +5272,20 @@
       "community": "boxing",
       "thread_id": "18114357074214814",
       "reply_id": "18126855742968135"
+    },
+    {
+      "date": "2026-12-19T20:31:40+00:00",
+      "text": "Best chin ever: Joe Frazier or Ricky Hatton? 💪 Pick one and tell me why your jaw would last longer.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST CHIN?",
+      "product": null,
+      "community": null,
+      "thread_id": "18128095061605910",
+      "reply_id": null
     }
   ],
   "ghosts": [
