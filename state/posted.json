@@ -1,19 +1,6 @@
 {
-  "counter": 545,
+  "counter": 546,
   "posts": [
-    {
-      "date": "2026-12-02T23:01:35+00:00",
-      "text": "I thought Wing Chun had the best sticky hands. Then I remembered the wooden dummy: it never hits back, never gets tired, never shows up late to class. Ten years of perfect arms, zero sweat on the forehead.\n\nWho here has actually trained with a partner who fights back? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "judo-throw",
-      "card": "STICKY HANDS?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18346105537276966",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T23:32:00+00:00",
       "text": "Old-school roadwork or modern sled pushes: which built the better engine? 🥊\n\nBoth camps made monsters. Pick one and tell us which era it defines.",
@@ -5284,6 +5271,20 @@
       "community": null,
       "thread_id": "18125011190070139",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T20:01:46+00:00",
+      "text": "Greatest of all time: Muhammad Ali or Roy Jones Jr.? 🥊\n\nOne danced, talked and made the whole crowd lean in. The other turned angles and handspeed into a style all their own.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GOAT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18114357074214814",
+      "reply_id": "18126855742968135"
     }
   ],
   "ghosts": [
