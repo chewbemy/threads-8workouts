@@ -1,19 +1,6 @@
 {
-  "counter": 530,
+  "counter": 531,
   "posts": [
-    {
-      "date": "2026-12-02T15:31:23+00:00",
-      "text": "🔥 Pernell Whitaker or Roy Jones Jr.: best defense of all time?\n\nOne built it on footwork, the other on reflexes. Which one would you copy? 🥊",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "empty-ring-belt",
-      "card": "BEST DEFENSE?",
-      "product": null,
-      "community": null,
-      "thread_id": "17890409013624165",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T16:02:24+00:00",
       "text": "Best knockout artist ever: Rocky Marciano, Sonny Liston, Earnie Shavers or Riddick Bowe?\n\nOne name. Raw power or perfect timing, which one makes the real finisher? ⚡",
@@ -5269,6 +5256,20 @@
       "community": "movies",
       "thread_id": "18296228854293636",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T12:31:45+00:00",
+      "text": "💪 I thought my style had zero weak spots... then the jab from the far side of the ring showed up. Which style has the most decorative guard?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STYLE WAR?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18459875851127509",
+      "reply_id": "18042694040850738"
     }
   ],
   "ghosts": [
