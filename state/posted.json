@@ -1,19 +1,6 @@
 {
-  "counter": 529,
+  "counter": 530,
   "posts": [
-    {
-      "date": "2026-12-02T15:01:54+00:00",
-      "text": "I thought boxing had the best footwork. Then I remembered capoeira: handstands, spin kicks and live music. Now try it with a jab coming back. 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "FOOTWORK?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18112666235187055",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T15:31:23+00:00",
       "text": "🔥 Pernell Whitaker or Roy Jones Jr.: best defense of all time?\n\nOne built it on footwork, the other on reflexes. Which one would you copy? 🥊",
@@ -5268,6 +5255,20 @@
       "community": null,
       "thread_id": "18138020152667246",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T12:01:52+00:00",
+      "text": "Movie knockdowns: the hero hits the canvas, hears a count and is back on his feet before the ref finishes.\n\nWhich film gets the count most wrong: Rocky, Raging Bull or Million Dollar Baby? 💪",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "COUNT TO TEN?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18296228854293636",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5395,6 +5396,11 @@
       "date": "2026-12-18T12:01:47+00:00",
       "text": "If you could add one rule to your gym, what would it be? No phones on the bags? Mandatory fist bumps? One line. 🔥",
       "thread_id": "17971732653212073"
+    },
+    {
+      "date": "2026-12-19T12:01:37+00:00",
+      "text": "What's the sound in the gym you secretly love? The bell, a glove hitting the bag, a slam ball hitting the floor? One line. 🥊",
+      "thread_id": "18402583183167875"
     }
   ],
   "started": "2026-11-24"
