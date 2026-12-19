@@ -1,19 +1,6 @@
 {
-  "counter": 543,
+  "counter": 544,
   "posts": [
-    {
-      "date": "2026-12-02T22:02:21+00:00",
-      "text": "Best trash talker: Muhammad Ali or Conor McGregor? 🥊\n\nOne pick. Does the mouth win rounds, or just the headlines? 🔥",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "emblem-gloves",
-      "card": "TRASH TALK?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18382531885240311",
-      "reply_id": "18122245214325841"
-    },
     {
       "date": "2026-12-02T22:31:35+00:00",
       "text": "🔥 Best one-take fight scene: the Oldboy hallway, the Kill Bill club or Ong-Bak's stairwell?\n\nOne pick. Which one would you rehearse for a month?",
@@ -5282,6 +5269,20 @@
       "community": null,
       "thread_id": "18108991334455370",
       "reply_id": "18149990425502005"
+    },
+    {
+      "date": "2026-12-19T19:01:38+00:00",
+      "text": "Movie fighters never gas out and never miss a breath. Who breathes the least like a real fighter: Neo in The Matrix or Ong-Bak's Ting? 🔥",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CARDIO CHECK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18083610488742988",
+      "reply_id": null
     }
   ],
   "ghosts": [
