@@ -1,19 +1,6 @@
 {
-  "counter": 532,
+  "counter": 533,
   "posts": [
-    {
-      "date": "2026-12-02T16:31:24+00:00",
-      "text": "Best training montage: fence-painting with The Karate Kid or Rocky running the steps at dawn? 🥊\n\nOne looks like chores. The other looks like a proper camp.",
-      "pillar": "movies",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "BEST MONTAGE?",
-      "product": null,
-      "community": null,
-      "thread_id": "18121295146801514",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T17:01:41+00:00",
       "text": "Some styles sell you one secret move that ends every fight, as long as you train it on a mountain for twenty years. Boxing's secret move is the jab, thrown ten thousand times until it's boring and the mirror gets bored too. 🥊\n\nWhich style sells the secret move best?",
@@ -5270,6 +5257,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18159862849539264",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T13:31:29+00:00",
+      "text": "Best knockout artist ever: George Foreman or Ernie Shavers? 🥊\n\nPick one and defend it before the bell.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "KO KINGS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18358001383281510",
       "reply_id": null
     }
   ],
