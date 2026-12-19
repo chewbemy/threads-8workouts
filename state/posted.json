@@ -1,19 +1,6 @@
 {
-  "counter": 534,
+  "counter": 535,
   "posts": [
-    {
-      "date": "2026-12-02T17:32:18+00:00",
-      "text": "🥊 Best rivalry in combat sports: Ali vs Frazier, Hagler vs Hearns, or Barrera vs Morales?\n\nOne pick. Which fight would you rewatch first, and which round sold it to you? 🔥",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "cage-grappling",
-      "card": "BEST RIVALRY?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18163082035515584",
-      "reply_id": "18439390648151726"
-    },
     {
       "date": "2026-12-02T18:01:38+00:00",
       "text": "Most stacked weight class of all time: featherweight or heavyweight? 🥊\n\nDepth of talent, or one big puncher who ends everything? Pick a division and defend it.",
@@ -5273,6 +5260,20 @@
       "community": "boxing",
       "thread_id": "18166582621496945",
       "reply_id": "18114148519908948"
+    },
+    {
+      "date": "2026-12-19T14:31:33+00:00",
+      "text": "⚡ Best Wing Chun scene: Ip Man's restaurant brawl or the Foshan street fight in Ip Man 2?\n\nOne is tight, close and over quick. The other is wider, messier and takes longer to end. Which one would you rather be stuck in?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST IP MAN?",
+      "product": null,
+      "community": null,
+      "thread_id": "18096004079687184",
+      "reply_id": null
     }
   ],
   "ghosts": [
