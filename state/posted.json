@@ -1,19 +1,6 @@
 {
-  "counter": 549,
+  "counter": 550,
   "posts": [
-    {
-      "date": "2026-12-03T13:02:25+00:00",
-      "text": "I thought boxing was the most street-proven style. Then I remembered the one whose street test is a guy in a suit falling over politely.\n\nWhich style's 'tested on the street' badge is just a claim? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "fighter-kick",
-      "card": "STREET PROOF?",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "18126029035985907",
-      "reply_id": "18120367505094220"
-    },
     {
       "date": "2026-12-03T13:31:23+00:00",
       "text": "Best female boxer of all time: Claressa Shields or Katie Taylor? 🥊\n\nName the fight that settles it.",
@@ -5288,6 +5275,20 @@
       "community": null,
       "thread_id": "17970892488224115",
       "reply_id": "18089868143367622"
+    },
+    {
+      "date": "2026-12-19T22:02:03+00:00",
+      "text": "Best comedy fight: Hot Fuzz's village showdown or Shaolin Soccer's kung fu pitch? 🔥\n\nOne is tight edits, shotguns and a village that gets louder by the second. The other is kung fu with a football. Which one would you rather be stuck in?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "COMEDY FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18118668542337687",
+      "reply_id": null
     }
   ],
   "ghosts": [
