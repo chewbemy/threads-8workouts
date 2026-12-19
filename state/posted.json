@@ -1,19 +1,6 @@
 {
-  "counter": 533,
+  "counter": 534,
   "posts": [
-    {
-      "date": "2026-12-02T17:01:41+00:00",
-      "text": "Some styles sell you one secret move that ends every fight, as long as you train it on a mountain for twenty years. Boxing's secret move is the jab, thrown ten thousand times until it's boring and the mirror gets bored too. 🥊\n\nWhich style sells the secret move best?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "judo-throw",
-      "card": "SECRET MOVE?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18180928000453755",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T17:32:18+00:00",
       "text": "🥊 Best rivalry in combat sports: Ali vs Frazier, Hagler vs Hearns, or Barrera vs Morales?\n\nOne pick. Which fight would you rewatch first, and which round sold it to you? 🔥",
@@ -5272,6 +5259,20 @@
       "community": null,
       "thread_id": "18358001383281510",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T14:01:49+00:00",
+      "text": "Johnny Lawrence or Daniel LaRusso: who wins a sparring rematch with no sensei around? 🥊\n\nOne fights on anger and one big combo. The other fights on footwork and the boring drills nobody films.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "REMATCH?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18166582621496945",
+      "reply_id": "18114148519908948"
     }
   ],
   "ghosts": [
