@@ -1,19 +1,6 @@
 {
-  "counter": 550,
+  "counter": 551,
   "posts": [
-    {
-      "date": "2026-12-03T13:31:23+00:00",
-      "text": "Best female boxer of all time: Claressa Shields or Katie Taylor? 🥊\n\nName the fight that settles it.",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "GOAT DEBATE",
-      "product": null,
-      "community": null,
-      "thread_id": "17975746908076784",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T14:01:36+00:00",
       "text": "⚡ Striker or grappler: who wins a fight with no rules and no referee?\n\nOne gets hit a lot. The other gets stuck a lot. Which one are you training to survive?",
@@ -5288,6 +5275,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18118668542337687",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-19T22:31:42+00:00",
+      "text": "Most unrealistic movie spinning kick: Bruce Lee in Enter the Dragon or Jackie Chan in Drunken Master? 💪\n\nOne turns the whole body into a wheel. The other turns his back on the other guy mid-fight. Which one would you never try in a live round?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SPIN KICK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18081707480591673",
       "reply_id": null
     }
   ],
