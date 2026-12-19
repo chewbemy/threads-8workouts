@@ -1,19 +1,6 @@
 {
-  "counter": 540,
+  "counter": 541,
   "posts": [
-    {
-      "date": "2026-12-02T20:32:07+00:00",
-      "text": "Long take or fast cuts: which movie fight feels more real? ⚡\n\nOne shows the footwork and the spacing. The other hides every missed step.",
-      "pillar": "movies",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "uppercut-ring",
-      "card": "LONG TAKE?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18119406529833112",
-      "reply_id": "18123831410055957"
-    },
     {
       "date": "2026-12-02T21:01:40+00:00",
       "text": "I thought grappling had the most realistic ground game. Then I remembered the style where the attacker always stops after one polite warning. Nobody has ever filmed it, though. 🥊\n\nDefend your style.",
@@ -5279,6 +5266,20 @@
       "community": "boxing",
       "thread_id": "18138142567806462",
       "reply_id": "17953201326368905"
+    },
+    {
+      "date": "2026-12-19T17:31:45+00:00",
+      "text": "Rama from The Raid or John Wick: who wins a tight apartment-block scrap? ⚡\n\nOne is elbows, knees and no spare breath. The other is one clean hit and a quiet exit.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TIGHT SPACE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18021112700970907",
+      "reply_id": null
     }
   ],
   "ghosts": [
