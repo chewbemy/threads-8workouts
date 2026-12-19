@@ -1,19 +1,6 @@
 {
-  "counter": 539,
+  "counter": 540,
   "posts": [
-    {
-      "date": "2026-12-02T20:01:35+00:00",
-      "text": "Best boxer of all time: Sugar Ray Robinson, Muhammad Ali or Floyd Mayweather? 🥊\n\nOne pick. Defend it with one fight, not a highlight reel. 🔥",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "heavy-bag",
-      "card": "BEST BOXER?",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18100577378690310",
-      "reply_id": null
-    },
     {
       "date": "2026-12-02T20:32:07+00:00",
       "text": "Long take or fast cuts: which movie fight feels more real? ⚡\n\nOne shows the footwork and the spacing. The other hides every missed step.",
@@ -5278,6 +5265,20 @@
       "community": null,
       "thread_id": "18040545104910273",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-19T17:01:45+00:00",
+      "text": "Best movie fighter who trained hardest off-screen: Clubber Lang from Rocky III or Billy Hope from Southpaw? 🥊",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO TRAINS?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18138142567806462",
+      "reply_id": "17953201326368905"
     }
   ],
   "ghosts": [
