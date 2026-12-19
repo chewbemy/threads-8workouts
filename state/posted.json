@@ -1,19 +1,6 @@
 {
-  "counter": 552,
+  "counter": 553,
   "posts": [
-    {
-      "date": "2026-12-03T14:32:07+00:00",
-      "text": "Best movie fight: Ip Man's kitchen brawl, Warrior's cage final, or Kickboxer's last bout? 🥊\n\nWhich one makes you check your footwork?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "heavy-bag",
-      "card": "BEST SCENE?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18122363690076321",
-      "reply_id": "18137255761741038"
-    },
     {
       "date": "2026-12-03T15:01:36+00:00",
       "text": "Every style swears it wins a street fight. Boxing: 'I'm the pure one.' Grapplers: 'I'm the practical one.' The guy with the van sticker: 'I'm the spiritual one.' 🔥\n\nWhich style has the biggest gap between the claim and the mat? Defend yours.",
@@ -5291,6 +5278,20 @@
       "community": "boxing",
       "thread_id": "17964177069272849",
       "reply_id": "18444755497183693"
+    },
+    {
+      "date": "2026-12-19T23:31:28+00:00",
+      "text": "Bring one back for one more fight: Clubber Lang or Ivan Drago? 💪\n\nOne was hungry, loud and all pressure with no patience. The other was a wall of muscle with one big right hand and nothing to say. Which one would you rather train to beat?",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BRING BACK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18115657934292113",
+      "reply_id": null
     }
   ],
   "ghosts": [
