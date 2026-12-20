@@ -1,19 +1,6 @@
 {
-  "counter": 564,
+  "counter": 565,
   "posts": [
-    {
-      "date": "2026-12-03T20:32:12+00:00",
-      "text": "Best fight choreography in film: The Matrix or Crouching Tiger? 🥊\n\nOne flies on wires. The other keeps its feet on the ground. Which one would you rather train from?",
-      "pillar": "movies",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "heavy-bag",
-      "card": "WIRES OR REAL?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18180266239453286",
-      "reply_id": "17995048223862201"
-    },
     {
       "date": "2026-12-03T21:01:37+00:00",
       "text": "I thought kicks were the hardest part of Muay Thai. Then I remembered the style where week one is bowing, week two is bowing properly, and sparring is 'advanced' somewhere around the next decade. ⚡\n\nNobody gets hit in the first lesson, but everybody gets plenty of practice saying hello.\n\nWhich style makes you bow more than you punch? Defend it. 🥊",
@@ -5303,6 +5290,20 @@
       "community": "boxing",
       "thread_id": "18075443300507667",
       "reply_id": "18039850499666203"
+    },
+    {
+      "date": "2026-12-20T18:01:34+00:00",
+      "text": "Which movie gets the headbutt most wrong: Fight Club or Lethal Weapon? 🥊\n\nOne has a skull that bounces back for the next scene. Which one would your coach roast first?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "HEADBUTT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18201529720402970",
+      "reply_id": null
     }
   ],
   "ghosts": [
