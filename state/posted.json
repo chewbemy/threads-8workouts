@@ -1,19 +1,6 @@
 {
-  "counter": 556,
+  "counter": 557,
   "posts": [
-    {
-      "date": "2026-12-03T16:31:23+00:00",
-      "text": "Best movie fight: Jackie Chan's ladder brawl or the Game of Death mirror hall? 🥊\n\nOne is all props and timing. The other is pure footwork and nerve. Which one would you drill first? ⚡",
-      "pillar": "movies",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "emblem-gloves",
-      "card": "BEST FIGHT?",
-      "product": null,
-      "community": null,
-      "thread_id": "18078844454735870",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T17:01:39+00:00",
       "text": "I thought the pressure-point master had the most dangerous hands. Then I remembered the secret tap that drops a man every time, as long as he stands still and waits politely for it. Funny how the attacker in the demo never moves.\n\nDefend your secret touch. ⚡",
@@ -5294,6 +5281,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18431445847158523",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T13:31:46+00:00",
+      "text": "Best elevator fight: Drive's lift stomp or Léon's apartment? ⚡\n\nOne is fast, ugly and over before you blink. The other is tense, cramped and a scramble that drags on. Which one would you rather be trapped in?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TIGHT SPACE?",
+      "product": null,
+      "community": null,
+      "thread_id": "17993809652875299",
       "reply_id": null
     }
   ],
