@@ -1,19 +1,6 @@
 {
-  "counter": 573,
+  "counter": 574,
   "posts": [
-    {
-      "date": "2026-12-04T13:02:27+00:00",
-      "text": "I thought kickboxers had the best cardio. Then I remembered the style where the hardest drill is holding a horse stance while someone explains the flow of energy. Very calm. Very still. Zero sweat, plenty of philosophy.\n\nWhich style's warm-up lasts longer than the actual training? 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "touch-gloves",
-      "card": "CARDIO CLAIM?",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "18130987286483738",
-      "reply_id": "18123602185994097"
-    },
     {
       "date": "2026-12-04T13:31:21+00:00",
       "text": "One more fight. One legend. Prime version, no farewell tour.\n\nSugar Ray Robinson, Muhammad Ali, Marvin Hagler or Manny Pacquiao?\n\nName the opponent you'd book for them. 💪",
@@ -5312,6 +5299,20 @@
       "community": null,
       "thread_id": "18123357890004050",
       "reply_id": "18203741908386403"
+    },
+    {
+      "date": "2026-12-20T22:31:26+00:00",
+      "text": "Karate says its strikes are too deadly for sparring. Muay Thai just wants to see your shins first. 🥊\n\nWhich style's 'too dangerous for the ring' line has never met a decent pair of shin pads?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TOO DEADLY?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18663703309065142",
+      "reply_id": null
     }
   ],
   "ghosts": [
