@@ -1,19 +1,6 @@
 {
-  "counter": 567,
+  "counter": 568,
   "posts": [
-    {
-      "date": "2026-12-03T22:02:21+00:00",
-      "text": "Mitts or sparring: which one teaches you more in a month? 🥊\n\nOne gives you rounds you control. The other gives you rounds you don't.",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "empty-ring-belt",
-      "card": "PADS OR BAGS?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18126942238940904",
-      "reply_id": "18121472480097474"
-    },
     {
       "date": "2026-12-03T22:31:25+00:00",
       "text": "Best movie villain fighter: Chong Li, Oddjob or Bane? 🥊\n\nOne pick. Who would you least want across the sparring mat?",
@@ -5306,6 +5293,20 @@
       "community": null,
       "thread_id": "18198283600404019",
       "reply_id": "18117088165886389"
+    },
+    {
+      "date": "2026-12-20T19:31:28+00:00",
+      "text": "Bring one back for one more fight: Sugar Ray Robinson or Henry Armstrong? 🥊\n\nIf one of them had to take on Rocky in the final round of the first film, who lasts longer on the feet?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE MORE ROUND",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17917909128483596",
+      "reply_id": null
     }
   ],
   "ghosts": [
