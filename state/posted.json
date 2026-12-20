@@ -1,19 +1,6 @@
 {
-  "counter": 561,
+  "counter": 562,
   "posts": [
-    {
-      "date": "2026-12-03T19:02:25+00:00",
-      "text": "Some schools hand out belts like loyalty cards: twelve colours, glitter on the certificate, sparring that's 'light touch only'. ⚡\n\nBoxing's belt is a wet towel, a bell, and a coach yelling 'again' until your jab is honest.\n\nWhich style has the prettiest belt collection? Defend it. 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "fighter-kick",
-      "card": "BELT CHECK?",
-      "product": "desk_defense_free",
-      "community": "mma",
-      "thread_id": "18029673401876363",
-      "reply_id": "18082522244597076"
-    },
     {
       "date": "2026-12-03T19:31:26+00:00",
       "text": "Best middleweight of all time: Sugar Ray Robinson or Carlos Monzon? 💪\n\nFlash and footwork, or pressure and patience. Pick one.",
@@ -5300,6 +5287,20 @@
       "community": null,
       "thread_id": "18354369880248441",
       "reply_id": "18125987963051977"
+    },
+    {
+      "date": "2026-12-20T16:31:26+00:00",
+      "text": "Best jab ever: Larry Holmes or Wladimir Klitschko? 🥊\n\nWhich one would you rather copy in the mirror first?",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST JAB?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17914283631668956",
+      "reply_id": null
     }
   ],
   "ghosts": [
