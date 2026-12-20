@@ -1,19 +1,6 @@
 {
-  "counter": 560,
+  "counter": 561,
   "posts": [
-    {
-      "date": "2026-12-03T18:31:36+00:00",
-      "text": "Which movie got you into a gym first: The Karate Kid, Rocky or Bloodsport? 🥊\n\nHonest answer: the mirror or the bag?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "GYM FIRST?",
-      "product": null,
-      "community": null,
-      "thread_id": "18442461604180071",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T19:02:25+00:00",
       "text": "Some schools hand out belts like loyalty cards: twelve colours, glitter on the certificate, sparring that's 'light touch only'. ⚡\n\nBoxing's belt is a wet towel, a bell, and a coach yelling 'again' until your jab is honest.\n\nWhich style has the prettiest belt collection? Defend it. 🥊",
@@ -5299,6 +5286,20 @@
       "community": "movies",
       "thread_id": "18184069048384800",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T15:43:25+00:00",
+      "text": "Best champion of the 80s: Mike Tyson or Thomas Hearns? 🥊\n\nOne came forward like a freight train. The other stayed long, tall and sharp on the jab. Which one owns the decade?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST DECADE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18354369880248441",
+      "reply_id": "18125987963051977"
     }
   ],
   "ghosts": [
