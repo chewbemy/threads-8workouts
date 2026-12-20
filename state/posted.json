@@ -1,19 +1,6 @@
 {
-  "counter": 557,
+  "counter": 558,
   "posts": [
-    {
-      "date": "2026-12-03T17:01:39+00:00",
-      "text": "I thought the pressure-point master had the most dangerous hands. Then I remembered the secret tap that drops a man every time, as long as he stands still and waits politely for it. Funny how the attacker in the demo never moves.\n\nDefend your secret touch. ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "SECRET TOUCH?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18019990982973937",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T17:32:04+00:00",
       "text": "Best body puncher of all time: Julio Cesar Chavez, Marvin Hagler or Gennady Golovkin? 🥊\n\nOne pick. Who would you least want working your ribs?",
@@ -5296,6 +5283,20 @@
       "community": null,
       "thread_id": "17993809652875299",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T14:01:40+00:00",
+      "text": "Movie fighters drop their hands to sell a big shot and somehow never get hit back. Which film gets the guard most wrong: Snatch, Commando or Taken? 💪",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GUARD CHECK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18388852570240566",
+      "reply_id": "18105064025389065"
     }
   ],
   "ghosts": [
