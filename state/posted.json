@@ -1,19 +1,6 @@
 {
-  "counter": 566,
+  "counter": 567,
   "posts": [
-    {
-      "date": "2026-12-03T21:31:24+00:00",
-      "text": "Which legend would make the best sparring partner: Sugar Ray Robinson, Mike Tyson or Bruce Lee? 🥊",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "BEST SPARRING?",
-      "product": null,
-      "community": null,
-      "thread_id": "17998952232078840",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T22:02:21+00:00",
       "text": "Mitts or sparring: which one teaches you more in a month? 🥊\n\nOne gives you rounds you control. The other gives you rounds you don't.",
@@ -5305,6 +5292,20 @@
       "community": "movies",
       "thread_id": "18347417470274075",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T19:01:46+00:00",
+      "text": "No-touch throws work great when your partner agrees to fall. Try it on someone already swinging. Which style has the most obliging partners? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO FALLS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18198283600404019",
+      "reply_id": "18117088165886389"
     }
   ],
   "ghosts": [
