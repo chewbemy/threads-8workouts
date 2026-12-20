@@ -1,19 +1,6 @@
 {
-  "counter": 554,
+  "counter": 555,
   "posts": [
-    {
-      "date": "2026-12-03T15:31:29+00:00",
-      "text": "Joe Frazier or George Foreman: who had the scarier left hook? 🥊\n\nPick one and name the round that sold you on it.",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "LEFT HOOK?",
-      "product": null,
-      "community": null,
-      "thread_id": "18040319387893904",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T16:02:24+00:00",
       "text": "Best chin in combat sports: Joe Louis, Gene Tunney or Chuck Wepner? 🥊\n\nOne pick. Which one would you bet your last tooth on?",
@@ -5293,6 +5280,20 @@
       "community": "movies",
       "thread_id": "18192915703422160",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T12:31:43+00:00",
+      "text": "⚡ Best southpaw ever: Marvin Hagler or Manny Pacquiao?\n\nOne stalked from a crouch. The other moved on angles.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SOUTHPAW?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18037008146884011",
+      "reply_id": "18049996505833596"
     }
   ],
   "ghosts": [
