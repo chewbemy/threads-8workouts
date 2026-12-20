@@ -1,19 +1,6 @@
 {
-  "counter": 558,
+  "counter": 559,
   "posts": [
-    {
-      "date": "2026-12-03T17:32:04+00:00",
-      "text": "Best body puncher of all time: Julio Cesar Chavez, Marvin Hagler or Gennady Golovkin? 🥊\n\nOne pick. Who would you least want working your ribs?",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "judo-throw",
-      "card": "BODY SHOT?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18375728743246814",
-      "reply_id": "18123730037065412"
-    },
     {
       "date": "2026-12-03T18:01:37+00:00",
       "text": "⚡ Best counterpuncher ever: Willie Pep or Floyd Mayweather?\n\nSame idea, different tools. Which one would you rewind on tape first?",
@@ -5297,6 +5284,20 @@
       "community": "boxing",
       "thread_id": "18388852570240566",
       "reply_id": "18105064025389065"
+    },
+    {
+      "date": "2026-12-20T14:31:43+00:00",
+      "text": "🔥 I thought clinch work was the hardest thing to drill... then I rolled with a grappler who treats the clinch like a warm-up. Which style's clinch do you dread most?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CLINCH WARS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18136453771832127",
+      "reply_id": null
     }
   ],
   "ghosts": [
