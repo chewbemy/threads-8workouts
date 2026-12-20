@@ -1,19 +1,6 @@
 {
-  "counter": 555,
+  "counter": 556,
   "posts": [
-    {
-      "date": "2026-12-03T16:02:24+00:00",
-      "text": "Best chin in combat sports: Joe Louis, Gene Tunney or Chuck Wepner? 🥊\n\nOne pick. Which one would you bet your last tooth on?",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "empty-ring-belt",
-      "card": "BEST CHIN?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18138342166670124",
-      "reply_id": "18157288501550359"
-    },
     {
       "date": "2026-12-03T16:31:23+00:00",
       "text": "Best movie fight: Jackie Chan's ladder brawl or the Game of Death mirror hall? 🥊\n\nOne is all props and timing. The other is pure footwork and nerve. Which one would you drill first? ⚡",
@@ -5294,6 +5281,20 @@
       "community": null,
       "thread_id": "18037008146884011",
       "reply_id": "18049996505833596"
+    },
+    {
+      "date": "2026-12-20T13:01:39+00:00",
+      "text": "Best one-take fight: Oldboy's corridor or Fist of Legend's dojo scrap? 🥊\n\nWhich one would you rather rehearse for three months?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE TAKE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18431445847158523",
+      "reply_id": null
     }
   ],
   "ghosts": [
