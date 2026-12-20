@@ -1,19 +1,6 @@
 {
-  "counter": 574,
+  "counter": 575,
   "posts": [
-    {
-      "date": "2026-12-04T13:31:21+00:00",
-      "text": "One more fight. One legend. Prime version, no farewell tour.\n\nSugar Ray Robinson, Muhammad Ali, Marvin Hagler or Manny Pacquiao?\n\nName the opponent you'd book for them. 💪",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "fighter-kick",
-      "card": "RUN IT BACK",
-      "product": null,
-      "community": null,
-      "thread_id": "18117444071169457",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T14:01:33+00:00",
       "text": "Best jab of all time: Larry Holmes or Wladimir Klitschko? ⚡\n\nOne feels like a steady rope you can't cut. The other feels like a ladder you climb one rung at a time.\n\nWhich one would you rather train to beat?",
@@ -5312,6 +5299,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18663703309065142",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T23:01:40+00:00",
+      "text": "⚡ Best welterweight of the 80s: Roberto Duran or Sugar Ray Leonard?\n\nOne fought on pure grit and never stopped walking forward. The other ran on speed and footwork that made people chase him. Who would you rather study on tape first?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "80S KING?",
+      "product": null,
+      "community": null,
+      "thread_id": "18403093909160356",
       "reply_id": null
     }
   ],
