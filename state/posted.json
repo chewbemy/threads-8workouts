@@ -1,19 +1,6 @@
 {
-  "counter": 569,
+  "counter": 570,
   "posts": [
-    {
-      "date": "2026-12-03T23:01:37+00:00",
-      "text": "Some schools say perfect forms make you untouchable. Lovely theory. Then the partner steps left, and your form is still standing in the middle of the room, waiting for a bow. ⚡\n\nWhich style looks best from the front row and worst from the ring?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "FORM OR FIGHT?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18608149657069764",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T23:32:14+00:00",
       "text": "Joe Louis or Jack Dempsey: whose gym would have been harder to survive?\n\nDifferent eras, different gloves, same question. Who would have made it through the first month of sparring? 🥊",
@@ -5308,6 +5295,20 @@
       "community": null,
       "thread_id": "18221179753359576",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T20:31:26+00:00",
+      "text": "Best wire-fu duel: Crouching Tiger's bamboo forest or Hero's lake fight? ⚡\n\nWhich one would you rather try on a balance board first?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BAMBOO OR LAKE",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18020309675987087",
+      "reply_id": "18424906381085957"
     }
   ],
   "ghosts": [
