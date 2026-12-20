@@ -1,19 +1,6 @@
 {
-  "counter": 568,
+  "counter": 569,
   "posts": [
-    {
-      "date": "2026-12-03T22:31:25+00:00",
-      "text": "Best movie villain fighter: Chong Li, Oddjob or Bane? 🥊\n\nOne pick. Who would you least want across the sparring mat?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "emblem-gloves",
-      "card": "BEST VILLAIN?",
-      "product": null,
-      "community": null,
-      "thread_id": "18193209100412228",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T23:01:37+00:00",
       "text": "Some schools say perfect forms make you untouchable. Lovely theory. Then the partner steps left, and your form is still standing in the middle of the room, waiting for a bow. ⚡\n\nWhich style looks best from the front row and worst from the ring?",
@@ -5306,6 +5293,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17917909128483596",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T20:01:41+00:00",
+      "text": "Best trash talker: Conor McGregor or Floyd Mayweather? 🔥\n\nOne built the hype with loud punchlines. The other went cold and quiet.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TRASH TALK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18221179753359576",
       "reply_id": null
     }
   ],
