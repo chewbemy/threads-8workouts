@@ -1,19 +1,6 @@
 {
-  "counter": 562,
+  "counter": 563,
   "posts": [
-    {
-      "date": "2026-12-03T19:31:26+00:00",
-      "text": "Best middleweight of all time: Sugar Ray Robinson or Carlos Monzon? 💪\n\nFlash and footwork, or pressure and patience. Pick one.",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "MIDDLE KING?",
-      "product": null,
-      "community": null,
-      "thread_id": "18150315658586432",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T20:01:36+00:00",
       "text": "Toughest era in boxing: the 1920s or the 1980s? 🥊\n\nPick a decade and defend it. Which one would have chewed you up first?",
@@ -5300,6 +5287,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17914283631668956",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-20T17:01:36+00:00",
+      "text": "Best training montage: The Karate Kid's fence painting or Bloodsport's jungle grind? 💪\n\nWhich one would you actually survive a full week of?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST MONTAGE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18143285212652564",
       "reply_id": null
     }
   ],
