@@ -1,19 +1,6 @@
 {
-  "counter": 575,
+  "counter": 576,
   "posts": [
-    {
-      "date": "2026-12-04T14:01:33+00:00",
-      "text": "Best jab of all time: Larry Holmes or Wladimir Klitschko? ⚡\n\nOne feels like a steady rope you can't cut. The other feels like a ladder you climb one rung at a time.\n\nWhich one would you rather train to beat?",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "BEST JAB?",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18117409481272218",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T14:32:08+00:00",
       "text": "Best training montage: Rocky IV's snow sprints or Cobra Kai's dojo drills? 🥊\n\nWhich one would actually make you faster by Friday?",
@@ -5314,6 +5301,20 @@
       "community": null,
       "thread_id": "18403093909160356",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T23:31:39+00:00",
+      "text": "Best defence ever: Pernell Whitaker or Willie Pep? 🥊\n\nOne rolled with shots like a tailor. The other made you miss before you even committed. Who would you study on tape first?",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST DEFENCE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17920686471556325",
+      "reply_id": "18063057425571110"
     }
   ],
   "ghosts": [
