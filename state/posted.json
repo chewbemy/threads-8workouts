@@ -1,19 +1,6 @@
 {
-  "counter": 572,
+  "counter": 573,
   "posts": [
-    {
-      "date": "2026-12-04T12:31:23+00:00",
-      "text": "Best movie sparring session: Rocky's meat locker or Fight Club's basement? 🥊\n\nOne has a coach yelling at the right moments. The other has a lot of bad decisions.",
-      "pillar": "movies",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "cage-grappling",
-      "card": "GYM OR CELLAR?",
-      "product": null,
-      "community": null,
-      "thread_id": "18123914822045459",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T13:02:27+00:00",
       "text": "I thought kickboxers had the best cardio. Then I remembered the style where the hardest drill is holding a horse stance while someone explains the flow of energy. Very calm. Very still. Zero sweat, plenty of philosophy.\n\nWhich style's warm-up lasts longer than the actual training? 🔥",
@@ -5311,6 +5298,20 @@
       "community": "movies",
       "thread_id": "18128165525516952",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T22:01:45+00:00",
+      "text": "🔥 Max Rockatansky or Furiosa: who wins a fuel-tanker scrap with one hand on the wheel?\n\nOne is scrappy, low and survival-first, happy to fight dirty with whatever is in reach. The other is cold, tactical and never wastes a move. Which one would you rather be stuck with in a tight space?",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18123357890004050",
+      "reply_id": "18203741908386403"
     }
   ],
   "ghosts": [
