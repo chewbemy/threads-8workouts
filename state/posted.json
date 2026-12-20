@@ -1,19 +1,6 @@
 {
-  "counter": 570,
+  "counter": 571,
   "posts": [
-    {
-      "date": "2026-12-03T23:32:14+00:00",
-      "text": "Joe Louis or Jack Dempsey: whose gym would have been harder to survive?\n\nDifferent eras, different gloves, same question. Who would have made it through the first month of sparring? 🥊",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "judo-throw",
-      "card": "GYM OR GLORY?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17986173789139480",
-      "reply_id": "17890897077690482"
-    },
     {
       "date": "2026-12-04T12:01:54+00:00",
       "text": "🔥 Best ring walkout ever: Muhammad Ali's shuffle, Mike Tyson's cold stare or Sugar Ray Leonard's dancing entrance?\n\nOne pick. Which entrance would you rather make on a bad night?",
@@ -5309,6 +5296,20 @@
       "community": "boxing",
       "thread_id": "18020309675987087",
       "reply_id": "18424906381085957"
+    },
+    {
+      "date": "2026-12-20T21:01:38+00:00",
+      "text": "Best final fight: Enter the Dragon's island showdown or Fist of Fury's dojo brawl? 🔥\n\nOne is a fortress, a crowd of henchmen and a long walk to the end. The other is one dojo, one door and a lot of pride. Which one has the better final round?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FINAL FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "17918514309592714",
+      "reply_id": null
     }
   ],
   "ghosts": [
