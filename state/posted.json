@@ -1,19 +1,6 @@
 {
-  "counter": 563,
+  "counter": 564,
   "posts": [
-    {
-      "date": "2026-12-03T20:01:36+00:00",
-      "text": "Toughest era in boxing: the 1920s or the 1980s? 🥊\n\nPick a decade and defend it. Which one would have chewed you up first?",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "TOUGHEST ERA?",
-      "product": null,
-      "community": "boxing",
-      "thread_id": "18114042494189973",
-      "reply_id": null
-    },
     {
       "date": "2026-12-03T20:32:12+00:00",
       "text": "Best fight choreography in film: The Matrix or Crouching Tiger? 🥊\n\nOne flies on wires. The other keeps its feet on the ground. Which one would you rather train from?",
@@ -5302,6 +5289,20 @@
       "community": null,
       "thread_id": "18143285212652564",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-20T17:31:27+00:00",
+      "text": "Best final fight in anime: Goku vs Frieza on Namek or Yusuke vs Toguro? ⚡\n\nOne is power, big energy blasts and a planet that breaks apart. The other is two tired fighters trading ugly, close-range hits until somebody can't stand up.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ANIME FINAL?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18075443300507667",
+      "reply_id": "18039850499666203"
     }
   ],
   "ghosts": [
