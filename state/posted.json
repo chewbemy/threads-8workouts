@@ -1,19 +1,6 @@
 {
-  "counter": 596,
+  "counter": 597,
   "posts": [
-    {
-      "date": "2026-12-05T12:31:29+00:00",
-      "text": "Po from Kung Fu Panda or Hit-Girl from Kick-Ass: who wins a sparring round? 🥊\n\nOne trains on noodles and bounce. The other trains on pure nerve and no sleep.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "judo-throw",
-      "card": "WHO WINS?",
-      "product": null,
-      "community": null,
-      "thread_id": "17895746139618817",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T13:02:12+00:00",
       "text": "Best movie corner man: Mickey Goldmill or Mr Miyagi? 🥊\n\nOne shouts. One makes you sand the floor. Which one gets you through round ten?",
@@ -5335,6 +5322,20 @@
       "community": "movies",
       "thread_id": "18434868961148231",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T22:01:44+00:00",
+      "text": "Best heavyweight of the 70s: Muhammad Ali or George Foreman? 🥊\n\nOne moved like a dancer and made you miss all night. The other stood in the middle and leaned on people until they fell over. Which one would you rather train for a full camp?",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "70S KINGS?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18123488285470488",
+      "reply_id": "18100046270185832"
     }
   ],
   "ghosts": [
