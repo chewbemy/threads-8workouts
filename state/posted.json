@@ -1,19 +1,6 @@
 {
-  "counter": 576,
+  "counter": 577,
   "posts": [
-    {
-      "date": "2026-12-04T14:32:08+00:00",
-      "text": "Best training montage: Rocky IV's snow sprints or Cobra Kai's dojo drills? 🥊\n\nWhich one would actually make you faster by Friday?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "kickboxers-ring",
-      "card": "BEST MONTAGE?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18116195114133602",
-      "reply_id": "18190935016419169"
-    },
     {
       "date": "2026-12-04T15:01:37+00:00",
       "text": "Flying kicks look unbeatable on a poster. Then you find the dojo that practises them on a foam cushion, which has never blocked, moved or complained. Beautiful height. Zero opposition. 🔥\n\nWhich style's flying kick has only ever met padding? Defend it.",
@@ -5315,6 +5302,20 @@
       "community": "boxing",
       "thread_id": "17920686471556325",
       "reply_id": "18063057425571110"
+    },
+    {
+      "date": "2026-12-21T12:01:58+00:00",
+      "text": "Best hallway brawl: Kill Bill's Crazy 88 or Dragon Inn's inn fight? 🥊\n\nWhich one would you rather be stuck in with nowhere to back up?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "HALLWAY FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18124413859754118",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5452,6 +5453,11 @@
       "date": "2026-12-20T12:02:02+00:00",
       "text": "Last thought before the first bell rings? Breathe, guard up, or something you'd never say out loud? One line, be honest. ⚡",
       "thread_id": "18118521293164574"
+    },
+    {
+      "date": "2026-12-21T12:01:42+00:00",
+      "text": "Ice bath or hot shower after a hard session? Be honest, nobody's filming. 💪",
+      "thread_id": "18125046644517592"
     }
   ],
   "started": "2026-11-24"
