@@ -1,19 +1,6 @@
 {
-  "counter": 580,
+  "counter": 581,
   "posts": [
-    {
-      "date": "2026-12-04T16:31:22+00:00",
-      "text": "Best anime fight: Dragon Ball's Cell Games or Attack on Titan's rooftop? 💪\n\nOne is long-range kicks and big energy. The other is tight, fast and hard to follow. Which one would you pause on first?",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "empty-ring-belt",
-      "card": "ANIME FIGHT?",
-      "product": null,
-      "community": null,
-      "thread_id": "18060069704807936",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T17:01:34+00:00",
       "text": "Which movie fighter would gas out first in a real three-minute amateur round? Rocky after the stairs, Neo after the lobby, or the hero of a one-take hallway fight? 🥊",
@@ -5318,6 +5305,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18018256310760720",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T14:01:46+00:00",
+      "text": "I thought my style was the most practical one... then I remembered the sparring partner who walks straight through the plan.\n\nEvery style has a story about the street. Then the street shows up with a bin lid and zero interest in your footwork.\n\nWhich style's 'street-proof' claim has never met a bin lid? ⚡",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STYLE WARS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18139803908509244",
       "reply_id": null
     }
   ],
