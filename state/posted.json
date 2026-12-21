@@ -1,19 +1,6 @@
 {
-  "counter": 578,
+  "counter": 579,
   "posts": [
-    {
-      "date": "2026-12-04T15:31:24+00:00",
-      "text": "⚡ Roberto Duran or Henry Armstrong: who was the better all-round lightweight?\n\nOne pressure, one pace. Which would you rather spar in round one?",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "uppercut-ring",
-      "card": "PICK A KING",
-      "product": null,
-      "community": null,
-      "thread_id": "18119817217839974",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T16:02:24+00:00",
       "text": "⚡ Best defensive fighter ever: Pernell Whitaker or Roy Jones Jr.?\n\nOne pick. Which one would you least want to find with a clean punch?",
@@ -5317,6 +5304,20 @@
       "community": "movies",
       "thread_id": "18612248569070516",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T13:01:59+00:00",
+      "text": "Which movie got grappling most right: Warrior or Ip Man? 🥊\n\nOne has real wrestling pressure, sweat and tired hands. The other has the hero wing chunning his way out of a crowd. Which one would you rather survive on the mat?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GRAPPLE CHECK?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18144991876623545",
+      "reply_id": "18009431397039391"
     }
   ],
   "ghosts": [
