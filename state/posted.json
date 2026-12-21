@@ -1,19 +1,6 @@
 {
-  "counter": 579,
+  "counter": 580,
   "posts": [
-    {
-      "date": "2026-12-04T16:02:24+00:00",
-      "text": "⚡ Best defensive fighter ever: Pernell Whitaker or Roy Jones Jr.?\n\nOne pick. Which one would you least want to find with a clean punch?",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "karate-vs-boxer",
-      "card": "BEST DEFENCE?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18166536901453617",
-      "reply_id": "18016829909767168"
-    },
     {
       "date": "2026-12-04T16:31:22+00:00",
       "text": "Best anime fight: Dragon Ball's Cell Games or Attack on Titan's rooftop? 💪\n\nOne is long-range kicks and big energy. The other is tight, fast and hard to follow. Which one would you pause on first?",
@@ -5318,6 +5305,20 @@
       "community": null,
       "thread_id": "18144991876623545",
       "reply_id": "18009431397039391"
+    },
+    {
+      "date": "2026-12-21T13:31:40+00:00",
+      "text": "Po from Kung Fu Panda or Snake Eyes from G.I. Joe: who wins a rooftop scrap with no words? 🔥\n\nOne bounces, eats mid-fight and hits harder than he looks. The other says nothing, wastes no step and never lets you see the next move.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ROOFTOP FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18018256310760720",
+      "reply_id": null
     }
   ],
   "ghosts": [
