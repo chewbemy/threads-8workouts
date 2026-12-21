@@ -1,19 +1,6 @@
 {
-  "counter": 586,
+  "counter": 587,
   "posts": [
-    {
-      "date": "2026-12-04T19:31:20+00:00",
-      "text": "Best head movement ever: Floyd Mayweather or Naseem Hamed? 🥊\n\nSlip, roll or sit-back: whose version survives a live round?",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "fighter-kick",
-      "card": "HEAD MOVEMENT?",
-      "product": null,
-      "community": null,
-      "thread_id": "17981298087136665",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T20:01:31+00:00",
       "text": "Best hallway fight: Oldboy's corridor or The Raid's stairwell? 🔥\n\nOne is a hammer in a narrow hall. The other is a building that refuses to end.",
@@ -5324,6 +5311,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18120240314328712",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T17:01:46+00:00",
+      "text": "Ong-Bak's Ting or John Rambo in First Blood: who wins a forest-road brawl with no weapons? ⚡\n\nOne fights with elbows, knees and a temple floor that never stops getting in the way. The other just takes the hits and keeps walking.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18111377804342615",
       "reply_id": null
     }
   ],
