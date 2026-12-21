@@ -1,19 +1,6 @@
 {
-  "counter": 585,
+  "counter": 586,
   "posts": [
-    {
-      "date": "2026-12-04T19:02:32+00:00",
-      "text": "Best rivalry in boxing: Arturo Gatti vs Micky Ward, or Marvin Hagler vs Thomas Hearns? 🥊\n\nTwo rivalries, two kinds of pressure. Which one would you study before a week of sparring?",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "touch-gloves",
-      "card": "RIVALRY PICK?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17976058125188409",
-      "reply_id": "18013196814006923"
-    },
     {
       "date": "2026-12-04T19:31:20+00:00",
       "text": "Best head movement ever: Floyd Mayweather or Naseem Hamed? 🥊\n\nSlip, roll or sit-back: whose version survives a live round?",
@@ -5324,6 +5311,20 @@
       "community": null,
       "thread_id": "17970781436984207",
       "reply_id": "18196840939413304"
+    },
+    {
+      "date": "2026-12-21T16:31:30+00:00",
+      "text": "Which movie fighter survives a full round in a real amateur ring: Rocky Balboa or John Wick? 💪",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "AMATEUR TEST?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18120240314328712",
+      "reply_id": null
     }
   ],
   "ghosts": [
