@@ -1,19 +1,6 @@
 {
-  "counter": 594,
+  "counter": 595,
   "posts": [
-    {
-      "date": "2026-12-04T23:32:03+00:00",
-      "text": "💪 Best combination puncher ever: Aaron Pryor or Emile Griffith?\n\nOne lives on fast bursts. The other builds rounds like a slow ratchet. Which one would you rather trade with in round one?",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "ring-sparring",
-      "card": "BEST COMBOS?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18145028902711962",
-      "reply_id": "17972469768237812"
-    },
     {
       "date": "2026-12-05T12:01:58+00:00",
       "text": "Which movie villain is still explaining the plan when the first jab lands: the cat-stroking boss, the laser-lair genius or the metal-hand henchman? ⚡",
@@ -5333,6 +5320,20 @@
       "community": "boxing",
       "thread_id": "17883143925562668",
       "reply_id": "17997923754074123"
+    },
+    {
+      "date": "2026-12-21T21:01:45+00:00",
+      "text": "I thought the slow styles were the ultimate self-defence... then I tried to hold a horse stance for ninety seconds.\n\nWhich style's flow-and-yield pitch has never met a shove in a car park? 💪",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SLOW OR FAST?",
+      "product": null,
+      "community": null,
+      "thread_id": "18148252942617336",
+      "reply_id": null
     }
   ],
   "ghosts": [
