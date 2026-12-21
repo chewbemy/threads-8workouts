@@ -1,19 +1,6 @@
 {
-  "counter": 588,
+  "counter": 589,
   "posts": [
-    {
-      "date": "2026-12-04T20:32:09+00:00",
-      "text": "Which fight film got boxing most right: The Fighter, Million Dollar Baby or Raging Bull? 🥊\n\nOne sells the grind. One sells the corner. Which one would you actually trust in a real gym?",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "kickboxers-ring",
-      "card": "REAL OR REEL?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17901148281412726",
-      "reply_id": "17881685241567206"
-    },
     {
       "date": "2026-12-04T21:02:25+00:00",
       "text": "Jason Bourne or John Wick: who wins a close fight in a hotel corridor? 🥊\n\nOne plans the exit. The other reloads it.",
@@ -5327,6 +5314,20 @@
       "community": "boxing",
       "thread_id": "17943935724407337",
       "reply_id": "18123062224797997"
+    },
+    {
+      "date": "2026-12-21T18:01:46+00:00",
+      "text": "Best rivalry: Rocky vs Apollo in the first film or Ali vs Frazier? 💪\n\nOne was built for the screen, with an underdog who never quits and a crowd that cheers on cue. The other was two real heavyweights who pushed each other to the edge.\n\nWhich one would you rather study in the corner first?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST RIVAL?",
+      "product": null,
+      "community": null,
+      "thread_id": "17939416863144076",
+      "reply_id": null
     }
   ],
   "ghosts": [
