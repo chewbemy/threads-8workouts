@@ -1,19 +1,6 @@
 {
-  "counter": 598,
+  "counter": 599,
   "posts": [
-    {
-      "date": "2026-12-05T13:31:16+00:00",
-      "text": "I thought boxing was the most dangerous martial art. Then I remembered the no-touch knockout video. Nobody landed a punch. The floor did all the work.\n\nWhich style still trusts its fans to believe in the invisible punch? Defend it. 💪",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "NO TOUCH?",
-      "product": null,
-      "community": null,
-      "thread_id": "18126564487935843",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T14:01:32+00:00",
       "text": "Best one-take fight: Atomic Blonde's stairwell or Ip Man's restaurant brawl? 🔥\n\nOne rewards footwork and a long gas tank. The other rewards tight hands and not wasting a single step.\n\nWhich one would have you gassed first in a real round?",
@@ -5336,6 +5323,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18084609815561882",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T23:01:42+00:00",
+      "text": "⚡ Best one-take fight: Oldboy's corridor or Hard Boiled's hospital?\n\nOne is a long, sweaty grind with a hammer and no cuts. The other is a hospital full of gunfire and nowhere to hide. Which one would you study frame by frame?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE TAKE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18150207634587748",
       "reply_id": null
     }
   ],
