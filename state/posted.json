@@ -1,19 +1,6 @@
 {
-  "counter": 592,
+  "counter": 593,
   "posts": [
-    {
-      "date": "2026-12-04T22:31:18+00:00",
-      "text": "Old-school road work or modern strength lab: which one built the better fighter? 💪\n\nHills, a heavy bag and a skipping rope, or barbells and a clipboard. Pick one.",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "empty-ring-belt",
-      "card": "ROAD OR LAB?",
-      "product": null,
-      "community": null,
-      "thread_id": "18108166466664830",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T23:01:38+00:00",
       "text": "Best final fight in a film: Gladiator's arena or Kill Bill's House of Blue Leaves? 🥊\n\nOne is a crowd, a sword and a long walk to the end. The other is a grudge with a lot of blood on the floor. Which one would you rewind first?",
@@ -5330,6 +5317,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18127032284089696",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T20:01:44+00:00",
+      "text": "Which movie gets the spinning back kick most wrong: The Karate Kid or Enter the Dragon? 🔥",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SPINNING KICK?",
+      "product": null,
+      "community": null,
+      "thread_id": "17987216955129007",
       "reply_id": null
     }
   ],
