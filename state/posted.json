@@ -1,19 +1,6 @@
 {
-  "counter": 593,
+  "counter": 594,
   "posts": [
-    {
-      "date": "2026-12-04T23:01:38+00:00",
-      "text": "Best final fight in a film: Gladiator's arena or Kill Bill's House of Blue Leaves? 🥊\n\nOne is a crowd, a sword and a long walk to the end. The other is a grudge with a lot of blood on the floor. Which one would you rewind first?",
-      "pillar": "movie_scenes",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "emblem-gloves",
-      "card": "FINAL FIGHT?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18137955523737833",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T23:32:03+00:00",
       "text": "💪 Best combination puncher ever: Aaron Pryor or Emile Griffith?\n\nOne lives on fast bursts. The other builds rounds like a slow ratchet. Which one would you rather trade with in round one?",
@@ -5332,6 +5319,20 @@
       "community": null,
       "thread_id": "17987216955129007",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T20:31:38+00:00",
+      "text": "Neo from The Matrix or Jason Bourne: who wins a hallway scrap with no wires and no gun? 💪\n\nOne is fast, flashy and built on speed. The other is grim, efficient and never wastes a step.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "NEO OR BOURNE?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17883143925562668",
+      "reply_id": "17997923754074123"
     }
   ],
   "ghosts": [
