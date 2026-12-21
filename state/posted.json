@@ -1,19 +1,6 @@
 {
-  "counter": 590,
+  "counter": 591,
   "posts": [
-    {
-      "date": "2026-12-04T21:31:21+00:00",
-      "text": "Enter the Dragon or Ong-Bak: which fight film would you rather train from? 🔥\n\nOne has the mirror hall and the showmanship. The other has the elbows and the raw grit.",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "uppercut-ring",
-      "card": "FIGHT FILM?",
-      "product": null,
-      "community": null,
-      "thread_id": "18456252076126813",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T22:02:20+00:00",
       "text": "I thought the best self-defence was the one with the most techniques. Then I remembered the seminar where the attacker always grabs the same wrist, from the same side, after a polite little nod.\n\nReal trouble doesn't wait for your turn or ask for permission.\n\nWhich style still rehearses the grab like it's a dinner invitation? Defend it. 💪",
@@ -5329,6 +5316,20 @@
       "community": "movies",
       "thread_id": "17904243003615215",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T19:01:47+00:00",
+      "text": "Best boxing film: Cinderella Man or The Fighter? 💪\n\nOne makes you want to run laps in the rain. The other makes you want to hit pads until your arms give up.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BOXING FILM?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18121401115836327",
+      "reply_id": "18136507181495198"
     }
   ],
   "ghosts": [
