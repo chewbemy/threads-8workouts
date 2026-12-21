@@ -1,19 +1,6 @@
 {
-  "counter": 582,
+  "counter": 583,
   "posts": [
-    {
-      "date": "2026-12-04T17:32:13+00:00",
-      "text": "Ivan Drago or Yuri Boyka: who wins a fight that goes past round three? ⚡\n\nOne hits like a machine. The other trains like he has nothing left to lose.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "ring-sparring",
-      "card": "WHO WINS?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18136537642683088",
-      "reply_id": "18043705106890469"
-    },
     {
       "date": "2026-12-04T18:01:30+00:00",
       "text": "Most unrealistic move in a fight film: the spinning jump kick, the no-guard brawler, or the one-finger takedown?\n\nWhich one would have you tapping out before the opening credits finish? 🥊",
@@ -5321,6 +5308,20 @@
       "community": "boxing",
       "thread_id": "17982504407932404",
       "reply_id": "18153828010577720"
+    },
+    {
+      "date": "2026-12-21T15:01:43+00:00",
+      "text": "Best body puncher ever: Julio Cesar Chavez or Gennady Golovkin? 🥊\n\nOne sat on the ribs and worked them round by round. The other stalked forward and found the liver when the guard dropped.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BODY SHOTS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18349013215259571",
+      "reply_id": null
     }
   ],
   "ghosts": [
