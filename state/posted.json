@@ -1,19 +1,6 @@
 {
-  "counter": 584,
+  "counter": 585,
   "posts": [
-    {
-      "date": "2026-12-04T18:31:25+00:00",
-      "text": "Crane, tiger, dragon: the moves get fancy names, then sparring turns them into a polite step back. Which style's animal moves get the most work? 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "cage-grappling",
-      "card": "ANIMAL MOVES?",
-      "product": null,
-      "community": null,
-      "thread_id": "18123193939999061",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T19:02:32+00:00",
       "text": "Best rivalry in boxing: Arturo Gatti vs Micky Ward, or Marvin Hagler vs Thomas Hearns? 🥊\n\nTwo rivalries, two kinds of pressure. Which one would you study before a week of sparring?",
@@ -5323,6 +5310,20 @@
       "community": "movies",
       "thread_id": "18084806309559680",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T16:01:51+00:00",
+      "text": "Best trailer fight: Kill Bill Vol. 2's Bride vs Elle Driver or Mr. & Mrs. Smith's house wreck? ⚡\n\nOne is cold, quiet and built on a single deadly grudge. The other is two people taking the kitchen apart with no plan at all. Which one would you rather study frame by frame?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TRAILER FIGHT?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17970781436984207",
+      "reply_id": "18196840939413304"
     }
   ],
   "ghosts": [
