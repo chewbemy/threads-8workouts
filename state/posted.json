@@ -1,19 +1,6 @@
 {
-  "counter": 595,
+  "counter": 596,
   "posts": [
-    {
-      "date": "2026-12-05T12:01:58+00:00",
-      "text": "Which movie villain is still explaining the plan when the first jab lands: the cat-stroking boss, the laser-lair genius or the metal-hand henchman? ⚡",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "TALKS TOO MUCH",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18004528134010601",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T12:31:29+00:00",
       "text": "Po from Kung Fu Panda or Hit-Girl from Kick-Ass: who wins a sparring round? 🥊\n\nOne trains on noodles and bounce. The other trains on pure nerve and no sleep.",
@@ -5333,6 +5320,20 @@
       "product": null,
       "community": null,
       "thread_id": "18148252942617336",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-21T21:31:52+00:00",
+      "text": "Best sword-free duel: Ip Man's teahouse brawl or Ong-Bak's temple run? 🥊 Which one has the better hands?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST DUEL?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18434868961148231",
       "reply_id": null
     }
   ],
