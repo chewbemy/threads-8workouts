@@ -1,19 +1,6 @@
 {
-  "counter": 587,
+  "counter": 588,
   "posts": [
-    {
-      "date": "2026-12-04T20:01:31+00:00",
-      "text": "Best hallway fight: Oldboy's corridor or The Raid's stairwell? 🔥\n\nOne is a hammer in a narrow hall. The other is a building that refuses to end.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "HALL VS STAIRS",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18501831916097562",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T20:32:09+00:00",
       "text": "Which fight film got boxing most right: The Fighter, Million Dollar Baby or Raging Bull? 🥊\n\nOne sells the grind. One sells the corner. Which one would you actually trust in a real gym?",
@@ -5326,6 +5313,20 @@
       "community": null,
       "thread_id": "18111377804342615",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T17:31:39+00:00",
+      "text": "Some gyms hand out belt colours like loyalty points. Others make you earn every stripe while the instructor watches you do burpees.\n\nBoth approaches are fine. Only one of them has ever made me cry on a heavy bag.\n\nWhich style makes you earn the colour the hard way? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BELT CHECK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17943935724407337",
+      "reply_id": "18123062224797997"
     }
   ],
   "ghosts": [
