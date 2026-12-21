@@ -1,19 +1,6 @@
 {
-  "counter": 581,
+  "counter": 582,
   "posts": [
-    {
-      "date": "2026-12-04T17:01:34+00:00",
-      "text": "Which movie fighter would gas out first in a real three-minute amateur round? Rocky after the stairs, Neo after the lobby, or the hero of a one-take hallway fight? 🥊",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "emblem-gloves",
-      "card": "REAL OR FILM?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "17879530293586761",
-      "reply_id": null
-    },
     {
       "date": "2026-12-04T17:32:13+00:00",
       "text": "Ivan Drago or Yuri Boyka: who wins a fight that goes past round three? ⚡\n\nOne hits like a machine. The other trains like he has nothing left to lose.",
@@ -5320,6 +5307,20 @@
       "community": null,
       "thread_id": "18139803908509244",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-21T14:31:45+00:00",
+      "text": "Greatest heavyweight of the 90s: Evander Holyfield or Riddick Bowe? 🥊\n\nOne had a engine that never quit and a clinch that wore people down. The other had the size and the big-stage swagger. Who would you rather spar for ten rounds?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "90S HEAVY?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17982504407932404",
+      "reply_id": "18153828010577720"
     }
   ],
   "ghosts": [
