@@ -1,19 +1,6 @@
 {
-  "counter": 591,
+  "counter": 592,
   "posts": [
-    {
-      "date": "2026-12-04T22:02:20+00:00",
-      "text": "I thought the best self-defence was the one with the most techniques. Then I remembered the seminar where the attacker always grabs the same wrist, from the same side, after a polite little nod.\n\nReal trouble doesn't wait for your turn or ask for permission.\n\nWhich style still rehearses the grab like it's a dinner invitation? Defend it. 💪",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "karate-vs-boxer",
-      "card": "POLITE GRAB?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17917225113561364",
-      "reply_id": "18652872091032185"
-    },
     {
       "date": "2026-12-04T22:31:18+00:00",
       "text": "Old-school road work or modern strength lab: which one built the better fighter? 💪\n\nHills, a heavy bag and a skipping rope, or barbells and a clipboard. Pick one.",
@@ -5330,6 +5317,20 @@
       "community": null,
       "thread_id": "18121401115836327",
       "reply_id": "18136507181495198"
+    },
+    {
+      "date": "2026-12-21T19:32:04+00:00",
+      "text": "Best prison fight: Brawl in Cell Block 99 or Lock Up? 🥊\n\nOne is grim, close and sweaty. The other is loud, big and built for the yard.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "PRISON FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18127032284089696",
+      "reply_id": null
     }
   ],
   "ghosts": [
