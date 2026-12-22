@@ -1,19 +1,6 @@
 {
-  "counter": 614,
+  "counter": 615,
   "posts": [
-    {
-      "date": "2026-12-05T21:31:18+00:00",
-      "text": "Best left hook ever: Juan Manuel Marquez or Sugar Ray Leonard? 🔥\n\nWhich one would you rather see coming in round one?",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "heavy-bag",
-      "card": "BEST LEFT?",
-      "product": null,
-      "community": null,
-      "thread_id": "17924319327455765",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T22:02:14+00:00",
       "text": "Best knockout artist: Sonny Liston or Earnie Shavers? 🥊\n\nOne is a slow, heavy walk-down. The other is a short, wild swing. Which one would you rather keep your chin away from in sparring?",
@@ -5353,6 +5340,20 @@
       "community": "movies",
       "thread_id": "18094929062264887",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T19:01:44+00:00",
+      "text": "Best bare-knuckle scene: Fight Club's basement or Mickey's bare-knuckle bout in Snatch? 🥊\n\nOne is chaos with no rules and no plan. The other is heavy hooks, a bloody lip and a lot of talking. Which one would you rather be stuck in with?",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BARE-KNUCKLE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18123955070092304",
+      "reply_id": "18115575800353564"
     }
   ],
   "ghosts": [
