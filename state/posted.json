@@ -1,19 +1,6 @@
 {
-  "counter": 608,
+  "counter": 609,
   "posts": [
-    {
-      "date": "2026-12-05T18:31:25+00:00",
-      "text": "Best body puncher ever: Julio Cesar Chavez or Gennady Golovkin? 🥊\n\nOne wore opponents down from the belt up, round after round. The other made the ribs feel like they'd been called in for a meeting.",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "judo-throw",
-      "card": "BODY SHOTS?",
-      "product": null,
-      "community": null,
-      "thread_id": "18138566980822757",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T19:02:18+00:00",
       "text": "Movie fighters somehow leave the ring with a clean shirt and perfect hair. Which one would look like a wet towel after one real amateur round?\n\nThe tux-wearing spy, the saloon cowboy or the hero who only gets one scratch on the cheek? 🥊",
@@ -5347,6 +5334,20 @@
       "community": "movies",
       "thread_id": "17896825206470554",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T16:01:41+00:00",
+      "text": "Best training montage: The Karate Kid's fence-painting drills or Rocky's snowy run in Russia? 🥊\n\nOne builds reps with a paintbrush. The other looks like a lot of cold air and sad music.\n\nWhich one would you actually copy in the garage?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MONTAGE?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18665546590024147",
+      "reply_id": "18212360866372435"
     }
   ],
   "ghosts": [
