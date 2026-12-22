@@ -1,19 +1,6 @@
 {
-  "counter": 603,
+  "counter": 604,
   "posts": [
-    {
-      "date": "2026-12-05T16:02:21+00:00",
-      "text": "Frank Martin from The Transporter or Jack Reacher: who wins a fight in a parking garage? 🥊\n\nOne lives by a strict set of rules. The other just looks for the nearest wall and starts counting.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "uppercut-ring",
-      "card": "GARAGE FIGHT?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17896665708618869",
-      "reply_id": "18403287037160827"
-    },
     {
       "date": "2026-12-05T16:31:22+00:00",
       "text": "Favourite martial arts film: Drunken Master or The Karate Kid? 🥊\n\nPick the one that has you limping to the gym on Monday.",
@@ -5342,6 +5329,20 @@
       "community": null,
       "thread_id": "17916502677575622",
       "reply_id": "18016562184005525"
+    },
+    {
+      "date": "2026-12-22T13:31:28+00:00",
+      "text": "Best middleweight of the 80s: Marvin Hagler or Thomas Hearns? 💪\n\nOne walked you down. The other stuck you from range.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MIDDLEWEIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18165308626501496",
+      "reply_id": null
     }
   ],
   "ghosts": [
