@@ -1,19 +1,6 @@
 {
-  "counter": 623,
+  "counter": 624,
   "posts": [
-    {
-      "date": "2026-12-06T14:01:38+00:00",
-      "text": "Movie fighters skip the warm-up, never tape their hands and somehow stay perfectly dry. Who needs an ice pack after one real round: Rambo, Judge Dredd or Ash from Army of Darkness? 🔥",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "WHO NEEDS ICE?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18115943417261581",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T14:32:11+00:00",
       "text": "Kenshiro or Goku: who wins a fight in a rocky canyon? ⚡\n\nOne hunts pressure points. The other powers up until the rocks start complaining.",
@@ -5362,6 +5349,20 @@
       "community": null,
       "thread_id": "18124444900970342",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T23:31:26+00:00",
+      "text": "⚡ I thought the no-touch knockout was the final level of martial arts... then I remembered it needs a cushion and a camera crew.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "NO-TOUCH?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18354782506270554",
+      "reply_id": "18437909164151601"
     }
   ],
   "ghosts": [
