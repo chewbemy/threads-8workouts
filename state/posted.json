@@ -1,19 +1,6 @@
 {
-  "counter": 622,
+  "counter": 623,
   "posts": [
-    {
-      "date": "2026-12-06T13:31:23+00:00",
-      "text": "Best jab ever: Larry Holmes or Wladimir Klitschko? 🥊\n\nPick one, then spend a month copying it on the bag.",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "cage-grappling",
-      "card": "BEST JAB?",
-      "product": null,
-      "community": null,
-      "thread_id": "18033520079878343",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T14:01:38+00:00",
       "text": "Movie fighters skip the warm-up, never tape their hands and somehow stay perfectly dry. Who needs an ice pack after one real round: Rambo, Judge Dredd or Ash from Army of Darkness? 🔥",
@@ -5360,6 +5347,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17950436844366187",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T23:01:44+00:00",
+      "text": "Best sword-and-speed fight: Kill Bill Vol. 1 or Once Upon a Time in China? 🥊",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BLADE OR FIST?",
+      "product": null,
+      "community": null,
+      "thread_id": "18124444900970342",
       "reply_id": null
     }
   ],
