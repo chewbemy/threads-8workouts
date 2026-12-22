@@ -1,19 +1,6 @@
 {
-  "counter": 615,
+  "counter": 616,
   "posts": [
-    {
-      "date": "2026-12-05T22:02:14+00:00",
-      "text": "Best knockout artist: Sonny Liston or Earnie Shavers? 🥊\n\nOne is a slow, heavy walk-down. The other is a short, wild swing. Which one would you rather keep your chin away from in sparring?",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "uppercut-ring",
-      "card": "KO ARTIST?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18115395164230947",
-      "reply_id": "18197910193403798"
-    },
     {
       "date": "2026-12-05T22:31:26+00:00",
       "text": "Which movie hero gets disqualified first in a real bout? The door-headbutter, the post-bell brawler, or the no-guard hero? 🥊",
@@ -5354,6 +5341,20 @@
       "community": null,
       "thread_id": "18123955070092304",
       "reply_id": "18115575800353564"
+    },
+    {
+      "date": "2026-12-22T19:31:26+00:00",
+      "text": "Best mirror-room fight: Enter the Dragon or The Matrix Reloaded? 🥊\n\nWhich one would you rather fight in with no reflections to cheat from?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MIRROR FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18215610781318665",
+      "reply_id": null
     }
   ],
   "ghosts": [
