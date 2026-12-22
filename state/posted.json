@@ -1,19 +1,6 @@
 {
-  "counter": 612,
+  "counter": 613,
   "posts": [
-    {
-      "date": "2026-12-05T20:32:20+00:00",
-      "text": "Best fight in a Western: the saloon showdown in Unforgiven or the village standoff in The Magnificent Seven? 🔥\n\nOne is quick, ugly and over before anyone is ready. The other is slow until it isn't. Which one would you rather learn timing from?",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "flying-kick",
-      "card": "BEST FIGHT?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18444683377196599",
-      "reply_id": "18086565128397507"
-    },
     {
       "date": "2026-12-05T21:01:44+00:00",
       "text": "I thought full contact was the only honest sparring. Then I remembered the point class where the scoreboard beeps before the kick lands. Nobody got hit. Everybody got a trophy. ⚡\n\nWhich style's scoring has never once made anyone taste blood? Defend it.",
@@ -5351,6 +5338,20 @@
       "community": "boxing",
       "thread_id": "17988129708134482",
       "reply_id": "18081974096448575"
+    },
+    {
+      "date": "2026-12-22T18:01:41+00:00",
+      "text": "Best train fight: From Russia with Love's compartment brawl or Snowpiercer's axe corridor? 🔥\n\nOne is tight, cold and built on a single trick. The other is long, messy and fought one carriage at a time.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TRAIN FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18115105718617380",
+      "reply_id": null
     }
   ],
   "ghosts": [
