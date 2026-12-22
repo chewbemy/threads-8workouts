@@ -1,19 +1,6 @@
 {
-  "counter": 613,
+  "counter": 614,
   "posts": [
-    {
-      "date": "2026-12-05T21:01:44+00:00",
-      "text": "I thought full contact was the only honest sparring. Then I remembered the point class where the scoreboard beeps before the kick lands. Nobody got hit. Everybody got a trophy. ⚡\n\nWhich style's scoring has never once made anyone taste blood? Defend it.",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "TOUCH OR NOT?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "17965861302247951",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T21:31:18+00:00",
       "text": "Best left hook ever: Juan Manuel Marquez or Sugar Ray Leonard? 🔥\n\nWhich one would you rather see coming in round one?",
@@ -5351,6 +5338,20 @@
       "product": null,
       "community": null,
       "thread_id": "18115105718617380",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T18:31:33+00:00",
+      "text": "Worst guard in a movie fight: Van Damme in Bloodsport or Scott Adkins in Undisputed? 💪",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WORST GUARD?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18094929062264887",
       "reply_id": null
     }
   ],
