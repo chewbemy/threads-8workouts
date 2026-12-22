@@ -1,19 +1,6 @@
 {
-  "counter": 609,
+  "counter": 610,
   "posts": [
-    {
-      "date": "2026-12-05T19:02:18+00:00",
-      "text": "Movie fighters somehow leave the ring with a clean shirt and perfect hair. Which one would look like a wet towel after one real amateur round?\n\nThe tux-wearing spy, the saloon cowboy or the hero who only gets one scratch on the cheek? 🥊",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "cage-grappling",
-      "card": "CLEAN SHIRT?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18136424785744512",
-      "reply_id": "18169619056487613"
-    },
     {
       "date": "2026-12-05T19:31:24+00:00",
       "text": "Rocky Balboa or Bane: who wins a clinch that lasts all three rounds?\n\nOne runs on heart and a left hook. The other just squeezes until the bell. ⚡",
@@ -5348,6 +5335,20 @@
       "community": null,
       "thread_id": "18665546590024147",
       "reply_id": "18212360866372435"
+    },
+    {
+      "date": "2026-12-22T16:31:29+00:00",
+      "text": "Some styles promise you'll never have to fight. Others promise you'll fight every Tuesday. Only one of them has ever actually sparred on a Tuesday. 🥊\n\nWhich pitch did you buy?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "PEACE OR PADS?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17918867394488859",
+      "reply_id": null
     }
   ],
   "ghosts": [
