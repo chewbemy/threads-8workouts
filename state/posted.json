@@ -1,19 +1,6 @@
 {
-  "counter": 602,
+  "counter": 603,
   "posts": [
-    {
-      "date": "2026-12-05T15:31:23+00:00",
-      "text": "Which movie got clinch work most right: Warrior, Southpaw or Bloodsport? 🥊\n\nBe honest. Which one would have you wrestling for a neck by round two?",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "heavy-bag",
-      "card": "CLINCH FILM?",
-      "product": null,
-      "community": null,
-      "thread_id": "18222677569314985",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T16:02:21+00:00",
       "text": "Frank Martin from The Transporter or Jack Reacher: who wins a fight in a parking garage? 🥊\n\nOne lives by a strict set of rules. The other just looks for the nearest wall and starts counting.",
@@ -5341,6 +5328,20 @@
       "community": "movies",
       "thread_id": "18100864565138739",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T13:02:04+00:00",
+      "text": "Some styles have forty-step forms that look like a slow dance. Then the opponent skips the music and just hits you.\n\nI thought forms were the secret... then I remembered the real test has no choreography. 🥊\n\nWhich style's forms look best in the dojo and worst on a crowded bus?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FORMS VS FIGHT",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17916502677575622",
+      "reply_id": "18016562184005525"
     }
   ],
   "ghosts": [
