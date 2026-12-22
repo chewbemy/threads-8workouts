@@ -1,19 +1,6 @@
 {
-  "counter": 616,
+  "counter": 617,
   "posts": [
-    {
-      "date": "2026-12-05T22:31:26+00:00",
-      "text": "Which movie hero gets disqualified first in a real bout? The door-headbutter, the post-bell brawler, or the no-guard hero? 🥊",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "DQ FIRST?",
-      "product": null,
-      "community": null,
-      "thread_id": "18138679157501647",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T23:01:34+00:00",
       "text": "Neo from The Matrix or Chev Chelios from Crank: who wins a hospital corridor fight? 🥊\n\nOne bends the rules. The other has no time for rules.",
@@ -5354,6 +5341,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18215610781318665",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T20:02:05+00:00",
+      "text": "Every style has a pitch with zero weak spots. 🔥\n\nThen you spar a southpaw who has thrown the same overhand for ten years, and it lands anyway.\n\nNo style is perfect. Some just hide the holes behind a good story.\n\nWhich style has the best story and the most holes?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "NO WEAK SPOTS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18083229131566703",
       "reply_id": null
     }
   ],
