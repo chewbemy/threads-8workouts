@@ -1,19 +1,6 @@
 {
-  "counter": 610,
+  "counter": 611,
   "posts": [
-    {
-      "date": "2026-12-05T19:31:24+00:00",
-      "text": "Rocky Balboa or Bane: who wins a clinch that lasts all three rounds?\n\nOne runs on heart and a left hook. The other just squeezes until the bell. ⚡",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "CLINCH WAR",
-      "product": null,
-      "community": null,
-      "thread_id": "18124635056592357",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T20:01:33+00:00",
       "text": "Best training montage: Crouching Tiger's bamboo forest or Kickboxer's jungle camp? 🥊\n\nOne is all balance and floaty footwork. The other is grit, sweat and a lot of heavy bags.\n\nWhich one would you rather do in a proper gym?",
@@ -5348,6 +5335,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17918867394488859",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T17:01:49+00:00",
+      "text": "Best footwork ever: Sugar Ray Robinson or Floyd Mayweather? 🥊\n\nOne flowed around the ring like water. The other made you miss first and then made you pay. Which tape would you study before filming your own Rocky-style montage?",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST FOOTWORK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18050644859837457",
       "reply_id": null
     }
   ],
