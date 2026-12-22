@@ -1,19 +1,6 @@
 {
-  "counter": 600,
+  "counter": 601,
   "posts": [
-    {
-      "date": "2026-12-05T14:32:05+00:00",
-      "text": "Best chin of all time: Joe Frazier, Ken Norton or Bernard Hopkins? 💪\n\nWho would you bet on to stay standing the longest?",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "flying-kick",
-      "card": "BEST CHIN?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18225599638345342",
-      "reply_id": "18107232002018401"
-    },
     {
       "date": "2026-12-05T15:01:31+00:00",
       "text": "Best counter puncher: Willie Pep or Ezzard Charles? ⚡\n\nOne slips, then sticks. Which one would you rather trade with on a tired Friday?",
@@ -5339,6 +5326,20 @@
       "community": "boxing",
       "thread_id": "18138237100814312",
       "reply_id": "17983567848176677"
+    },
+    {
+      "date": "2026-12-22T12:01:57+00:00",
+      "text": "Ivan Drago or Clubber Lang: who wins a back-alley scrap with no gloves? 🔥\n\nOne trains with machines and cold-gym discipline. The other is hungry, loud and never stops swinging.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ROCKY FOES?",
+      "product": null,
+      "community": null,
+      "thread_id": "18489261298113199",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5481,6 +5482,11 @@
       "date": "2026-12-21T12:01:42+00:00",
       "text": "Ice bath or hot shower after a hard session? Be honest, nobody's filming. 💪",
       "thread_id": "18125046644517592"
+    },
+    {
+      "date": "2026-12-22T12:01:42+00:00",
+      "text": "Speed bag: do you find the rhythm, or does it keep hitting you in the face? One line, be honest. ⚡",
+      "thread_id": "18117440951579858"
     }
   ],
   "started": "2026-11-24"
