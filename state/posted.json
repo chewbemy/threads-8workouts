@@ -1,19 +1,6 @@
 {
-  "counter": 607,
+  "counter": 608,
   "posts": [
-    {
-      "date": "2026-12-05T18:01:44+00:00",
-      "text": "Best decade for heavyweights: the 1930s, the 1970s or the 1990s? 💪\n\nName the champion who owned it. Then defend him like your dinner depends on it.",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "BEST DECADE?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18090742916319076",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T18:31:25+00:00",
       "text": "Best body puncher ever: Julio Cesar Chavez or Gennady Golovkin? 🥊\n\nOne wore opponents down from the belt up, round after round. The other made the ribs feel like they'd been called in for a meeting.",
@@ -5345,6 +5332,20 @@
       "product": null,
       "community": null,
       "thread_id": "18367683343222869",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T15:31:34+00:00",
+      "text": "⚡ Hit-Girl or Lara Croft: who wins a cramped basement scrap with no guns?\n\nOne is fast, messy and trained hard by a dad who never went easy. The other plans every move around a trap, a ledge and a long drop.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17896825206470554",
       "reply_id": null
     }
   ],
