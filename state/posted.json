@@ -1,19 +1,6 @@
 {
-  "counter": 620,
+  "counter": 621,
   "posts": [
-    {
-      "date": "2026-12-06T12:31:21+00:00",
-      "text": "I thought the best martial art was the one with the longest kata list. Then I remembered the opponent never agreed to the choreography.\n\nWhich style still expects the partner to freeze for step three of the set? Tell me why it works. ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "KATA OR CLASH?",
-      "product": null,
-      "community": null,
-      "thread_id": "18102707603455240",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T13:02:15+00:00",
       "text": "Who would you bring back for one more fight: Roy Jones Jr or Sugar Ray Robinson? 🥊\n\nOne name, one reason. Go.",
@@ -5359,6 +5346,20 @@
       "community": "movies",
       "thread_id": "18223404166356842",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-22T22:01:37+00:00",
+      "text": "Most fake movie technique: the wide, slow haymaker in Rocky or the wire-fu spinning kick in The Matrix? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FAKE OR REAL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18357757357252164",
+      "reply_id": "18083877959737129"
     }
   ],
   "ghosts": [
