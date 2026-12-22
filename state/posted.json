@@ -1,19 +1,6 @@
 {
-  "counter": 604,
+  "counter": 605,
   "posts": [
-    {
-      "date": "2026-12-05T16:31:22+00:00",
-      "text": "Favourite martial arts film: Drunken Master or The Karate Kid? 🥊\n\nPick the one that has you limping to the gym on Monday.",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "PICK A FILM?",
-      "product": null,
-      "community": null,
-      "thread_id": "18152071009492211",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T17:01:32+00:00",
       "text": "Best comedy fight: Hot Fuzz's supermarket or Kung Fu Hustle's apartment block? 🔥\n\nOne is a shop turned into a warzone. The other is a whole building turned into a weapon.",
@@ -5342,6 +5329,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18165308626501496",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T14:01:44+00:00",
+      "text": "Best jab ever: Wladimir Klitschko or Lennox Lewis? 🥊\n\nWhich one would you rather have on the end of for twelve rounds?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST JAB?",
+      "product": null,
+      "community": null,
+      "thread_id": "18041152205914265",
       "reply_id": null
     }
   ],
