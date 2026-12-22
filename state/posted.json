@@ -1,19 +1,6 @@
 {
-  "counter": 601,
+  "counter": 602,
   "posts": [
-    {
-      "date": "2026-12-05T15:01:31+00:00",
-      "text": "Best counter puncher: Willie Pep or Ezzard Charles? ⚡\n\nOne slips, then sticks. Which one would you rather trade with on a tired Friday?",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "WHO COUNTERS?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18111821564249123",
-      "reply_id": null
-    },
     {
       "date": "2026-12-05T15:31:23+00:00",
       "text": "Which movie got clinch work most right: Warrior, Southpaw or Bloodsport? 🥊\n\nBe honest. Which one would have you wrestling for a neck by round two?",
@@ -5339,6 +5326,20 @@
       "product": null,
       "community": null,
       "thread_id": "18489261298113199",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-22T12:31:43+00:00",
+      "text": "Best fight movie to watch with the sound off: Drunken Master or Rumble in the Bronx? 🥊\n\nWhich one still teaches you something when you can't hear a single grunt?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SOUND OFF?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18100864565138739",
       "reply_id": null
     }
   ],
