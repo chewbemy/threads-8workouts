@@ -1,19 +1,6 @@
 {
-  "counter": 618,
+  "counter": 619,
   "posts": [
-    {
-      "date": "2026-12-05T23:32:17+00:00",
-      "text": "Best fight on a moving train: Mission: Impossible or Skyfall? 🔥\n\nOne is a chase that keeps moving. The other is a close, ugly scrap with nowhere to step back. Which one would you rather survive first?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "emblem-gloves",
-      "card": "TRAIN FIGHT?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17895005223685931",
-      "reply_id": "18138575560664598"
-    },
     {
       "date": "2026-12-06T12:01:52+00:00",
       "text": "Best fight in a non-action film: Fight Club's basement or The Wrestler's last ring? 🔥\n\nOne is a cramped room full of bad ideas. The other is a body that's had enough and keeps going anyway.",
@@ -5357,6 +5344,20 @@
       "community": "boxing",
       "thread_id": "18098172821212607",
       "reply_id": "18138688624777674"
+    },
+    {
+      "date": "2026-12-22T21:01:41+00:00",
+      "text": "Best southpaw ever: Manny Pacquiao or Marco Antonio Barrera? 🥊\nWhich one would you rather face with your jab on the wrong side?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SOUTHPAW?",
+      "product": null,
+      "community": null,
+      "thread_id": "18120892112146289",
+      "reply_id": null
     }
   ],
   "ghosts": [
