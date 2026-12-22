@@ -1,19 +1,6 @@
 {
-  "counter": 621,
+  "counter": 622,
   "posts": [
-    {
-      "date": "2026-12-06T13:02:15+00:00",
-      "text": "Who would you bring back for one more fight: Roy Jones Jr or Sugar Ray Robinson? 🥊\n\nOne name, one reason. Go.",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "judo-throw",
-      "card": "RUN IT BACK?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18649315315015345",
-      "reply_id": "18131783255303986"
-    },
     {
       "date": "2026-12-06T13:31:23+00:00",
       "text": "Best jab ever: Larry Holmes or Wladimir Klitschko? 🥊\n\nPick one, then spend a month copying it on the bag.",
@@ -5360,6 +5347,20 @@
       "community": null,
       "thread_id": "18357757357252164",
       "reply_id": "18083877959737129"
+    },
+    {
+      "date": "2026-12-22T22:31:37+00:00",
+      "text": "Wolverine from X-Men or Jack Reacher in a car park: who wins a brawl with no claws and no gun? ⚡\n\nOne heals on the spot and never stops coming. The other counts the exits, uses the car door and ends it in three moves.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CLAWS OR CALM?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17950436844366187",
+      "reply_id": null
     }
   ],
   "ghosts": [
