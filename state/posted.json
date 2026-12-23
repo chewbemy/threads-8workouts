@@ -1,19 +1,6 @@
 {
-  "counter": 627,
+  "counter": 628,
   "posts": [
-    {
-      "date": "2026-12-06T16:02:16+00:00",
-      "text": "Every style swears its secret is the one thing nobody else does. Then you put the pads on, and the pad holder just says: again. 🔥\n\nTest any technique on a moving partner, not a pattern. If it only works when they stand still, it's a dance, not a defence.",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "heavy-bag",
-      "card": "SHOW OR FIGHT",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17918639409555888",
-      "reply_id": "17922040251542552"
-    },
     {
       "date": "2026-12-06T16:31:16+00:00",
       "text": "Best rivalry in boxing: Hagler vs Hearns or Ali vs Frazier? 🔥\n\nOne was a three-round car crash. The other took three fights to settle the argument. Which one would you rewind first?",
@@ -5366,6 +5353,20 @@
       "community": null,
       "thread_id": "17915965770352247",
       "reply_id": "18125681168585947"
+    },
+    {
+      "date": "2026-12-23T13:31:28+00:00",
+      "text": "Which film gets the clinch most wrong: The Raid or Warrior? 🥊\n\nOne has nonstop stairwell chaos. The other has two guys hugging like they're waiting for a bus.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CLINCH CHECK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18117724079570809",
+      "reply_id": null
     }
   ],
   "ghosts": [
