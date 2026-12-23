@@ -1,19 +1,6 @@
 {
-  "counter": 637,
+  "counter": 638,
   "posts": [
-    {
-      "date": "2026-12-06T21:01:29+00:00",
-      "text": "Best trash talker of all time: Muhammad Ali or Conor McGregor? 🥊\n\nPick one and defend it in two lines or less.",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "TRASH TALK?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18617725006067249",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T21:31:25+00:00",
       "text": "Furiosa from Mad Max or Ting from Ong-Bak: who wins a scrap on a narrow bridge? 🔥\n\nOne fights with a truck's worth of momentum. The other has been using his elbows like hammers since the first reel.",
@@ -5375,6 +5362,20 @@
       "product": null,
       "community": null,
       "thread_id": "17917645053475331",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T18:31:36+00:00",
+      "text": "Best prop fight: Police Story's shopping mall or Crouching Tiger's bamboo forest? 🔥\n\nOne turns a whole mall into a weapon rack. The other trusts the bamboo, the wind and very light feet.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "PROP FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18423154816092647",
       "reply_id": null
     }
   ],
