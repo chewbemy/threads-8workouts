@@ -1,19 +1,6 @@
 {
-  "counter": 624,
+  "counter": 625,
   "posts": [
-    {
-      "date": "2026-12-06T14:32:11+00:00",
-      "text": "Kenshiro or Goku: who wins a fight in a rocky canyon? ⚡\n\nOne hunts pressure points. The other powers up until the rocks start complaining.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "fighter-kick",
-      "card": "WHO WINS?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18129247496515226",
-      "reply_id": "18131442109852829"
-    },
     {
       "date": "2026-12-06T15:01:31+00:00",
       "text": "Most unrealistic movie technique: the one-inch punch, the wall-run kick or the slow-mo flying spin? 🥊\n\nPick the one that would have you tapping out in the gym by Tuesday.",
@@ -5363,6 +5350,20 @@
       "community": "boxing",
       "thread_id": "18354782506270554",
       "reply_id": "18437909164151601"
+    },
+    {
+      "date": "2026-12-23T12:02:12+00:00",
+      "text": "Best heavyweight of all time: Joe Louis or Mike Tyson? 🥊\n\nOne ended fights with a straight right. The other slipped hooks and countered from the inside.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "POWER OR SLIP?",
+      "product": null,
+      "community": null,
+      "thread_id": "18132704357484781",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5510,6 +5511,11 @@
       "date": "2026-12-22T12:01:42+00:00",
       "text": "Speed bag: do you find the rhythm, or does it keep hitting you in the face? One line, be honest. ⚡",
       "thread_id": "18117440951579858"
+    },
+    {
+      "date": "2026-12-23T12:01:57+00:00",
+      "text": "Orthodox or southpaw: which stance do you fight from? Did you choose it, or did it choose you? One line. 🥊",
+      "thread_id": "18033850364927360"
     }
   ],
   "started": "2026-11-24"
