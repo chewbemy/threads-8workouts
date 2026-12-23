@@ -1,19 +1,6 @@
 {
-  "counter": 640,
+  "counter": 641,
   "posts": [
-    {
-      "date": "2026-12-06T22:31:24+00:00",
-      "text": "Best one-take fight: Oldboy's hallway or Daredevil's hallway? 🔥\n\nOne is a corridor of heavy hammer blows. The other keeps the camera moving until you're out of breath too.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "uppercut-ring",
-      "card": "ONE TAKE?",
-      "product": null,
-      "community": null,
-      "thread_id": "18112607225358857",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T23:01:38+00:00",
       "text": "Which movie hero runs out of gas first in a real three-round spar: Ip Man, Snake Eyes or the Kill Bill bride? 💪\n\nChoreography runs on rehearsal. Real rounds run on lungs. Who needs the water bottle by round two?",
@@ -5378,6 +5365,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17922616866560838",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T20:01:39+00:00",
+      "text": "Best ring walk in a movie: Rocky's stair run or Creed's Philly entrance? 🔥\n\nOne is a nobody with a city that hasn't noticed him yet. The other is a fighter who knows exactly who he is and wants the whole arena to hear it.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WALKOUT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18137388877884826",
       "reply_id": null
     }
   ],
