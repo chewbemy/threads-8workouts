@@ -1,19 +1,6 @@
 {
-  "counter": 634,
+  "counter": 635,
   "posts": [
-    {
-      "date": "2026-12-06T19:31:27+00:00",
-      "text": "I thought every style agreed on keeping your hands up. Then I remembered the one where you hang them by your hips, look relaxed and wait for your opponent to get bored.\n\nWhich style has the most confident stance and the least sparring? Defend it. 🥊",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "cage-grappling",
-      "card": "STYLE WAR?",
-      "product": null,
-      "community": null,
-      "thread_id": "17917827852556434",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T20:01:27+00:00",
       "text": "Boxing film with the most honest footwork: Million Dollar Baby, Creed or Raging Bull? 🥊\n\nPick one and tell me which scene made you look down at your own feet.",
@@ -5372,6 +5359,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18100632695694974",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T17:01:38+00:00",
+      "text": "Tyler Durden or Jason Bourne: who survives a real three-round amateur fight? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "REAL ROUNDS?",
+      "product": null,
+      "community": null,
+      "thread_id": "17991561431891972",
       "reply_id": null
     }
   ],
