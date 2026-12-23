@@ -1,19 +1,6 @@
 {
-  "counter": 636,
+  "counter": 637,
   "posts": [
-    {
-      "date": "2026-12-06T20:32:14+00:00",
-      "text": "🔥 Best defence ever: Pernell Whitaker or Floyd Mayweather?\n\nOne made missing look like an art form. The other made the gloves look a foot too short. Which one would you study first to learn how to stay out of reach?",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "fighter-kick",
-      "card": "BEST DEFENCE?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17974215038960165",
-      "reply_id": "18117898351853857"
-    },
     {
       "date": "2026-12-06T21:01:29+00:00",
       "text": "Best trash talker of all time: Muhammad Ali or Conor McGregor? 🥊\n\nPick one and defend it in two lines or less.",
@@ -5375,6 +5362,20 @@
       "community": "boxing",
       "thread_id": "17868655935695417",
       "reply_id": "18042085706660326"
+    },
+    {
+      "date": "2026-12-23T18:01:45+00:00",
+      "text": "Best opening fight: Ong-Bak's temple chase or The Protector's market brawl? 🥊\n\nOne is raw stunt work with no wires and no mercy. The other is elbows, walls and a whole market joining in. Which one would you rewatch for the elbows?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "PICK ONE",
+      "product": null,
+      "community": null,
+      "thread_id": "17917645053475331",
+      "reply_id": null
     }
   ],
   "ghosts": [
