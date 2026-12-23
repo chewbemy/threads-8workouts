@@ -1,19 +1,6 @@
 {
-  "counter": 642,
+  "counter": 643,
   "posts": [
-    {
-      "date": "2026-12-06T23:32:10+00:00",
-      "text": "I thought the most dangerous style was the one with the scariest name. Then I remembered the one whose big secret is learning to fall over nicely. ⚡\n\nEvery style claims it's the real deal. Defend yours in one line: what does it teach that still works when your partner moves?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "empty-ring-belt",
-      "card": "STYLE WAR?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18001897377051868",
-      "reply_id": "18118221440522507"
-    },
     {
       "date": "2026-12-07T12:01:50+00:00",
       "text": "Mike Tyson or George Foreman: whose first round would you rather survive? 💪\n\nOne came forward like a storm front. The other stood tall, waited, and let you make the mistake for him.",
@@ -5381,6 +5368,20 @@
       "community": "boxing",
       "thread_id": "18176582920515866",
       "reply_id": "18123011146803754"
+    },
+    {
+      "date": "2026-12-23T21:01:39+00:00",
+      "text": "Jet Li in Fist of Legend or Jackie Chan in Drunken Master: who wins a bar brawl with no wires?\n\nOne is clean, fast and fought like a sprint. The other turns the furniture into a rhythm game. ⚡",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STYLE CLASH?",
+      "product": null,
+      "community": null,
+      "thread_id": "18120547439119680",
+      "reply_id": null
     }
   ],
   "ghosts": [
