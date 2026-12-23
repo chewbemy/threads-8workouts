@@ -1,19 +1,6 @@
 {
-  "counter": 626,
+  "counter": 627,
   "posts": [
-    {
-      "date": "2026-12-06T15:31:27+00:00",
-      "text": "Best animated fight: Spider-Man's subway brawl or Ninja Scroll's blade duels? ⚡\n\nOne is noise, swing and a train full of chaos. The other is steel, timing and very few wasted frames.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "CARTOON FIGHT?",
-      "product": null,
-      "community": null,
-      "thread_id": "18461857933126923",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T16:02:16+00:00",
       "text": "Every style swears its secret is the one thing nobody else does. Then you put the pads on, and the pad holder just says: again. 🔥\n\nTest any technique on a moving partner, not a pattern. If it only works when they stand still, it's a dance, not a defence.",
@@ -5365,6 +5352,20 @@
       "community": "movies",
       "thread_id": "17997143540861467",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T13:01:48+00:00",
+      "text": "Best trash talker: Apollo Creed in Rocky or Muhammad Ali? 🔥\n\nOne was written by a screenwriter to sell a rematch. The other made the crowd believe every word, and then went out and backed it up.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TRASH TALK?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17915965770352247",
+      "reply_id": "18125681168585947"
     }
   ],
   "ghosts": [
