@@ -1,19 +1,6 @@
 {
-  "counter": 632,
+  "counter": 633,
   "posts": [
-    {
-      "date": "2026-12-06T18:31:37+00:00",
-      "text": "Best fight in a tight space: The Raid or Enter the Dragon's hall of mirrors? 🥊\n\nOne is a building full of bad news, one floor at a time. The other is a room where you can't tell which opponent is real. Which one would have you checking your guard on the way to the bathroom?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "MIRROR ROOM?",
-      "product": null,
-      "community": null,
-      "thread_id": "18078817352759199",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T19:02:30+00:00",
       "text": "Best fight in a crime comedy: Snatch's bare-knuckle ring or Lock Stock's pub brawl? 🥊\n\nOne is bare knuckles and bad tempers. The other is a pub full of mates and worse decisions.",
@@ -5371,6 +5358,20 @@
       "community": "movies",
       "thread_id": "18148015195613168",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T16:01:55+00:00",
+      "text": "Bring one legend back for one more fight: Muhammad Ali or Mike Tyson? 🥊\n\nWhich one would you buy a ticket to watch tonight?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE LAST FIGHT",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18003999485829560",
+      "reply_id": "17981273124187360"
     }
   ],
   "ghosts": [
