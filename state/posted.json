@@ -1,19 +1,6 @@
 {
-  "counter": 633,
+  "counter": 634,
   "posts": [
-    {
-      "date": "2026-12-06T19:02:30+00:00",
-      "text": "Best fight in a crime comedy: Snatch's bare-knuckle ring or Lock Stock's pub brawl? 🥊\n\nOne is bare knuckles and bad tempers. The other is a pub full of mates and worse decisions.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "judo-throw",
-      "card": "PICK A FIGHT?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17909209206606497",
-      "reply_id": "17909023698672051"
-    },
     {
       "date": "2026-12-06T19:31:27+00:00",
       "text": "I thought every style agreed on keeping your hands up. Then I remembered the one where you hang them by your hips, look relaxed and wait for your opponent to get bored.\n\nWhich style has the most confident stance and the least sparring? Defend it. 🥊",
@@ -5372,6 +5359,20 @@
       "community": null,
       "thread_id": "18003999485829560",
       "reply_id": "17981273124187360"
+    },
+    {
+      "date": "2026-12-23T16:31:35+00:00",
+      "text": "Best body hook ever: Ricky Hatton or Julio César Chávez? 🥊\n\nOne came forward throwing hooks like slammed doors. The other ground you down until the ribs gave up.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST HOOK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18100632695694974",
+      "reply_id": null
     }
   ],
   "ghosts": [
