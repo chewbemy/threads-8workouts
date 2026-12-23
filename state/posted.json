@@ -1,19 +1,6 @@
 {
-  "counter": 628,
+  "counter": 629,
   "posts": [
-    {
-      "date": "2026-12-06T16:31:16+00:00",
-      "text": "Best rivalry in boxing: Hagler vs Hearns or Ali vs Frazier? 🔥\n\nOne was a three-round car crash. The other took three fights to settle the argument. Which one would you rewind first?",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "uppercut-ring",
-      "card": "BEST RIVALRY?",
-      "product": null,
-      "community": null,
-      "thread_id": "18001015872029079",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T17:01:33+00:00",
       "text": "Rooftop spin kick or table-top flip: which movie move would leave you dizzy before you reach the bag? 🥊\n\nNo stunt double. Just your balance and a hard floor.",
@@ -5366,6 +5353,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18117724079570809",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T14:01:46+00:00",
+      "text": "John Wick or Frank Martin: who wins a hotel corridor scrap with no car and no rules? 🔥\n\nOne is calm, precise and always two steps ahead. The other keeps everything tidy and hits like a slammed door.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": null,
+      "thread_id": "18021317333995374",
       "reply_id": null
     }
   ],
