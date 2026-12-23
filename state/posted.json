@@ -1,19 +1,6 @@
 {
-  "counter": 631,
+  "counter": 632,
   "posts": [
-    {
-      "date": "2026-12-06T18:01:36+00:00",
-      "text": "Jason Bourne or John Wick: who wins a hotel stairwell fight? 🥊\n\nOne improvises with whatever is nearby. The other has already counted the exits.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "emblem-gloves",
-      "card": "WHO WINS?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "17996372249859016",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T18:31:37+00:00",
       "text": "Best fight in a tight space: The Raid or Enter the Dragon's hall of mirrors? 🥊\n\nOne is a building full of bad news, one floor at a time. The other is a room where you can't tell which opponent is real. Which one would have you checking your guard on the way to the bathroom?",
@@ -5369,6 +5356,20 @@
       "product": null,
       "community": null,
       "thread_id": "17974570977194940",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T15:31:35+00:00",
+      "text": "Best animated fight: Kung Fu Panda's Tai Lung clash or Spider-Man: Into the Spider-Verse's subway brawl? 🥊\n\nOne is heavy hits, timing and a lot of heart. The other is comic-panel chaos where the camera never sits still.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST CARTOON?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18148015195613168",
       "reply_id": null
     }
   ],
