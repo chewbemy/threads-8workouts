@@ -1,19 +1,6 @@
 {
-  "counter": 638,
+  "counter": 639,
   "posts": [
-    {
-      "date": "2026-12-06T21:31:25+00:00",
-      "text": "Furiosa from Mad Max or Ting from Ong-Bak: who wins a scrap on a narrow bridge? 🔥\n\nOne fights with a truck's worth of momentum. The other has been using his elbows like hammers since the first reel.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "WHO WINS?",
-      "product": null,
-      "community": null,
-      "thread_id": "18100057139144896",
-      "reply_id": null
-    },
     {
       "date": "2026-12-06T22:02:19+00:00",
       "text": "Best fight on a slippery floor: Kill Bill's snow or Drunken Master's wine shop? ⚡\n\nWhich one would have you checking your footwork before your hands?",
@@ -5377,6 +5364,20 @@
       "community": "movies",
       "thread_id": "18423154816092647",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-23T19:02:09+00:00",
+      "text": "Some styles are too deadly for the ring. Funny, they're never too deadly for the heavy bag, because the bag never hits back. 🔥\n\nBoxing gets a bell, a bucket and a partner who swings back. That's the test. Anything else is a story you tell before the first round.\n\nWhich style has the most secret weapons and the fewest sparring rounds?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TOO DEADLY?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17922770481258674",
+      "reply_id": "18140398576815519"
     }
   ],
   "ghosts": [
