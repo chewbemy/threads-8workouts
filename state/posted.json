@@ -1,19 +1,6 @@
 {
-  "counter": 645,
+  "counter": 646,
   "posts": [
-    {
-      "date": "2026-12-07T13:02:38+00:00",
-      "text": "Hit-Girl or Lisbeth Salander: who wins a stairwell scrap? 🔥\n\nOne was drilled by a hard dad. The other fights like she already read your file.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "ring-sparring",
-      "card": "WHO WINS?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18185806237442663",
-      "reply_id": "18232840237328272"
-    },
     {
       "date": "2026-12-07T13:31:22+00:00",
       "text": "Best tournament movie: Bloodsport or Undisputed 2? 🥊\n\nOne is a bare-bones bracket full of big men and bad lighting. The other has a prison, a grudge and a lot of heavy bags. Who would you draft first?",
@@ -5384,6 +5371,20 @@
       "community": null,
       "thread_id": "18118155107185252",
       "reply_id": "18000454362099213"
+    },
+    {
+      "date": "2026-12-23T22:31:52+00:00",
+      "text": "I thought my style had the most complete syllabus... then I remembered the syllabus has never met a southpaw in a hot gym. Which style has the longest grading chart and the shortest sparring? 💪",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SPAR OR CHART?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18153476680560791",
+      "reply_id": null
     }
   ],
   "ghosts": [
