@@ -1,19 +1,6 @@
 {
-  "counter": 630,
+  "counter": 631,
   "posts": [
-    {
-      "date": "2026-12-06T17:32:08+00:00",
-      "text": "Best boxer of all time: Sugar Ray Robinson or Muhammad Ali? 🥊\n\nOne moved with a rhythm you could set a clock by. The other made his feet look lazy and still got you looking at the wrong corner. Which one would you rather chase around the ring?",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "empty-ring-belt",
-      "card": "BEST BOXER?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18115319621231895",
-      "reply_id": "17994369942096949"
-    },
     {
       "date": "2026-12-06T18:01:36+00:00",
       "text": "Jason Bourne or John Wick: who wins a hotel stairwell fight? 🥊\n\nOne improvises with whatever is nearby. The other has already counted the exits.",
@@ -5369,6 +5356,20 @@
       "community": "boxing",
       "thread_id": "18082542347454561",
       "reply_id": "18200024926403036"
+    },
+    {
+      "date": "2026-12-23T15:02:01+00:00",
+      "text": "Every style has an origin story older than the building it trains in.\n\nBoxing says it's the honest one. Wrestling says it was there first. Somewhere, a man with a rolled-up scroll is still arguing with a gym mirror. 🥊\n\nWhich style has the oldest origin story and the newest mats?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ORIGIN STORY?",
+      "product": null,
+      "community": null,
+      "thread_id": "17974570977194940",
+      "reply_id": null
     }
   ],
   "ghosts": [
