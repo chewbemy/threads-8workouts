@@ -1,19 +1,6 @@
 {
-  "counter": 646,
+  "counter": 647,
   "posts": [
-    {
-      "date": "2026-12-07T13:31:22+00:00",
-      "text": "Best tournament movie: Bloodsport or Undisputed 2? 🥊\n\nOne is a bare-bones bracket full of big men and bad lighting. The other has a prison, a grudge and a lot of heavy bags. Who would you draft first?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "judo-throw",
-      "card": "TOURNAMENT?",
-      "product": null,
-      "community": null,
-      "thread_id": "17954657322057368",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T14:01:34+00:00",
       "text": "Best final fight: Warrior or Rocky IV? 🥊\n\nOne is two brothers and a cage full of old grudges. The other is one man against a very cold crowd.",
@@ -5384,6 +5371,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18153476680560791",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-23T23:01:40+00:00",
+      "text": "Best champion of the 70s: Joe Frazier or George Foreman? 🥊\n\nOne came forward like a freight train. The other made the ring look like a bad idea he kept finding funny.\n\nWho would you put in a Rocky-style rematch?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "DECADE KING?",
+      "product": null,
+      "community": null,
+      "thread_id": "17938032387421729",
       "reply_id": null
     }
   ],
