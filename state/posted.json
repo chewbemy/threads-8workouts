@@ -1,19 +1,6 @@
 {
-  "counter": 639,
+  "counter": 640,
   "posts": [
-    {
-      "date": "2026-12-06T22:02:19+00:00",
-      "text": "Best fight on a slippery floor: Kill Bill's snow or Drunken Master's wine shop? ⚡\n\nWhich one would have you checking your footwork before your hands?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "heavy-bag",
-      "card": "SLIP OR STAY?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18028777454942371",
-      "reply_id": "17924880504526077"
-    },
     {
       "date": "2026-12-06T22:31:24+00:00",
       "text": "Best one-take fight: Oldboy's hallway or Daredevil's hallway? 🔥\n\nOne is a corridor of heavy hammer blows. The other keeps the camera moving until you're out of breath too.",
@@ -5378,6 +5365,20 @@
       "community": null,
       "thread_id": "17922770481258674",
       "reply_id": "18140398576815519"
+    },
+    {
+      "date": "2026-12-23T19:31:29+00:00",
+      "text": "Best rivalry of the 80s: Roberto Duran or Sugar Ray Leonard? 💪\n\nOne fought like a street brawl with a bell. The other moved like he had a plan for every second.\n\nWhich one deserves a bigger film, Hands of Stone or Ali vs Frazier?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST RIVALRY?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17922616866560838",
+      "reply_id": null
     }
   ],
   "ghosts": [
