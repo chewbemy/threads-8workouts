@@ -1,19 +1,6 @@
 {
-  "counter": 666,
+  "counter": 667,
   "posts": [
-    {
-      "date": "2026-12-07T23:32:14+00:00",
-      "text": "Best UFC fighter ever: Georges St-Pierre or Anderson Silva? 💪\n\nOne built a complete game brick by brick. The other made the strange look routine.",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "karate-vs-boxer",
-      "card": "BEST UFC?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17879929767588266",
-      "reply_id": "18111049142630708"
-    },
     {
       "date": "2026-12-08T12:02:01+00:00",
       "text": "Film night, one question: Kickboxer or Ong-Bak for the kick you'd most want to try on a bag? 🥊",
@@ -5405,6 +5392,20 @@
       "community": "boxing",
       "thread_id": "17998049501851803",
       "reply_id": "18182601808494403"
+    },
+    {
+      "date": "2026-12-24T21:01:27+00:00",
+      "text": "I thought boxing owned the best footwork in the building... then I remembered the kickboxers add a shin and still keep their feet. ⚡\n\nEvery style has a line about how it only works on the street. Which art says it the loudest? Defend yours.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STYLE WAR?",
+      "product": null,
+      "community": null,
+      "thread_id": "18022277909967187",
+      "reply_id": null
     }
   ],
   "ghosts": [
