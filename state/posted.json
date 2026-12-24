@@ -1,19 +1,6 @@
 {
-  "counter": 664,
+  "counter": 665,
   "posts": [
-    {
-      "date": "2026-12-07T22:31:27+00:00",
-      "text": "Best jab of all time: Lennox Lewis or Wladimir Klitschko? 💪\n\nOne used it to measure the distance like a tape measure. The other kept the door shut until the rounds ran out.",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "heavy-bag",
-      "card": "BEST JAB?",
-      "product": null,
-      "community": null,
-      "thread_id": "18106399457058559",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T23:01:39+00:00",
       "text": "Maximus from Gladiator or Rocky Balboa: who wins a no-ropes, no-rules fight? 🔥\n\nOne has a sword, a shield and a crowd that wants blood. The other has a jab and a stubborn streak.",
@@ -5402,6 +5389,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17981286702150424",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T20:01:57+00:00",
+      "text": "Best one-kick finish: The Karate Kid's crane kick or Ip Man's wing chun against a whole crowd? 🥊\n\nOne is a single move everybody copies in the car park. The other is a lot of hands, patience and nobody getting a free shot.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE KICK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18081823580771162",
       "reply_id": null
     }
   ],
