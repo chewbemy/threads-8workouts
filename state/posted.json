@@ -1,19 +1,6 @@
 {
-  "counter": 650,
+  "counter": 651,
   "posts": [
-    {
-      "date": "2026-12-07T15:31:28+00:00",
-      "text": "Best champion of a decade: Julio César Chávez or Oscar De La Hoya? 💪\n\nOne pressed forward like the ring owed him money. The other kept the jab honest and the feet busy.",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "BEST DECADE?",
-      "product": null,
-      "community": null,
-      "thread_id": "18153933298560985",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T16:02:24+00:00",
       "text": "Most stacked weight class of all time: lightweight or heavyweight? 🔥\n\nPick one and name the fighter you'd least want to draw first.",
@@ -5389,6 +5376,20 @@
       "community": "movies",
       "thread_id": "18143750860632674",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T13:01:44+00:00",
+      "text": "Best fight in the dark: Daredevil's hallway scene or Batman's alley scrap in Batman Begins? 🔥\n\nOne is a man reading every move through sound and instinct. The other is shadows, quick cuts and trusting your eyes when you can barely see them.\n\nWhich one would you rather defend with the lights off?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "LIGHTS OFF?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "17924257986547524",
+      "reply_id": "18132036430927278"
     }
   ],
   "ghosts": [
