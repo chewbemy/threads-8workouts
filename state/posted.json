@@ -1,19 +1,6 @@
 {
-  "counter": 651,
+  "counter": 652,
   "posts": [
-    {
-      "date": "2026-12-07T16:02:24+00:00",
-      "text": "Most stacked weight class of all time: lightweight or heavyweight? 🔥\n\nPick one and name the fighter you'd least want to draw first.",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "kickboxers-ring",
-      "card": "MOST STACKED?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18123268081785983",
-      "reply_id": "18135198044495182"
-    },
     {
       "date": "2026-12-07T16:31:25+00:00",
       "text": "Frank Martin from The Transporter or Jack Reacher: who wins a parking lot fight? 💪\n\nOne sticks to strict rules. The other reads the whole car park before he moves.",
@@ -5390,6 +5377,20 @@
       "community": null,
       "thread_id": "17924257986547524",
       "reply_id": "18132036430927278"
+    },
+    {
+      "date": "2026-12-24T13:31:28+00:00",
+      "text": "Best anime fight: Naruto vs Sasuke in the Valley of the End or Gon vs Hisoka in Hunter x Hunter? ⚡\n\nOne is speed, rage and a whole rivalry on the line. The other is feints, bluffing and waiting for the mistake.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ANIME OR FILM?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17996827803082302",
+      "reply_id": null
     }
   ],
   "ghosts": [
