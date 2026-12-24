@@ -1,19 +1,6 @@
 {
-  "counter": 655,
+  "counter": 656,
   "posts": [
-    {
-      "date": "2026-12-07T18:01:32+00:00",
-      "text": "Which movie fighter's stance would get fixed first in a real pad session: Keanu Reeves, Chuck Norris or Tony Jaa? 🥊",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "empty-ring-belt",
-      "card": "STANCE CHECK",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18110881049365552",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T18:31:23+00:00",
       "text": "No-touch knockouts are the cheapest magic trick in the dojo. 🥊\n\nTell the pad holder you can drop someone from three metres away, then ask them to stand still for the demo.\n\nYour style, your rules. Defend it in one line.",
@@ -5393,6 +5380,20 @@
       "product": null,
       "community": null,
       "thread_id": "18017669012994330",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T15:31:31+00:00",
+      "text": "Which movie gets footwork most wrong: The Matrix lobby in slow motion or Kill Bill's House of Blue Leaves? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FAKE FOOTWORK?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18127307575900947",
       "reply_id": null
     }
   ],
