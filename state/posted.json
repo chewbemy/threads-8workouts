@@ -1,19 +1,6 @@
 {
-  "counter": 657,
+  "counter": 658,
   "posts": [
-    {
-      "date": "2026-12-07T19:02:21+00:00",
-      "text": "Best counterpuncher of all time: Willie Pep or Floyd Patterson? 💪\n\nOne is all timing and slips. The other is all patience, waiting for the opening. Which would you drill first on the bag?",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "ring-sparring",
-      "card": "TIMING WINS?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18000705621050318",
-      "reply_id": "18010187804794283"
-    },
     {
       "date": "2026-12-07T19:34:24+00:00",
       "text": "⚡ Best knockout artist: Earnie Shavers or Gennady Golovkin?\n\nName your puncher, then tell us which shot you'd least want to see coming at you.",
@@ -5396,6 +5383,20 @@
       "community": null,
       "thread_id": "18131354983922889",
       "reply_id": "17873999457660576"
+    },
+    {
+      "date": "2026-12-24T16:31:31+00:00",
+      "text": "Best underdog fight in a movie: Cinderella Man or The Fighter? 🥊",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST UNDERDOG?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17921002851502194",
+      "reply_id": null
     }
   ],
   "ghosts": [
