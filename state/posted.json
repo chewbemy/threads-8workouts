@@ -1,19 +1,6 @@
 {
-  "counter": 667,
+  "counter": 668,
   "posts": [
-    {
-      "date": "2026-12-08T12:02:01+00:00",
-      "text": "Film night, one question: Kickboxer or Ong-Bak for the kick you'd most want to try on a bag? 🥊",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "TEXT",
-      "figure": null,
-      "card": "BAG TEST?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18124504702981880",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T12:31:23+00:00",
       "text": "Crouching Tiger's bamboo forest or Hero's lake duel? 🔥\n\nOne is treetop leaps. The other is stillness that breaks in one heartbeat.",
@@ -5405,6 +5392,20 @@
       "product": null,
       "community": null,
       "thread_id": "18022277909967187",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T21:31:28+00:00",
+      "text": "Which movie gets the mouthguard most wrong: Rocky or Fight Club? 🥊\n\nOne has fighters chatting clearly through a mouthful of rubber. The other has them spitting theirs out like it owes them money.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MOUTHGUARD?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18125194873998590",
       "reply_id": null
     }
   ],
