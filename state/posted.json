@@ -1,19 +1,6 @@
 {
-  "counter": 649,
+  "counter": 650,
   "posts": [
-    {
-      "date": "2026-12-07T15:01:42+00:00",
-      "text": "Some styles are too deadly for the ring. Funny, I've never met one that's too deadly for the pad holder. The lethal ones always seem to need a dim back room and a very long explanation. 🔥\n\nWhich style has the scariest name and the least live sparring? Argue your corner.",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "fighter-kick",
-      "card": "TOO DEADLY?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18394019791239642",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T15:31:28+00:00",
       "text": "Best champion of a decade: Julio César Chávez or Oscar De La Hoya? 💪\n\nOne pressed forward like the ring owed him money. The other kept the jab honest and the feet busy.",
@@ -5387,6 +5374,20 @@
       "product": null,
       "community": null,
       "thread_id": "18113697947328884",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T12:31:30+00:00",
+      "text": "Ethan Hunt or Robert McCall: who wins a hardware store brawl with nothing but tools on the shelves? 🥊\n\nOne runs on planning, gadgets and a stunt team. The other turns a quiet routine into a weapon. ⚡",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18143750860632674",
       "reply_id": null
     }
   ],
