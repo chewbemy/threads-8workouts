@@ -1,19 +1,6 @@
 {
-  "counter": 662,
+  "counter": 663,
   "posts": [
-    {
-      "date": "2026-12-07T21:31:19+00:00",
-      "text": "Which movie hero's guard collapses first in a real clinch: Neo, Ethan Hunt or John McClane? 💪\n\nDefend your pick in one line.",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "CLINCH TEST?",
-      "product": null,
-      "community": null,
-      "thread_id": "17895264600453582",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T22:02:17+00:00",
       "text": "Some schools hand out belts like loyalty points. Ten colours, one gi, and you've never taken a real hit before the certificate arrives.\n\nMy test is simple: if the grading includes a pad holder with a very tired face, I trust it. Which system would you put on your CV? 🔥",
@@ -5401,6 +5388,20 @@
       "community": "movies",
       "thread_id": "17959837323082780",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T19:01:38+00:00",
+      "text": "Best chin in a boxing film: Rocky Balboa taking the beatings in Rocky II or Jake LaMotta soaking up everything in Raging Bull? 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST CHIN?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18130463725698124",
+      "reply_id": "18084582338408810"
     }
   ],
   "ghosts": [
