@@ -1,19 +1,6 @@
 {
-  "counter": 669,
+  "counter": 670,
   "posts": [
-    {
-      "date": "2026-12-08T13:02:21+00:00",
-      "text": "Most fake move in action films: the hero who never gets winded, or the punch that drops someone from across the room? 🥊",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "emblem-gloves",
-      "card": "FAKE OR REAL?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17920168515513040",
-      "reply_id": "17888574684691491"
-    },
     {
       "date": "2026-12-08T13:31:27+00:00",
       "text": "Some styles yell on every strike, then go very quiet when the pad holder asks for pressure.\n\nLoud and hard are not the same thing. Which style has the loudest warm-up and the quietest sparring? ⚡",
@@ -5408,6 +5395,20 @@
       "community": null,
       "thread_id": "18119815622153474",
       "reply_id": "18660643534014054"
+    },
+    {
+      "date": "2026-12-24T22:31:41+00:00",
+      "text": "Best counterpuncher ever: Willie Pep or Pernell Whitaker? 🥊\n\nYou can pick, but no using the word 'slick'.",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "COUNTER GOAT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18169836697544733",
+      "reply_id": null
     }
   ],
   "ghosts": [
