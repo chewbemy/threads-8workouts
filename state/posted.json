@@ -1,19 +1,6 @@
 {
-  "counter": 658,
+  "counter": 659,
   "posts": [
-    {
-      "date": "2026-12-07T19:34:24+00:00",
-      "text": "⚡ Best knockout artist: Earnie Shavers or Gennady Golovkin?\n\nName your puncher, then tell us which shot you'd least want to see coming at you.",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "judo-throw",
-      "card": "KO ARTIST?",
-      "product": null,
-      "community": null,
-      "thread_id": "18032822789930780",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T20:01:36+00:00",
       "text": "Shang-Chi or Neo: who wins a fight on a bamboo pole? ⚡\n\nOne trained for it since childhood. The other learned the whole thing in a few uploads and still wants to argue about balance.",
@@ -5396,6 +5383,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17921002851502194",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T17:01:38+00:00",
+      "text": "Best train fight: From Russia with Love's sleeper compartment or Skyfall's moving roof? 🥊\n\nOne is cramped, close and all about the knife. The other is wind, rocking carriages and a lot of very expensive stunt work.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TRAIN FIGHT?",
+      "product": null,
+      "community": null,
+      "thread_id": "18658942798058224",
       "reply_id": null
     }
   ],
