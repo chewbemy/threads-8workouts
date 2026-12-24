@@ -1,19 +1,6 @@
 {
-  "counter": 665,
+  "counter": 666,
   "posts": [
-    {
-      "date": "2026-12-07T23:01:39+00:00",
-      "text": "Maximus from Gladiator or Rocky Balboa: who wins a no-ropes, no-rules fight? 🔥\n\nOne has a sword, a shield and a crowd that wants blood. The other has a jab and a stubborn streak.",
-      "pillar": "movie_matchups",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "uppercut-ring",
-      "card": "NO ROPES?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18017908974313787",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T23:32:14+00:00",
       "text": "Best UFC fighter ever: Georges St-Pierre or Anderson Silva? 💪\n\nOne built a complete game brick by brick. The other made the strange look routine.",
@@ -5404,6 +5391,20 @@
       "community": null,
       "thread_id": "18081823580771162",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T20:31:49+00:00",
+      "text": "Best sword duel: The Princess Bride's Inigo vs the Man in Black or Revenge of the Sith's volcano fight? ⚡\n\nOne is footwork, rhythm and a duel that talks back. The other is lava and two men who really should have checked their footing.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SWORD OR FIST?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17998049501851803",
+      "reply_id": "18182601808494403"
     }
   ],
   "ghosts": [
