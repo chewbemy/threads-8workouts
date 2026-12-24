@@ -1,19 +1,6 @@
 {
-  "counter": 652,
+  "counter": 653,
   "posts": [
-    {
-      "date": "2026-12-07T16:31:25+00:00",
-      "text": "Frank Martin from The Transporter or Jack Reacher: who wins a parking lot fight? 💪\n\nOne sticks to strict rules. The other reads the whole car park before he moves.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "heavy-bag",
-      "card": "PARKING LOT?",
-      "product": null,
-      "community": null,
-      "thread_id": "17900394675683330",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T17:01:33+00:00",
       "text": "Best training montage: Rocky's meat locker or The Karate Kid's fence? 🥊\n\nOne builds the punch. The other builds the patience. Which would you rather copy on a Monday?",
@@ -5390,6 +5377,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17996827803082302",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T14:01:39+00:00",
+      "text": "Aikido has the prettiest falls I've ever seen. Funny how the best ones always happen to the guy in the demo and never to the guy who asked for it. 🥊\n\nWhich style has the prettiest demo and the fewest sparring rounds? Defend yours.",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "DEMO CHECK?",
+      "product": null,
+      "community": null,
+      "thread_id": "17976402315197649",
       "reply_id": null
     }
   ],
