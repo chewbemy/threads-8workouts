@@ -1,19 +1,6 @@
 {
-  "counter": 670,
+  "counter": 671,
   "posts": [
-    {
-      "date": "2026-12-08T13:31:27+00:00",
-      "text": "Some styles yell on every strike, then go very quiet when the pad holder asks for pressure.\n\nLoud and hard are not the same thing. Which style has the loudest warm-up and the quietest sparring? ⚡",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "LOUD OR REAL?",
-      "product": null,
-      "community": null,
-      "thread_id": "18171846010475773",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T14:01:39+00:00",
       "text": "Rambo or Dutch from Predator: who wins a jungle scrap? 💪\n\nOne brings a knife and a bow. The other just hid in the mud and waited.",
@@ -5408,6 +5395,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18169836697544733",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-24T23:01:39+00:00",
+      "text": "Rama from The Raid or John Wick: who wins a stairwell scrap with no guns and no reset button? ⚡\n\nOne climbs every floor like the building owes him a fight. The other uses doors, rails and very quiet footwork.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "STAIRWELL?",
+      "product": null,
+      "community": null,
+      "thread_id": "18154518364530487",
       "reply_id": null
     }
   ],
