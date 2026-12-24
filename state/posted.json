@@ -1,19 +1,6 @@
 {
-  "counter": 653,
+  "counter": 654,
   "posts": [
-    {
-      "date": "2026-12-07T17:01:33+00:00",
-      "text": "Best training montage: Rocky's meat locker or The Karate Kid's fence? 🥊\n\nOne builds the punch. The other builds the patience. Which would you rather copy on a Monday?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "uppercut-ring",
-      "card": "BEST MONTAGE?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18434523889148303",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T17:32:23+00:00",
       "text": "⚡ Best elevator fight: Drive or Kiss of the Dragon?\n\nOne is tight, brutal and over before you can blink. The other makes every floor feel longer. Which one would you rather be stuck in with a bad opponent?",
@@ -5392,6 +5379,20 @@
       "community": null,
       "thread_id": "17976402315197649",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T14:31:43+00:00",
+      "text": "Best middleweight of the 80s: Marvin Hagler or Thomas Hearns? 🔥\n\nOne came forward low and never stopped moving. The other reached from long range like he owned the whole ring.\n\nWho would you want in your corner for a twelve-round war?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ONE MORE ROUND",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18153139396594784",
+      "reply_id": "18126157814063989"
     }
   ],
   "ghosts": [
