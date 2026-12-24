@@ -1,19 +1,6 @@
 {
-  "counter": 668,
+  "counter": 669,
   "posts": [
-    {
-      "date": "2026-12-08T12:31:23+00:00",
-      "text": "Crouching Tiger's bamboo forest or Hero's lake duel? 🔥\n\nOne is treetop leaps. The other is stillness that breaks in one heartbeat.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "empty-ring-belt",
-      "card": "FOREST OR LAKE",
-      "product": null,
-      "community": null,
-      "thread_id": "18118385174127210",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T13:02:21+00:00",
       "text": "Most fake move in action films: the hero who never gets winded, or the punch that drops someone from across the room? 🥊",
@@ -5407,6 +5394,20 @@
       "community": "movies",
       "thread_id": "18125194873998590",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T22:01:38+00:00",
+      "text": "Sugar Ray Robinson or Muhammad Ali: whose footwork would you steal for your bag work? 🥊\n\nOne glided like a ballroom dancer with a grudge. The other changed angles like a cat on a wet kitchen floor.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FOOTWORK DUEL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18119815622153474",
+      "reply_id": "18660643534014054"
     }
   ],
   "ghosts": [
