@@ -1,19 +1,6 @@
 {
-  "counter": 659,
+  "counter": 660,
   "posts": [
-    {
-      "date": "2026-12-07T20:01:36+00:00",
-      "text": "Shang-Chi or Neo: who wins a fight on a bamboo pole? ⚡\n\nOne trained for it since childhood. The other learned the whole thing in a few uploads and still wants to argue about balance.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "cage-grappling",
-      "card": "BAMBOO FIGHT?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18383088811240873",
-      "reply_id": null
-    },
     {
       "date": "2026-12-07T20:32:07+00:00",
       "text": "Best kitchen fight: Kung Fu Hustle or The Protector? 🥊\n\nPick one and name the single move you'd steal for the bag.",
@@ -5398,6 +5385,20 @@
       "community": null,
       "thread_id": "18658942798058224",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-24T17:31:52+00:00",
+      "text": "Some schools have more belt colours than a paint shop and fewer rounds than a kettle needs to boil. 💪\n\nNothing wrong with a rainbow of ribbons. Just don't call it a street test until somebody hits back.\n\nWhich belt took you longest to earn?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BELT CHECK?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18133637995854111",
+      "reply_id": "17919467358593643"
     }
   ],
   "ghosts": [
