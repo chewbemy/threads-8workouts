@@ -1,19 +1,6 @@
 {
-  "counter": 663,
+  "counter": 664,
   "posts": [
-    {
-      "date": "2026-12-07T22:02:17+00:00",
-      "text": "Some schools hand out belts like loyalty points. Ten colours, one gi, and you've never taken a real hit before the certificate arrives.\n\nMy test is simple: if the grading includes a pad holder with a very tired face, I trust it. Which system would you put on your CV? 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "kickboxers-ring",
-      "card": "BELT COUNT?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18001905128835308",
-      "reply_id": "18212326564323768"
-    },
     {
       "date": "2026-12-07T22:31:27+00:00",
       "text": "Best jab of all time: Lennox Lewis or Wladimir Klitschko? 💪\n\nOne used it to measure the distance like a tape measure. The other kept the door shut until the rounds ran out.",
@@ -5402,6 +5389,20 @@
       "community": null,
       "thread_id": "18130463725698124",
       "reply_id": "18084582338408810"
+    },
+    {
+      "date": "2026-12-24T19:31:41+00:00",
+      "text": "Jack Reacher or Neo: who wins a parking garage scrap with no guns and no reset button? 🔥\n\nOne is a big ex-cop who measures distance like a tape measure. The other bends the rules of the room and still has to breathe.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GARAGE SCRAP?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17981286702150424",
+      "reply_id": null
     }
   ],
   "ghosts": [
