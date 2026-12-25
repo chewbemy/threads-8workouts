@@ -1,19 +1,6 @@
 {
-  "counter": 688,
+  "counter": 689,
   "posts": [
-    {
-      "date": "2026-12-08T22:31:29+00:00",
-      "text": "Best tournament final on screen: Bloodsport or Ip Man? 🥊\n\nOne runs on pure grit. The other keeps the hands tight and the feet honest. Pick one and defend it in a line.",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "FIGHT NIGHT?",
-      "product": null,
-      "community": null,
-      "thread_id": "18127972630901494",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T23:01:46+00:00",
       "text": "Best one-take fight: Atomic Blonde's stairwell or Oldboy's hallway? 🥊\n\nOne is a stairwell where every bruise is in plain view. The other is a corridor with a hammer and nowhere to hide. Which one would you study frame by frame?",
@@ -5426,6 +5413,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18160676725544009",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T20:01:23+00:00",
+      "text": "Some arts promise you win without ever touching the other guy. Lovely plan. Which one has tried it on a partner who throws back? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "NO-TOUCH WIN?",
+      "product": null,
+      "community": null,
+      "thread_id": "18036025649863231",
       "reply_id": null
     }
   ],
