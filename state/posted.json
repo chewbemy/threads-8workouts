@@ -1,19 +1,6 @@
 {
-  "counter": 675,
+  "counter": 676,
   "posts": [
-    {
-      "date": "2026-12-08T16:02:22+00:00",
-      "text": "⚡ Best animated fight: Kung Fu Panda or Spider-Man: Into the Spider-Verse?\n\nOne keeps the sightlines clean and the feet readable. The other breaks the frame on purpose.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "flying-kick",
-      "card": "ANIME FIGHT?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17908379709603775",
-      "reply_id": "17877938169692139"
-    },
     {
       "date": "2026-12-08T16:31:24+00:00",
       "text": "Which movie fighter survives a real amateur fight: John Wick, Jason Bourne or Robert McCall? 🥊\n\nTwo of them never seem to miss. One never seems to get tired. Who gets tagged first in round one?",
@@ -5414,6 +5401,20 @@
       "community": null,
       "thread_id": "18222946018361516",
       "reply_id": "18131137318906166"
+    },
+    {
+      "date": "2026-12-25T13:31:34+00:00",
+      "text": "💪 Bruce Lee or Muhammad Ali: who would you bring back for one more fight?\n\nOne is the speed and precision of the movie screen. The other is the noise, the footwork and the mouth that filled the arena. Which rematch would you pay to watch?",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "RETURN MATCH",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18661394848008540",
+      "reply_id": null
     }
   ],
   "ghosts": [
