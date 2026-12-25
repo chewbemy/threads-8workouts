@@ -1,19 +1,6 @@
 {
-  "counter": 682,
+  "counter": 683,
   "posts": [
-    {
-      "date": "2026-12-08T19:31:24+00:00",
-      "text": "Best hallway fight: Oldboy or Hard Boiled? 🔥\n\nOne is a corridor, a hammer and pure stubborn rage. The other is a hospital, a mountain of gunfire and no room to breathe.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "ring-sparring",
-      "card": "HALLWAY WAR?",
-      "product": null,
-      "community": null,
-      "thread_id": "17947653039092366",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T20:01:41+00:00",
       "text": "Film villain who monologues, or villain who stands still for the spinning kick: who gets tagged first in real sparring? 🔥",
@@ -5420,6 +5407,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18108619889169086",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T17:01:32+00:00",
+      "text": "Roberto Duran or Sugar Ray Leonard: who would you bring back for one more fight? 🥊\n\nOne fought like a street scrap with a grudge. The other boxed like the ring was a dance floor with a stopwatch.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "REMATCH?",
+      "product": null,
+      "community": null,
+      "thread_id": "18029813030952287",
       "reply_id": null
     }
   ],
