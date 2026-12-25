@@ -1,19 +1,6 @@
 {
-  "counter": 694,
+  "counter": 695,
   "posts": [
-    {
-      "date": "2026-12-09T13:31:32+00:00",
-      "text": "Most stacked weight class ever: middleweight or lightweight? 💪\n\nOne has so much depth that every ranking turns into an argument.",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "emblem-gloves",
-      "card": "STACKED?",
-      "product": null,
-      "community": null,
-      "thread_id": "18080793272744738",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T14:01:40+00:00",
       "text": "Best training montage in a fight film: The Karate Kid's fence and wax drills, or Rocky sprinting up the steps? 🔥\n\nPick one and tell me which drill you'd actually copy on Monday.",
@@ -5432,6 +5419,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18144172774636582",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T23:01:27+00:00",
+      "text": "Which movie fighter lasts three rounds of real amateur sparring: John McClane, Daniel LaRusso or Ong-Bak's hero? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO LASTS?",
+      "product": null,
+      "community": null,
+      "thread_id": "17902383147685154",
       "reply_id": null
     }
   ],
