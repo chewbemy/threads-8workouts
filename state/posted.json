@@ -1,19 +1,6 @@
 {
-  "counter": 674,
+  "counter": 675,
   "posts": [
-    {
-      "date": "2026-12-08T15:31:31+00:00",
-      "text": "Best fight film to show a new gym member: The Raid or Enter the Dragon? 🔥",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "fighter-kick",
-      "card": "FIGHT FILM?",
-      "product": null,
-      "community": null,
-      "thread_id": "18406251178203063",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T16:02:22+00:00",
       "text": "⚡ Best animated fight: Kung Fu Panda or Spider-Man: Into the Spider-Verse?\n\nOne keeps the sightlines clean and the feet readable. The other breaks the frame on purpose.",
@@ -5413,6 +5400,20 @@
       "community": "movies",
       "thread_id": "18671782921051526",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T13:01:29+00:00",
+      "text": "Every style says its finishes come in two seconds. Funny, the stopwatch always starts after the other guy's first jab. 🥊\n\nWant a fairer test? Three minutes, a partner who throws back at half speed, and nobody gets a free ending.\n\nWhich art has the quickest finish on paper?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FAST FINISH?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18222946018361516",
+      "reply_id": "18131137318906166"
     }
   ],
   "ghosts": [
