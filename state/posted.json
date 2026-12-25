@@ -1,19 +1,6 @@
 {
-  "counter": 676,
+  "counter": 677,
   "posts": [
-    {
-      "date": "2026-12-08T16:31:24+00:00",
-      "text": "Which movie fighter survives a real amateur fight: John Wick, Jason Bourne or Robert McCall? 🥊\n\nTwo of them never seem to miss. One never seems to get tired. Who gets tagged first in round one?",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "REAL SPAR?",
-      "product": null,
-      "community": null,
-      "thread_id": "18118898171593150",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T17:01:40+00:00",
       "text": "Blade or Wolverine: who wins a rooftop scrap? 💪\n\nOne has a sword and a bad attitude about daylight. The other heals fast and never stops coming forward.",
@@ -5414,6 +5401,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18661394848008540",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T14:01:28+00:00",
+      "text": "Best trash talk in a fight film: Apollo Creed in Rocky or Chong Li in Bloodsport? 🔥",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TRASH TALK?",
+      "product": null,
+      "community": null,
+      "thread_id": "17898991176438213",
       "reply_id": null
     }
   ],
