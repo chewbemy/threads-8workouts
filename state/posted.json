@@ -1,19 +1,6 @@
 {
-  "counter": 690,
+  "counter": 691,
   "posts": [
-    {
-      "date": "2026-12-08T23:32:11+00:00",
-      "text": "Which movie clinch would last one round in real amateur sparring: Rocky IV or Million Dollar Baby? 🥊",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "uppercut-ring",
-      "card": "CLINCH TEST?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18116505412890274",
-      "reply_id": "18112582397307642"
-    },
     {
       "date": "2026-12-09T12:02:12+00:00",
       "text": "Mulan or Black Widow: who wins a training yard scrap? 💪\n\nOne fights with a staff and a lot to prove. The other learned quiet, close-range work and never wastes a motion.",
@@ -5429,6 +5416,20 @@
       "community": "boxing",
       "thread_id": "18109328270531010",
       "reply_id": "18104041376446734"
+    },
+    {
+      "date": "2026-12-25T21:01:30+00:00",
+      "text": "Best fight-film trainer: Mr. Miyagi or Mickey from Rocky? 🥊\n\nOne has you painting fences. The other has you running stairs until your legs file a complaint. Which one would you rather train under?",
+      "pillar": "debate",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MENTOR DEBATE",
+      "product": null,
+      "community": null,
+      "thread_id": "18099097478692016",
+      "reply_id": null
     }
   ],
   "ghosts": [
