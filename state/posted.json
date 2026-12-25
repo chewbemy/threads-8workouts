@@ -1,19 +1,6 @@
 {
-  "counter": 693,
+  "counter": 694,
   "posts": [
-    {
-      "date": "2026-12-09T13:02:15+00:00",
-      "text": "Best heavyweight of the 1990s: Evander Holyfield or Riddick Bowe? 🥊\n\nPick one and tell me who you'd least want to clinch with for three rounds.",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "empty-ring-belt",
-      "card": "BEST 90S?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17963492283270962",
-      "reply_id": "18109560452568421"
-    },
     {
       "date": "2026-12-09T13:31:32+00:00",
       "text": "Most stacked weight class ever: middleweight or lightweight? 💪\n\nOne has so much depth that every ranking turns into an argument.",
@@ -5432,6 +5419,20 @@
       "community": null,
       "thread_id": "18105425705555122",
       "reply_id": "18257265616310043"
+    },
+    {
+      "date": "2026-12-25T22:31:18+00:00",
+      "text": "Best anime fight: Goku vs Vegeta on the wasteland or Naruto vs Sasuke at the Valley of the End? 🔥\n\nOne is energy blasts and planet-sized damage. The other is two rivals trading jutsu and grudges on a cliff-top stage.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ANIME FIGHT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18144172774636582",
+      "reply_id": null
     }
   ],
   "ghosts": [
