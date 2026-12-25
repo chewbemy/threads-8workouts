@@ -1,19 +1,6 @@
 {
-  "counter": 673,
+  "counter": 674,
   "posts": [
-    {
-      "date": "2026-12-08T15:01:39+00:00",
-      "text": "Best boxer of all time: Sugar Ray Robinson or Floyd Mayweather? 💪\n\nOne was pure textbook. The other lives on footwork and timing. Pick one and give me your reason in five words.",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "BEST BOXER?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18000901104098566",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T15:31:31+00:00",
       "text": "Best fight film to show a new gym member: The Raid or Enter the Dragon? 🔥",
@@ -5411,6 +5398,20 @@
       "product": null,
       "community": null,
       "thread_id": "17939647953143663",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T12:31:21+00:00",
+      "text": "Which movie gets the knockout most wrong: Rocky IV or Million Dollar Baby? 🔥\n\nOne has a finish that looks like a cartoon with a sound effect. The other has a stoppage that makes you wonder who was in charge of the corner.\n\nWhich one would you show a new amateur as a warning?",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "KO OR NO KO?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18671782921051526",
       "reply_id": null
     }
   ],
