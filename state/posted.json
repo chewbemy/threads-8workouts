@@ -1,19 +1,6 @@
 {
-  "counter": 678,
+  "counter": 679,
   "posts": [
-    {
-      "date": "2026-12-08T17:32:07+00:00",
-      "text": "⚡ I thought the deadliest style had the longest name on the wall. Then I found one that trains the punch in your head first. Years later, the punch is still in your head.\n\nWhich style has the best spirit and the worst cardio? Defend yours.",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "uppercut-ring",
-      "card": "STYLE WARS?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17912290617333742",
-      "reply_id": "18290743702293585"
-    },
     {
       "date": "2026-12-08T18:01:36+00:00",
       "text": "Bring one legend back for one more fight: Sugar Ray Leonard or Joe Frazier? 🥊\n\nPrime version only, no comeback tour. Who do you back, and why?",
@@ -5417,6 +5404,20 @@
       "community": "boxing",
       "thread_id": "17913753696333699",
       "reply_id": "17921041242660306"
+    },
+    {
+      "date": "2026-12-25T15:01:25+00:00",
+      "text": "Best treetop fight: Crouching Tiger's bamboo duel or Hero's lake showdown? 🔥\n\nWhich one would you rather fight on a branch?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BAMBOO DUEL?",
+      "product": null,
+      "community": null,
+      "thread_id": "18383414554240109",
+      "reply_id": null
     }
   ],
   "ghosts": [
