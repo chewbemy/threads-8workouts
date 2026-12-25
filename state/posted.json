@@ -1,19 +1,6 @@
 {
-  "counter": 687,
+  "counter": 688,
   "posts": [
-    {
-      "date": "2026-12-08T22:02:30+00:00",
-      "text": "Best chin of all time: Roy Jones Jr or Ricky Hatton? 🥊\n\nForget the highlight reels. Which style would you trust to take a clean shot and still keep its feet?",
-      "pillar": "debate",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "flying-kick",
-      "card": "BEST CHIN?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18100148111696141",
-      "reply_id": "18125510479986396"
-    },
     {
       "date": "2026-12-08T22:31:29+00:00",
       "text": "Best tournament final on screen: Bloodsport or Ip Man? 🥊\n\nOne runs on pure grit. The other keeps the hands tight and the feet honest. Pick one and defend it in a line.",
@@ -5426,6 +5413,20 @@
       "community": null,
       "thread_id": "18120713225031579",
       "reply_id": "18124357889051822"
+    },
+    {
+      "date": "2026-12-25T19:31:19+00:00",
+      "text": "Which movie gets the clinch most wrong: Million Dollar Baby or Gladiator? 🥊\n\nPick your offender and name the rule they broke.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CLINCH CHECK?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18160676725544009",
+      "reply_id": null
     }
   ],
   "ghosts": [
