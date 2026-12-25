@@ -1,19 +1,6 @@
 {
-  "counter": 681,
+  "counter": 682,
   "posts": [
-    {
-      "date": "2026-12-08T19:02:17+00:00",
-      "text": "Best battle cry in a fight film: Kill Bill, Kickboxer or The Last Dragon? 🔥\n\nBig yell, small breath. Which one would still work when round three starts?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "emblem-gloves",
-      "card": "BATTLE CRY?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17916022089575965",
-      "reply_id": "18106472168640510"
-    },
     {
       "date": "2026-12-08T19:31:24+00:00",
       "text": "Best hallway fight: Oldboy or Hard Boiled? 🔥\n\nOne is a corridor, a hammer and pure stubborn rage. The other is a hospital, a mountain of gunfire and no room to breathe.",
@@ -5420,6 +5407,20 @@
       "community": null,
       "thread_id": "17985282255136105",
       "reply_id": "17896811904456496"
+    },
+    {
+      "date": "2026-12-25T16:31:27+00:00",
+      "text": "Too deadly for the ring, apparently. Strange how it's never too deadly for a Tuesday sparring round. Which myth lasts longest? 🥊",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "TOO DEADLY?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18108619889169086",
+      "reply_id": null
     }
   ],
   "ghosts": [
