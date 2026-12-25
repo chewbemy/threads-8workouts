@@ -1,19 +1,6 @@
 {
-  "counter": 691,
+  "counter": 692,
   "posts": [
-    {
-      "date": "2026-12-09T12:02:12+00:00",
-      "text": "Mulan or Black Widow: who wins a training yard scrap? 💪\n\nOne fights with a staff and a lot to prove. The other learned quiet, close-range work and never wastes a motion.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "TEXT",
-      "figure": null,
-      "card": "WHO WINS?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18117128042162613",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T12:31:39+00:00",
       "text": "⚡ Every style has a legend who trained on a mountain, lived on one grain of rice and never got tired. Funny, that legend never shows up for the pad work.\n\nWhich style's ancestors would still be standing in round five?",
@@ -5429,6 +5416,20 @@
       "product": null,
       "community": null,
       "thread_id": "18099097478692016",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T21:31:26+00:00",
+      "text": "Drunken Master or Fist of Fury: whose footwork would you steal for your bag work? 🥊\n\nOne looks like it's about to fall over and never does. The other is straight lines and zero wasted movement.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "DRUNK OR FIST?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18163871683515228",
       "reply_id": null
     }
   ],
