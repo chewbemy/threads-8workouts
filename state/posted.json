@@ -1,19 +1,6 @@
 {
-  "counter": 672,
+  "counter": 673,
   "posts": [
-    {
-      "date": "2026-12-08T14:32:13+00:00",
-      "text": "⚡ Best rivalry of all time: Hagler vs Hearns or Gatti vs Ward? Pick one. Which round would you rewatch first?",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "cage-grappling",
-      "card": "RIVALRY PICK?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "17923613751466516",
-      "reply_id": "17962211145328189"
-    },
     {
       "date": "2026-12-08T15:01:39+00:00",
       "text": "Best boxer of all time: Sugar Ray Robinson or Floyd Mayweather? 💪\n\nOne was pure textbook. The other lives on footwork and timing. Pick one and give me your reason in five words.",
@@ -5411,6 +5398,20 @@
       "community": "boxing",
       "thread_id": "17888459721630661",
       "reply_id": "18443536117182643"
+    },
+    {
+      "date": "2026-12-25T12:01:45+00:00",
+      "text": "Best final fight: Enter the Dragon's mirror hall or Kung Fu Panda's Hall of Heroes? 🥊\n\nOne is mirrors, reflections and a fight that messes with your eyes. The other is colour, wit and a showdown with plenty of heart.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST FINALE?",
+      "product": null,
+      "community": null,
+      "thread_id": "17939647953143663",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5568,6 +5569,11 @@
       "date": "2026-12-24T12:01:42+00:00",
       "text": "Morning session or night session: which one do you actually show up for? Be honest, nobody's checking. 🔥",
       "thread_id": "17924180832546613"
+    },
+    {
+      "date": "2026-12-25T12:01:32+00:00",
+      "text": "🔥 Favourite 3-punch combo? Jab-cross-hook, or something sneakier you only throw when nobody's looking? One line.",
+      "thread_id": "18135245245891128"
     }
   ],
   "started": "2026-11-24"
