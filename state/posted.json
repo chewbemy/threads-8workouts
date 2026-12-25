@@ -1,19 +1,6 @@
 {
-  "counter": 686,
+  "counter": 687,
   "posts": [
-    {
-      "date": "2026-12-08T21:31:36+00:00",
-      "text": "Best southpaw of all time: Pernell Whitaker or Marco Antonio Barrera? 🔥\n\nPick one and tell me why your orthodox sparring partners hated you first.",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "fighter-kick",
-      "card": "BEST SOUTHPAW?",
-      "product": null,
-      "community": null,
-      "thread_id": "17924771331459839",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T22:02:30+00:00",
       "text": "Best chin of all time: Roy Jones Jr or Ricky Hatton? 🥊\n\nForget the highlight reels. Which style would you trust to take a clean shot and still keep its feet?",
@@ -5425,6 +5412,20 @@
       "community": "movies",
       "thread_id": "18119952479098206",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-25T19:01:29+00:00",
+      "text": "Best comedy fight: Hot Fuzz's supermarket scrap or Snatch's bare-knuckle bouts? 🥊\n\nOne is shelves, slapstick and a sense of timing that actually works. The other is grubby fists, bad decisions and a crowd that's paid to lose its temper.\n\nWhich one would you rather defend in a crowded aisle?",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST BRAWL?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18120713225031579",
+      "reply_id": "18124357889051822"
     }
   ],
   "ghosts": [
