@@ -1,19 +1,6 @@
 {
-  "counter": 684,
+  "counter": 685,
   "posts": [
-    {
-      "date": "2026-12-08T20:32:16+00:00",
-      "text": "Mad Max or Furiosa: who wins a fuel-tanker scrap in the desert? 💪\n\nOne fights with a shotgun and a bad mood. The other fights like the road owes her money.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "cage-grappling",
-      "card": "DESERT DUEL?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18472075981185364",
-      "reply_id": "18139285198660007"
-    },
     {
       "date": "2026-12-08T21:01:38+00:00",
       "text": "Some styles train for ten attackers in a dark alley. Funny, the attackers never turn up to the seminar. 🔥\n\nWhich style has the most obedient imaginary opponent?",
@@ -5423,6 +5410,20 @@
       "community": "boxing",
       "thread_id": "18003402933106262",
       "reply_id": "18106161830075249"
+    },
+    {
+      "date": "2026-12-25T18:01:32+00:00",
+      "text": "Jason Bourne or Ip Man: who wins a corridor scrap with a rolled-up newspaper? 🥊\n\nOne improvises, close and dirty. The other holds the centre.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CORRIDOR WHO?",
+      "product": null,
+      "community": null,
+      "thread_id": "17971291806247633",
+      "reply_id": null
     }
   ],
   "ghosts": [
