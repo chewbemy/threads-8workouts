@@ -1,19 +1,6 @@
 {
-  "counter": 679,
+  "counter": 680,
   "posts": [
-    {
-      "date": "2026-12-08T18:01:36+00:00",
-      "text": "Bring one legend back for one more fight: Sugar Ray Leonard or Joe Frazier? 🥊\n\nPrime version only, no comeback tour. Who do you back, and why?",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "ONE MORE FIGHT",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18362480641174107",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T18:31:32+00:00",
       "text": "Best trash talker of all time: Muhammad Ali or Conor McGregor? 🔥\n\nOne made the press room a stage. The other made every walkout a show.",
@@ -5417,6 +5404,20 @@
       "product": null,
       "community": null,
       "thread_id": "18383414554240109",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T15:31:22+00:00",
+      "text": "Best spy brawl: Casino Royale's bathroom fight or Kingsman's church scrap? 🔥\n\nOne is cramped, dirty and full of hard furniture. The other is a suit-and-blades mess that somehow still looks neat.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "SUIT OR BOND?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18067491929566410",
       "reply_id": null
     }
   ],
