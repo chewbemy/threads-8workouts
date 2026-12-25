@@ -1,19 +1,6 @@
 {
-  "counter": 685,
+  "counter": 686,
   "posts": [
-    {
-      "date": "2026-12-08T21:01:38+00:00",
-      "text": "Some styles train for ten attackers in a dark alley. Funny, the attackers never turn up to the seminar. 🔥\n\nWhich style has the most obedient imaginary opponent?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "IMAGINARY FOE?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "17919953079489452",
-      "reply_id": null
-    },
     {
       "date": "2026-12-08T21:31:36+00:00",
       "text": "Best southpaw of all time: Pernell Whitaker or Marco Antonio Barrera? 🔥\n\nPick one and tell me why your orthodox sparring partners hated you first.",
@@ -5423,6 +5410,20 @@
       "product": null,
       "community": null,
       "thread_id": "17971291806247633",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-25T18:31:39+00:00",
+      "text": "Best long-take fight: Oldboy's hallway or Kill Bill's House of Blue Leaves? 🔥\n\nOne is a single take with no place to hide. The other is colour, blades and a lot of very neat choreography.\n\nWhich one would you rather have on your reel?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "LONG TAKE?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18119952479098206",
       "reply_id": null
     }
   ],
