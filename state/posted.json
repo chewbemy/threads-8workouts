@@ -1,19 +1,6 @@
 {
-  "counter": 697,
+  "counter": 698,
   "posts": [
-    {
-      "date": "2026-12-09T15:02:01+00:00",
-      "text": "Movie fighters never take a knee, never lose their breath, never check the clock.\n\nIf a real cornerman was watching, which film fight gets the towel in first: Rocky III, Kickboxer or Bloodsport? ⚡",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "cage-grappling",
-      "card": "REAL OR FILM?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18234788992333815",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T15:31:33+00:00",
       "text": "Hit-Girl or Lara Croft: who wins a hallway scrap? 🥊\n\nOne trained like a weapon from age ten. The other brings the bigger toolkit and a lot of ceiling-climbing.",
@@ -5435,6 +5422,20 @@
       "product": null,
       "community": null,
       "thread_id": "18039613451672367",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T12:31:24+00:00",
+      "text": "Bane from The Dark Knight Rises or Furiosa from Mad Max: Fury Road. Who wins a pit fight with no gloves and no second chances? ⚡\n\nMask and a plan against a metal arm and a lot of grievance.",
+      "pillar": "movie_matchups",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MASK VS ARM",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18109146011464895",
       "reply_id": null
     }
   ],
