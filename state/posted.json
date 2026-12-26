@@ -1,19 +1,6 @@
 {
-  "counter": 713,
+  "counter": 714,
   "posts": [
-    {
-      "date": "2026-12-09T23:01:43+00:00",
-      "text": "Best elbow scene on film: Ong-Bak or Undisputed 3? 🥊\n\nWhich one would the referee stop first?",
-      "pillar": "movies",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "BEST ELBOWS?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18651015010041546",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T23:32:15+00:00",
       "text": "Some styles promise a knockout without contact. Funny, every knockout I've ever seen ended with the floor touching a face. 💪\n\nWhich style has the most wins by remote control?",
@@ -5452,6 +5439,20 @@
       "community": null,
       "thread_id": "17981070150169577",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T20:31:27+00:00",
+      "text": "Which fight-film hero keeps the best guard: Bruce Lee in Enter the Dragon or Ip Man? 🥊\n\nName the hand that drops first.",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST GUARD?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "17915680284670276",
+      "reply_id": "18157806796547178"
     }
   ],
   "ghosts": [
