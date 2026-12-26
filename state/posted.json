@@ -1,19 +1,6 @@
 {
-  "counter": 705,
+  "counter": 706,
   "posts": [
-    {
-      "date": "2026-12-09T19:02:29+00:00",
-      "text": "Conan or Kratos: who wins a cliff-top scrap? 🥊\n\nOne has a blade and a long stride. The other has chains, a grip like a vice and zero interest in backing off.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "empty-ring-belt",
-      "card": "CLIFF SCRAP?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18139679038659239",
-      "reply_id": "18130179667677985"
-    },
     {
       "date": "2026-12-09T19:31:28+00:00",
       "text": "Some schools drill the headlock escape with a partner who taps before the squeeze. Then the real headlock shows up in a car park, and the polite partner is nowhere to be found.\n\nWhich style has the most polite training partner? 🔥",
@@ -5444,6 +5431,20 @@
       "community": null,
       "thread_id": "18158738740526853",
       "reply_id": "18194714059418742"
+    },
+    {
+      "date": "2026-12-26T16:31:20+00:00",
+      "text": "Best head movement ever: Muhammad Ali or Neo in The Matrix? 🔥\n\nOne slipped punches on a rhythm you could set your watch to. The other let the bullets go past like they had somewhere better to be.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST DODGE?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "17987535012131691",
+      "reply_id": null
     }
   ],
   "ghosts": [
