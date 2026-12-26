@@ -1,19 +1,6 @@
 {
-  "counter": 699,
+  "counter": 700,
   "posts": [
-    {
-      "date": "2026-12-09T16:02:37+00:00",
-      "text": "I thought boxing was the best martial art... then I remembered every martial art thinks it's the best martial art. 🥊\n\nBoxing just wears gloves and skips the argument. Which style claims the most and spars the least?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "fighter-kick",
-      "card": "STYLE WAR?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "17976551847193315",
-      "reply_id": "18121839112791275"
-    },
     {
       "date": "2026-12-09T16:31:33+00:00",
       "text": "Best champion of the 2000s: Bernard Hopkins or Joe Calzaghe? 🥊\n\nName the one fight that settles it for you.",
@@ -5438,6 +5425,20 @@
       "community": null,
       "thread_id": "18125687128979297",
       "reply_id": "18141722479812730"
+    },
+    {
+      "date": "2026-12-26T13:31:26+00:00",
+      "text": "Best fight on a wet floor: Kill Bill's Crazy 88 brawl or Ip Man's wing chun scrap? 🥊\n\nWhich one would you rather fight in socks?",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WET FLOOR?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18116167919280768",
+      "reply_id": null
     }
   ],
   "ghosts": [
