@@ -1,19 +1,6 @@
 {
-  "counter": 714,
+  "counter": 715,
   "posts": [
-    {
-      "date": "2026-12-09T23:32:15+00:00",
-      "text": "Some styles promise a knockout without contact. Funny, every knockout I've ever seen ended with the floor touching a face. 💪\n\nWhich style has the most wins by remote control?",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "VIDEO",
-      "figure": "heavy-bag",
-      "card": "NO-TOUCH KO?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18122213153601486",
-      "reply_id": "18147534490647156"
-    },
     {
       "date": "2026-12-10T12:02:00+00:00",
       "text": "Old-school roadwork or modern strength training: which builds the better engine? ⚡\n\nMiles on the road or sessions under the bar. Which one do you trust when the pace drops and the pads come out?",
@@ -5453,6 +5440,20 @@
       "community": "boxing",
       "thread_id": "17915680284670276",
       "reply_id": "18157806796547178"
+    },
+    {
+      "date": "2026-12-26T21:01:27+00:00",
+      "text": "Best animated fight: Kung Fu Panda's Tai Lung showdown or Ninja Scroll's Jubei? 🔥\n\nOne is bright colour, bouncy timing and big comic energy. The other is blades, rain and footwork that stays low and honest.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ANIME OR TOON?",
+      "product": null,
+      "community": null,
+      "thread_id": "18402437212204478",
+      "reply_id": null
     }
   ],
   "ghosts": [
