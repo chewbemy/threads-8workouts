@@ -1,19 +1,6 @@
 {
-  "counter": 711,
+  "counter": 712,
   "posts": [
-    {
-      "date": "2026-12-09T22:02:19+00:00",
-      "text": "Which film got a martial art most right: Crouching Tiger or The Matrix? 🥊\n\nDefend your pick in one line.",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "VIDEO",
-      "figure": "fighter-kick",
-      "card": "REAL OR FILM?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18091802864705743",
-      "reply_id": "17899582947426852"
-    },
     {
       "date": "2026-12-09T22:31:28+00:00",
       "text": "The Bride or Neo: who wins a warehouse scrap? 🥊\n\nA sword and a grudge list, against a lobby full of guards and a lot of bullet time.",
@@ -5450,6 +5437,20 @@
       "community": null,
       "thread_id": "18125773888950184",
       "reply_id": "18022838261988940"
+    },
+    {
+      "date": "2026-12-26T19:31:20+00:00",
+      "text": "Greatest of all time: Joe Louis or Muhammad Ali? 🥊\n\nOne is a jab and a straight right with no fuss. The other is footwork and a mouth that never shut up.\n\nWhich one would you want in your corner at the end of round twelve?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "GOAT?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18119145494137191",
+      "reply_id": null
     }
   ],
   "ghosts": [
