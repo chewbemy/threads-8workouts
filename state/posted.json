@@ -1,19 +1,6 @@
 {
-  "counter": 712,
+  "counter": 713,
   "posts": [
-    {
-      "date": "2026-12-09T22:31:28+00:00",
-      "text": "The Bride or Neo: who wins a warehouse scrap? 🥊\n\nA sword and a grudge list, against a lobby full of guards and a lot of bullet time.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "BRIDE OR NEO?",
-      "product": null,
-      "community": null,
-      "thread_id": "18086586341341050",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T23:01:43+00:00",
       "text": "Best elbow scene on film: Ong-Bak or Undisputed 3? 🥊\n\nWhich one would the referee stop first?",
@@ -5450,6 +5437,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18119145494137191",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T20:01:31+00:00",
+      "text": "Best left hook ever: Joe Frazier or Ricky Hatton? 💪\n\nSettle it by the hips, not the highlight reel.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "LEFT HOOK?",
+      "product": null,
+      "community": null,
+      "thread_id": "17981070150169577",
       "reply_id": null
     }
   ],
