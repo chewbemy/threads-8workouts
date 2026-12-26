@@ -1,19 +1,6 @@
 {
-  "counter": 701,
+  "counter": 702,
   "posts": [
-    {
-      "date": "2026-12-09T17:01:53+00:00",
-      "text": "Drunken Master or Police Story: best fight that uses every prop in the room? ⚡\n\nOne runs on wobbles and wine. The other turns a whole shopping centre into a weapon.",
-      "pillar": "movies",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "kickboxers-ring",
-      "card": "PROP FIGHT?",
-      "product": null,
-      "community": "movies",
-      "thread_id": "18402444751203702",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T17:32:17+00:00",
       "text": "Best walkout ever: Mike Tyson or Ronda Rousey? 🔥\n\nMusic, the stare or the slow walk. Defend your pick.",
@@ -5440,6 +5427,20 @@
       "community": null,
       "thread_id": "18479585719187985",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T14:31:25+00:00",
+      "text": "Which movie gets the one-punch knockout most wrong: Taken or The Transporter? 🔥\n\nOne has a single punch ending the whole argument. The other has a driver who never gets tired of landing clean shots.\n\nPick the bigger fantasy and name the punch that would actually stop you.",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "KO OR NOT?",
+      "product": "desk_defense_free",
+      "community": "boxing",
+      "thread_id": "18123337103323513",
+      "reply_id": "18094360964275718"
     }
   ],
   "ghosts": [
