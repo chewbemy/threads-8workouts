@@ -1,19 +1,6 @@
 {
-  "counter": 698,
+  "counter": 699,
   "posts": [
-    {
-      "date": "2026-12-09T15:31:33+00:00",
-      "text": "Hit-Girl or Lara Croft: who wins a hallway scrap? 🥊\n\nOne trained like a weapon from age ten. The other brings the bigger toolkit and a lot of ceiling-climbing.",
-      "pillar": "movie_matchups",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "HALLWAY SCRAP?",
-      "product": null,
-      "community": null,
-      "thread_id": "18137268239479326",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T16:02:37+00:00",
       "text": "I thought boxing was the best martial art... then I remembered every martial art thinks it's the best martial art. 🥊\n\nBoxing just wears gloves and skips the argument. Which style claims the most and spars the least?",
@@ -5437,6 +5424,20 @@
       "community": "movies",
       "thread_id": "18109146011464895",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T13:01:30+00:00",
+      "text": "Best underdog fight film: Million Dollar Baby or The Fighter? 🥊\n\nOne is a corner that carries everything on its shoulders. The other is a messy family, a long road back and a lot of bruises that don't heal fast.",
+      "pillar": "debate",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "UNDERDOG?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18125687128979297",
+      "reply_id": "18141722479812730"
     }
   ],
   "ghosts": [
