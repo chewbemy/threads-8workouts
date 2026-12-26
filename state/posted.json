@@ -1,19 +1,6 @@
 {
-  "counter": 710,
+  "counter": 711,
   "posts": [
-    {
-      "date": "2026-12-09T21:31:28+00:00",
-      "text": "Best final fight: Warrior or Creed? ⚡\n\nOne is two brothers and a cage with no exit. The other is a young fighter with a famous name and a lot to prove.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "touch-gloves",
-      "card": "FINAL FIGHT?",
-      "product": null,
-      "community": null,
-      "thread_id": "18455185363134331",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T22:02:19+00:00",
       "text": "Which film got a martial art most right: Crouching Tiger or The Matrix? 🥊\n\nDefend your pick in one line.",
@@ -5449,6 +5436,20 @@
       "community": "movies",
       "thread_id": "17882679540696888",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T19:01:28+00:00",
+      "text": "I thought the best martial art was the one that wins the most fights... then I remembered the comments section. Every style is undefeated in there. 🥊\n\nStrange how the record gets shorter once someone starts moving back.\n\nWhich style is undefeated in your head?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "UNDEFEATED?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18125773888950184",
+      "reply_id": "18022838261988940"
     }
   ],
   "ghosts": [
