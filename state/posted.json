@@ -1,19 +1,6 @@
 {
-  "counter": 717,
+  "counter": 718,
   "posts": [
-    {
-      "date": "2026-12-10T13:02:40+00:00",
-      "text": "Best fight in an animated film: Kung Fu Panda or Spider-Man: Into the Spider-Verse? 🔥\n\n⚡ One is a panda learning his style from a bowl of noodles. The other is a comic-book fight where the frames themselves get loud. Which one would you study for footwork?",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "karate-vs-boxer",
-      "card": "BEST CARTOON?",
-      "product": "desk_defense_free",
-      "community": "boxing",
-      "thread_id": "18110106551371991",
-      "reply_id": "18141716206636306"
-    },
     {
       "date": "2026-12-10T13:31:30+00:00",
       "text": "Movie heroes take a clean shot to the chin, shake it off and go again before the ref finishes his sentence.\n\nRocky Balboa, John Wick or Jason Bourne: who is still on the canvas at eight in a real amateur bout? 💪",
@@ -5456,6 +5443,20 @@
       "community": null,
       "thread_id": "18125634217966676",
       "reply_id": "18061091729815789"
+    },
+    {
+      "date": "2026-12-26T22:31:17+00:00",
+      "text": "Muay Thai says the elbow ends it. Boxing says the jab ends it first. Both are right about the guy who forgot his guard. 🥊\n\nWhich one would you defend in a sparring round?",
+      "pillar": "style_wars",
+      "format": "sarcastic",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "ELBOW OR JAB?",
+      "product": null,
+      "community": "mma",
+      "thread_id": "18119367170140587",
+      "reply_id": null
     }
   ],
   "ghosts": [
