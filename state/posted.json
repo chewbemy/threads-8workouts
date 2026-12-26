@@ -1,19 +1,6 @@
 {
-  "counter": 715,
+  "counter": 716,
   "posts": [
-    {
-      "date": "2026-12-10T12:02:00+00:00",
-      "text": "Old-school roadwork or modern strength training: which builds the better engine? ⚡\n\nMiles on the road or sessions under the bar. Which one do you trust when the pace drops and the pads come out?",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "TEXT",
-      "figure": null,
-      "card": "ROAD OR GYM?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18120514532026245",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T12:31:36+00:00",
       "text": "Pick one knockout artist for a single round: Rocky Marciano or Mike Tyson? 🥊\n\nNo reputations, just the first shot that lands. Who ends it quicker?",
@@ -5453,6 +5440,20 @@
       "product": null,
       "community": null,
       "thread_id": "18402437212204478",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T21:31:19+00:00",
+      "text": "Movie villains wait politely while the hero gets up. Which film gets that pause most wrong: Kill Bill or Mortal Kombat? 🥊",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WAIT FOR IT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18223821649361014",
       "reply_id": null
     }
   ],
