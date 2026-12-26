@@ -1,19 +1,6 @@
 {
-  "counter": 704,
+  "counter": 705,
   "posts": [
-    {
-      "date": "2026-12-09T18:31:35+00:00",
-      "text": "Most unrealistic movie technique: the slow-motion spinning elbow, or the hero who fixes his jacket between hits? ⚡",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "karate-vs-boxer",
-      "card": "FAKE MOVE?",
-      "product": null,
-      "community": null,
-      "thread_id": "18113303084627928",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T19:02:29+00:00",
       "text": "Conan or Kratos: who wins a cliff-top scrap? 🥊\n\nOne has a blade and a long stride. The other has chains, a grip like a vice and zero interest in backing off.",
@@ -5443,6 +5430,20 @@
       "community": "movies",
       "thread_id": "18152524390595671",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-26T16:01:29+00:00",
+      "text": "Best rivalry: Frazier vs Foreman or Rocky vs Apollo on the big screen? 🥊\n\nOne was real, loud and brutal in the middle rounds. The other had better music and a much tidier script.\n\nWhich one would you rather referee?",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "RIVALRY?",
+      "product": "desk_defense_free",
+      "community": null,
+      "thread_id": "18158738740526853",
+      "reply_id": "18194714059418742"
     }
   ],
   "ghosts": [
