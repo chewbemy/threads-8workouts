@@ -1,19 +1,6 @@
 {
-  "counter": 700,
+  "counter": 701,
   "posts": [
-    {
-      "date": "2026-12-09T16:31:33+00:00",
-      "text": "Best champion of the 2000s: Bernard Hopkins or Joe Calzaghe? 🥊\n\nName the one fight that settles it for you.",
-      "pillar": "legends",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "flying-kick",
-      "card": "DECADE KING?",
-      "product": null,
-      "community": null,
-      "thread_id": "18010393200031033",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T17:01:53+00:00",
       "text": "Drunken Master or Police Story: best fight that uses every prop in the room? ⚡\n\nOne runs on wobbles and wine. The other turns a whole shopping centre into a weapon.",
@@ -5438,6 +5425,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18116167919280768",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T14:01:43+00:00",
+      "text": "⚡ Best hand-to-hand in a superhero film: Captain America in that lift in The Winter Soldier or the ritual challenge in Black Panther?\n\nOne is a tight, ugly scrap in a metal box with no room to move. The other is ceremony, a crowd and a lot of footwork you can actually learn from.",
+      "pillar": "movie_scenes",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "LIFT OR RING?",
+      "product": null,
+      "community": null,
+      "thread_id": "18479585719187985",
       "reply_id": null
     }
   ],
