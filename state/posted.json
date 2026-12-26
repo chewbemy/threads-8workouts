@@ -1,19 +1,6 @@
 {
-  "counter": 696,
+  "counter": 697,
   "posts": [
-    {
-      "date": "2026-12-09T14:32:16+00:00",
-      "text": "Best anime fight: Naruto vs Pain or One Punch Man's first round? 💪\n\nOne is a long, messy war of chakra and grudges. The other is one punch and a very short lesson in patience.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "judo-throw",
-      "card": "ANIME FIGHT?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18095055293705793",
-      "reply_id": "18042836108891475"
-    },
     {
       "date": "2026-12-09T15:02:01+00:00",
       "text": "Movie fighters never take a knee, never lose their breath, never check the clock.\n\nIf a real cornerman was watching, which film fight gets the towel in first: Rocky III, Kickboxer or Bloodsport? ⚡",
@@ -5435,6 +5422,20 @@
       "community": "boxing",
       "thread_id": "18134896165842226",
       "reply_id": "17920648404506695"
+    },
+    {
+      "date": "2026-12-26T12:01:59+00:00",
+      "text": "Best training montage: Rocky IV's snow run or Creed's bag work? 💪\n\nOne is frost, grit and a lot of gear that wouldn't last a real Siberian winter. The other is skipping, bag rounds and sweat you could copy on Tuesday.",
+      "pillar": "legends",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BEST MONTAGE?",
+      "product": null,
+      "community": null,
+      "thread_id": "18039613451672367",
+      "reply_id": null
     }
   ],
   "ghosts": [
@@ -5597,6 +5598,11 @@
       "date": "2026-12-25T12:01:32+00:00",
       "text": "🔥 Favourite 3-punch combo? Jab-cross-hook, or something sneakier you only throw when nobody's looking? One line.",
       "thread_id": "18135245245891128"
+    },
+    {
+      "date": "2026-12-26T12:01:45+00:00",
+      "text": "What's the hardest round you've ever survived, and what made it so brutal? One line. 🥊",
+      "thread_id": "18011816396791897"
     }
   ],
   "started": "2026-11-24"
