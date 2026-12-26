@@ -1,19 +1,6 @@
 {
-  "counter": 706,
+  "counter": 707,
   "posts": [
-    {
-      "date": "2026-12-09T19:31:28+00:00",
-      "text": "Some schools drill the headlock escape with a partner who taps before the squeeze. Then the real headlock shows up in a car park, and the polite partner is nowhere to be found.\n\nWhich style has the most polite training partner? 🔥",
-      "pillar": "style_wars",
-      "format": "sarcastic",
-      "media": "IMAGE",
-      "figure": "emblem-gloves",
-      "card": "SOFT DRILLS?",
-      "product": null,
-      "community": null,
-      "thread_id": "18164787013512108",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T20:01:43+00:00",
       "text": "Best movie fight for footwork: Ninja Assassin or The Protector? 💪\n\nWhich one would you drill first?",
@@ -5444,6 +5431,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "17987535012131691",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T17:01:29+00:00",
+      "text": "Best kick in a fight film: The Karate Kid's crane kick or Bloodsport's roundhouse? 🥊",
+      "pillar": "movies",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "CRANE KICK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18112388522334980",
       "reply_id": null
     }
   ],
