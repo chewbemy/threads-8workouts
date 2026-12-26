@@ -1,19 +1,6 @@
 {
-  "counter": 708,
+  "counter": 709,
   "posts": [
-    {
-      "date": "2026-12-09T20:32:17+00:00",
-      "text": "Best defense of all time: Willie Pep or Archie Moore? ⚡\n\nOne lives on head movement and footwork. The other built his game on timing and the long jab. Which one would you study first?",
-      "pillar": "legends",
-      "format": "versus",
-      "media": "VIDEO",
-      "figure": "judo-throw",
-      "card": "DEFENSE GOAT?",
-      "product": "desk_defense_free",
-      "community": null,
-      "thread_id": "18591835897077489",
-      "reply_id": "17969876283212161"
-    },
     {
       "date": "2026-12-09T21:01:41+00:00",
       "text": "Hardest puncher ever: Earnie Shavers, Deontay Wilder or Sonny Liston? 🥊\n\nWhich one would you least want to see load up?",
@@ -5447,6 +5434,20 @@
       "community": "boxing",
       "thread_id": "17917980309665861",
       "reply_id": "18008678784034130"
+    },
+    {
+      "date": "2026-12-26T18:01:28+00:00",
+      "text": "Most unrealistic technique on film: Equilibrium's gun-kata or Fight Club's basement brawl? Which one would get you laughed out of Tuesday class? 🔥",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "FAKE MOVE?",
+      "product": null,
+      "community": null,
+      "thread_id": "17926067238525713",
+      "reply_id": null
     }
   ],
   "ghosts": [
