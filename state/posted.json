@@ -1,19 +1,6 @@
 {
-  "counter": 703,
+  "counter": 704,
   "posts": [
-    {
-      "date": "2026-12-09T18:01:40+00:00",
-      "text": "Best fight in a non-action film: Groundhog Day's dojo or Fight Club's basement? 🥊\n\nOne is a montage that keeps resetting. The other is two guys with no plan and nowhere to go.",
-      "pillar": "movie_scenes",
-      "format": "versus",
-      "media": "IMAGE",
-      "figure": "uppercut-ring",
-      "card": "NON-ACTION?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18098259803680426",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T18:31:35+00:00",
       "text": "Most unrealistic movie technique: the slow-motion spinning elbow, or the hero who fixes his jacket between hits? ⚡",
@@ -5441,6 +5428,20 @@
       "product": null,
       "community": null,
       "thread_id": "18040433021671340",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T15:31:25+00:00",
+      "text": "Police Story's mall brawl or Once Upon a Time in China's courtyard? 🥊\n\nOne uses every chair, ladder and shop window as free equipment. The other keeps the stance tall and the hands honest.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "MALL FIGHT?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "18152524390595671",
       "reply_id": null
     }
   ],
