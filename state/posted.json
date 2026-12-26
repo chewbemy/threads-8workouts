@@ -1,19 +1,6 @@
 {
-  "counter": 718,
+  "counter": 719,
   "posts": [
-    {
-      "date": "2026-12-10T13:31:30+00:00",
-      "text": "Movie heroes take a clean shot to the chin, shake it off and go again before the ref finishes his sentence.\n\nRocky Balboa, John Wick or Jason Bourne: who is still on the canvas at eight in a real amateur bout? 💪",
-      "pillar": "movie_realism",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "empty-ring-belt",
-      "card": "STAY DOWN?",
-      "product": null,
-      "community": null,
-      "thread_id": "17947574547390021",
-      "reply_id": null
-    },
     {
       "date": "2026-12-10T14:01:48+00:00",
       "text": "Rama from The Raid or Boyka from Undisputed 2: who wins a tight-room brawl? 🥊\n\nOne fights his way through a building one floor at a time. The other never backs up, even when the room is too small to turn around in.",
@@ -5456,6 +5443,20 @@
       "product": null,
       "community": "mma",
       "thread_id": "18119367170140587",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T23:31:22+00:00",
+      "text": "Marvin Hagler or Thomas Hearns: who would you bring back for one more fight? One stalks, one stretches. Which rivalry would you rather referee? 🥊",
+      "pillar": "legends",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "BRING BACK?",
+      "product": null,
+      "community": null,
+      "thread_id": "18142662850644897",
       "reply_id": null
     }
   ],
