@@ -1,19 +1,6 @@
 {
-  "counter": 709,
+  "counter": 710,
   "posts": [
-    {
-      "date": "2026-12-09T21:01:41+00:00",
-      "text": "Hardest puncher ever: Earnie Shavers, Deontay Wilder or Sonny Liston? 🥊\n\nWhich one would you least want to see load up?",
-      "pillar": "debate",
-      "format": "hot_question",
-      "media": "IMAGE",
-      "figure": "cage-grappling",
-      "card": "BIGGEST PUNCH?",
-      "product": null,
-      "community": "mma",
-      "thread_id": "18006715764001103",
-      "reply_id": null
-    },
     {
       "date": "2026-12-09T21:31:28+00:00",
       "text": "Best final fight: Warrior or Creed? ⚡\n\nOne is two brothers and a cage with no exit. The other is a young fighter with a famous name and a lot to prove.",
@@ -5447,6 +5434,20 @@
       "product": null,
       "community": null,
       "thread_id": "17926067238525713",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-26T18:31:22+00:00",
+      "text": "Ripley from Alien or Sarah Connor from Terminator 2: who wins a corridor scrap with one weapon and no second chance? 🔥\n\nOne stays calm, keeps the distance and counts every step. The other has trained for exactly this kind of mess.",
+      "pillar": "movie_matchups",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "media": "TEXT",
+      "figure": null,
+      "card": "WHO WINS?",
+      "product": null,
+      "community": "movies",
+      "thread_id": "17882679540696888",
       "reply_id": null
     }
   ],
